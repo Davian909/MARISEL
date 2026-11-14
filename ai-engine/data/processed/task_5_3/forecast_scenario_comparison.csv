@@ -1,0 +1,13 @@
+model_name,forecast_year,forecast_quarter,horizon,period_id,Scenario_A,Scenario_B,Scenario_B2,abs_diff_B_minus_A,abs_diff_B2_minus_A,max_scenario_spread
+Historical_Median,2027,Q1,2,2027-Q1,1.2034,1.2034,1.8822,0.0,0.6788,0.6788
+Historical_Median,2027,Q2,3,2027-Q2,1.2034,1.2034,1.8822,0.0,0.6788,0.6788
+Historical_Median,2027,Q3,4,2027-Q3,1.2034,1.2034,1.8822,0.0,0.6788,0.6788
+Historical_Median,2027,Q4,5,2027-Q4,1.2034,1.2034,1.8822,0.0,0.6788,0.6788
+Huber_Robust_AR1,2027,Q1,2,2027-Q1,1.7015,1.8899,1.6975,0.1884,-0.004,0.1924
+Huber_Robust_AR1,2027,Q2,3,2027-Q2,1.7014,1.8898,1.6975,0.1884,-0.0039,0.1923
+Huber_Robust_AR1,2027,Q3,4,2027-Q3,1.7014,1.8898,1.6975,0.1884,-0.0039,0.1923
+Huber_Robust_AR1,2027,Q4,5,2027-Q4,1.7014,1.8898,1.6975,0.1884,-0.0039,0.1923
+Naive_Persistence,2027,Q1,2,2027-Q1,2.5611,2.5611,2.5611,0.0,0.0,0.0
+Naive_Persistence,2027,Q2,3,2027-Q2,2.5611,2.5611,2.5611,0.0,0.0,0.0
+Naive_Persistence,2027,Q3,4,2027-Q3,2.5611,2.5611,2.5611,0.0,0.0,0.0
+Naive_Persistence,2027,Q4,5,2027-Q4,2.5611,2.5611,2.5611,0.0,0.0,0.0

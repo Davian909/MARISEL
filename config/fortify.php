@@ -142,9 +142,23 @@ return [
     |
     */
 
+    /*
+    |--------------------------------------------------------------------------
+    | MARISEL V1 Feature Set
+    |--------------------------------------------------------------------------
+    |
+    | Forgot Password / Self-service Password Reset is explicitly excluded from
+    | MARISEL V1 scope.  The resetPasswords() feature is therefore disabled so
+    | Fortify will NOT register the /forgot-password or /reset-password routes.
+    |
+    | Re-enable Features::resetPasswords() in a later phase when email
+    | delivery is fully configured and tested.
+    |
+    */
+
     'features' => [
         Features::registration(),
-        Features::resetPasswords(),
+        // Features::resetPasswords(),  // Disabled for MARISEL V1
     ],
 
 ];

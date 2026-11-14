@@ -1,0 +1,6 @@
+year,q1_catch_kg,q2_catch_kg,q3_catch_kg,q4_catch_kg,calculated_annual_catch_kg,reported_annual_catch_kg,absolute_difference_kg,percentage_difference_pct,validation_status,audit_notes
+2022,344533,988,1025,10395,356941,356941,0,0.0,MATCH,Calculated quarterly sum perfectly equals reported annual catch.
+2023,271,4927,6703,1555,13456,13456,0,0.0,MATCH,Calculated quarterly sum perfectly equals reported annual catch.
+2024,1041,1633,476,551,3701,3701,0,0.0,MATCH,Calculated quarterly sum perfectly equals reported annual catch.
+2025,876,4921,11922,3990,21709,23583,1874,-7.95,MISMATCH,Sum differs by -1874 kg (-7.95%). Deficit in quarterly allocation relative to reported annual catch.
+2026,0,2022,922,938,3882,3342,540,16.16,MISMATCH_AND_PARTIAL_PERIOD,Sum differs by +540 kg (+16.16%). Q4 is incomplete (October only). Annual figure corresponds to old 2025 catch.

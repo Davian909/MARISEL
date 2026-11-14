@@ -1,0 +1,135 @@
+{
+  "chart_id": "graph_2_historical_forecast",
+  "chart_title": "Tren Historis CPUE dan Proyeksi 2027",
+  "chart_subtitle": "Deret Waktu Observasi Terverifikasi dan Titik Sambung Prakiraan",
+  "chart_type": "line_with_confidence_band",
+  "full_view": {
+    "x_axis": {
+      "categories": [
+        "2022-Q1",
+        "2022-Q2",
+        "2022-Q3",
+        "2022-Q4",
+        "2023-Q1",
+        "2023-Q2",
+        "2023-Q3",
+        "2023-Q4",
+        "2024-Q1",
+        "2024-Q2",
+        "2024-Q3",
+        "2024-Q4",
+        "2025-Q1",
+        "2025-Q2",
+        "2025-Q3",
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2",
+        "2026-Q3",
+        "2027-Q1",
+        "2027-Q2",
+        "2027-Q3",
+        "2027-Q4"
+      ]
+    },
+    "historical_series": {
+      "name": "CPUE Historis Aktual",
+      "data": [
+        130.3075,
+        0.5607,
+        0.7753,
+        3.3706,
+        0.1582,
+        4.3144,
+        7.8215,
+        0.7779,
+        0.5113,
+        1.2034,
+        0.4676,
+        0.2319,
+        0.6672,
+        5.6176,
+        18.1461,
+        2.6044,
+        0.0,
+        4.2125,
+        2.5611,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "forecast_series": {
+      "name": "Proyeksi Robust_Damped_Trend",
+      "data": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1.0925,
+        1.085,
+        1.0782,
+        1.0721
+      ]
+    }
+  },
+  "focused_view": {
+    "x_axis": {
+      "categories": [
+        "2025-Q4",
+        "2026-Q1",
+        "2026-Q2",
+        "2026-Q3",
+        "2027-Q1",
+        "2027-Q2",
+        "2027-Q3",
+        "2027-Q4"
+      ]
+    },
+    "historical_series": {
+      "name": "CPUE Historis Terakhir",
+      "data": [
+        2.6044,
+        0.0,
+        4.2125,
+        2.5611,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "forecast_series": {
+      "name": "Proyeksi Robust_Damped_Trend",
+      "data": [
+        null,
+        null,
+        null,
+        null,
+        1.0925,
+        1.085,
+        1.0782,
+        1.0721
+      ]
+    }
+  },
+  "data_quality_annotation": {
+    "period": "Kuartal Parsial",
+    "rule": "Kuartal parsial terbaru (2026-Q4) tidak digabungkan ke deret aktual kuartal penuh."
+  }
+}

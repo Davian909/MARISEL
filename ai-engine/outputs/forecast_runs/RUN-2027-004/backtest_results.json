@@ -1,0 +1,193 @@
+{
+  "common_cohort": {
+    "n_folds": 11,
+    "min_train": 8,
+    "max_train": 18,
+    "horizon": "h=1",
+    "description": "Identical origin-target evaluation cohort across 11 origins (T=8 to T=18)"
+  },
+  "model_metrics": {
+    "Historical_Median": {
+      "mae": 3.0183,
+      "rmse": 5.616,
+      "wape": 91.66,
+      "median_abs_error": 1.563,
+      "mean_bias": 2.3397,
+      "n_folds": 11
+    },
+    "Huber_Robust_AR1": {
+      "mae": 2.9773,
+      "rmse": 5.4276,
+      "wape": 90.41,
+      "median_abs_error": 1.2757,
+      "mean_bias": 1.8365,
+      "n_folds": 11
+    },
+    "Naive_Persistence": {
+      "mae": 3.9868,
+      "rmse": 6.4074,
+      "wape": 121.07,
+      "median_abs_error": 1.6514,
+      "mean_bias": 0.1621,
+      "n_folds": 11
+    },
+    "Robust_Damped_Trend": {
+      "mae": 3.159,
+      "rmse": 5.7567,
+      "wape": 95.93,
+      "median_abs_error": 1.6608,
+      "mean_bias": 2.5617,
+      "n_folds": 11
+    },
+    "Damped_ETS_Trend": {
+      "mae": 3.6037,
+      "rmse": 5.8519,
+      "wape": 109.43,
+      "median_abs_error": 1.2034,
+      "mean_bias": 0.5926,
+      "n_folds": 11
+    }
+  },
+  "summary": {
+    "mae": 3.159,
+    "rmse": 5.7567,
+    "wape": 95.93,
+    "median_abs_error": 1.6608,
+    "mean_bias": 2.5617,
+    "n_folds": 11
+  },
+  "folds": [
+    {
+      "origin_t": 8,
+      "target_t": 9,
+      "actual": 0.5113,
+      "predictions": {
+        "Historical_Median": 2.0743,
+        "Huber_Robust_AR1": 2.1513,
+        "Naive_Persistence": 0.7779,
+        "Robust_Damped_Trend": 2.1721,
+        "Damped_ETS_Trend": 0.0
+      }
+    },
+    {
+      "origin_t": 9,
+      "target_t": 10,
+      "actual": 1.2034,
+      "predictions": {
+        "Historical_Median": 0.7779,
+        "Huber_Robust_AR1": 1.6188,
+        "Naive_Persistence": 0.5113,
+        "Robust_Damped_Trend": 0.6086,
+        "Damped_ETS_Trend": 0.0
+      }
+    },
+    {
+      "origin_t": 10,
+      "target_t": 11,
+      "actual": 0.4676,
+      "predictions": {
+        "Historical_Median": 0.9906,
+        "Huber_Robust_AR1": 1.5092,
+        "Naive_Persistence": 1.2034,
+        "Robust_Damped_Trend": 0.907,
+        "Damped_ETS_Trend": 0.4632
+      }
+    },
+    {
+      "origin_t": 11,
+      "target_t": 12,
+      "actual": 0.2319,
+      "predictions": {
+        "Historical_Median": 0.7779,
+        "Huber_Robust_AR1": 1.3369,
+        "Naive_Persistence": 0.4676,
+        "Robust_Damped_Trend": 0.3745,
+        "Damped_ETS_Trend": 0.4078
+      }
+    },
+    {
+      "origin_t": 12,
+      "target_t": 13,
+      "actual": 0.6672,
+      "predictions": {
+        "Historical_Median": 0.7766,
+        "Huber_Robust_AR1": 1.176,
+        "Naive_Persistence": 0.2319,
+        "Robust_Damped_Trend": 0.1626,
+        "Damped_ETS_Trend": 0.2935
+      }
+    },
+    {
+      "origin_t": 13,
+      "target_t": 14,
+      "actual": 5.6176,
+      "predictions": {
+        "Historical_Median": 0.7753,
+        "Huber_Robust_AR1": 1.1089,
+        "Naive_Persistence": 0.6672,
+        "Robust_Damped_Trend": 0.123,
+        "Damped_ETS_Trend": 0.4611
+      }
+    },
+    {
+      "origin_t": 14,
+      "target_t": 15,
+      "actual": 18.1461,
+      "predictions": {
+        "Historical_Median": 0.7766,
+        "Huber_Robust_AR1": 1.2522,
+        "Naive_Persistence": 5.6176,
+        "Robust_Damped_Trend": 0.5533,
+        "Damped_ETS_Trend": 2.9744
+      }
+    },
+    {
+      "origin_t": 15,
+      "target_t": 16,
+      "actual": 2.6044,
+      "predictions": {
+        "Historical_Median": 0.7779,
+        "Huber_Robust_AR1": 1.3288,
+        "Naive_Persistence": 18.1461,
+        "Robust_Damped_Trend": 0.7221,
+        "Damped_ETS_Trend": 11.1667
+      }
+    },
+    {
+      "origin_t": 16,
+      "target_t": 17,
+      "actual": 0.0,
+      "predictions": {
+        "Historical_Median": 0.9906,
+        "Huber_Robust_AR1": 1.5634,
+        "Naive_Persistence": 2.6044,
+        "Robust_Damped_Trend": 1.0423,
+        "Damped_ETS_Trend": 6.5288
+      }
+    },
+    {
+      "origin_t": 17,
+      "target_t": 18,
+      "actual": 4.2125,
+      "predictions": {
+        "Historical_Median": 0.7779,
+        "Huber_Robust_AR1": 1.419,
+        "Naive_Persistence": 0.0,
+        "Robust_Damped_Trend": 0.495,
+        "Damped_ETS_Trend": 3.554
+      }
+    },
+    {
+      "origin_t": 18,
+      "target_t": 19,
+      "actual": 2.5611,
+      "predictions": {
+        "Historical_Median": 0.9906,
+        "Huber_Robust_AR1": 1.5568,
+        "Naive_Persistence": 4.2125,
+        "Robust_Damped_Trend": 0.8836,
+        "Damped_ETS_Trend": 3.8554
+      }
+    }
+  ]
+}

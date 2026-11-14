@@ -2,9 +2,11 @@
 
 use App\Models\User;
 
-test('guests are redirected to the login page', function () {
+test('guests can access the main dashboard (public route)', function () {
+    // The main dashboard is now a unified public route for both guests and authenticated users.
+    // Guests see Login/Daftar buttons; authenticated users see the profile dropdown.
     $response = $this->get(route('dashboard'));
-    $response->assertRedirect(route('login'));
+    $response->assertOk();
 });
 
 test('authenticated users can visit the dashboard', function () {

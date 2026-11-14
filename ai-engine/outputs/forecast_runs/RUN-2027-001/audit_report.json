@@ -1,0 +1,65 @@
+{
+  "readiness_status": "READY",
+  "file_path": "D:\\02_Programming\\Project Asik MARISEL\\storage\\app/private\\fisheries_datasets/Xspwc1DSiZhKVHijfOLbcfkGRT6n1mY4fQzf7X18.csv",
+  "file_size_bytes": 275,
+  "sha256": "0c16f787ddfa95acba842710f35d92316baafdcaa93bd588870b09f99f75d13c",
+  "total_rows": 16,
+  "headers_detected": [
+    "year",
+    "quarter",
+    "catch_kg",
+    "effort_trips"
+  ],
+  "column_mapping_applied": {},
+  "severity_counts": {
+    "FATAL": 0,
+    "ERROR": 0,
+    "WARNING": 0,
+    "INFO": 1
+  },
+  "issues": [
+    {
+      "stage": "I",
+      "severity": "INFO",
+      "code": "NO_SOURCE_COLUMN",
+      "message": "No \"source\" or \"sumber\" column found. Adding data provenance information is recommended.",
+      "suggestion": "Add a \"source\" column indicating data origin (e.g., DKP Serang)."
+    }
+  ],
+  "chronological_matrix": [
+    {
+      "year": 2020,
+      "q1": true,
+      "q2": true,
+      "q3": true,
+      "q4": true,
+      "complete": true
+    },
+    {
+      "year": 2021,
+      "q1": true,
+      "q2": true,
+      "q3": true,
+      "q4": true,
+      "complete": true
+    },
+    {
+      "year": 2022,
+      "q1": true,
+      "q2": true,
+      "q3": true,
+      "q4": true,
+      "complete": true
+    },
+    {
+      "year": 2023,
+      "q1": true,
+      "q2": true,
+      "q3": true,
+      "q4": true,
+      "complete": true
+    }
+  ],
+  "missing_value_summary": {},
+  "audit_timestamp": "2026-11-14T15:00:42.303501Z"
+}

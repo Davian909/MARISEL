@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "task": "Task 5 Exploratory CPUE AI Model Development & Evaluation",
+    "timestamp": "2026-11-09T01:55:58.208516",
+    "authoritative_source": "ai-engine/data/raw/semua tahun (2).xlsx",
+    "authoritative_sha256": "4332f7861df46aae9ea4c968aa981333a6f0bcc355600317e003f9849e440dcb"
+  },
+  "evaluation_configuration": {
+    "total_complete_quarters": 19,
+    "partial_quarters_excluded": [
+      "2026-Q4"
+    ],
+    "training_window_sizes_evaluated": [
+      8,
+      10,
+      12
+    ],
+    "recursive_horizons_evaluated": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "scenarios_evaluated": [
+      "Scenario_A",
+      "Scenario_B",
+      "Scenario_B2"
+    ]
+  },
+  "available_validation_origins_w8": {
+    "h1_origins": 11,
+    "h2_origins": 10,
+    "h3_origins": 9,
+    "h4_origins": 8,
+    "h5_origins": 7
+  },
+  "exploratory_champion_candidate": {
+    "model_name": "Huber_Robust_AR1",
+    "model_type": "statistical",
+    "parameters": 2,
+    "scenario_a_w8_h1_mae": 2.9773,
+    "scenario_a_w8_h1_rmse": 5.4276,
+    "scenario_a_w8_h1_wape_pct": 90.41,
+    "scenario_a_w8_avg_h1_5_mae": 3.5269,
+    "robustness_mechanism": "Huber M-estimator loss (delta=1.345) resistant to 2022-Q1 leverage"
+  },
+  "robust_baseline_champion": {
+    "model_name": "Historical_Median",
+    "parameters": 1,
+    "scenario_a_w8_h1_mae": 3.0183,
+    "scenario_a_w8_h1_wape_pct": 91.66
+  },
+  "primary_benchmark_reference": {
+    "model_name": "Naive_Persistence",
+    "scenario_a_w8_h1_mae": 3.9868,
+    "scenario_a_w8_h1_wape_pct": 121.07,
+    "scenario_a_w8_avg_h1_5_mae": 4.7701
+  },
+  "uncertainty_assessment": {
+    "prediction_intervals_calibrated": false,
+    "status": "PREDICTION_INTERVAL_NOT_RELIABLY_CALIBRATED",
+    "reason": "Insufficient historical error samples per horizon (N=7 to 11) for non-parametric coverage"
+  },
+  "status_classifications": {
+    "EXPLORATORY_MODEL_TRAINED": true,
+    "EXPLORATORY_MODEL_EVALUATED": true,
+    "EXPLORATORY_CHAMPION_CANDIDATE": "Huber_Robust_AR1",
+    "NO_SUPERIOR_MODEL_ESTABLISHED": false,
+    "FIVE_STEP_FORECAST_EVIDENCE_INSUFFICIENT": true,
+    "OPERATIONAL_FORECAST_NOT_VALIDATED": true
+  }
+}

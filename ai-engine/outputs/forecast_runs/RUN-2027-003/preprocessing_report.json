@@ -1,0 +1,10 @@
+{
+  "source_file": "D:\\02_Programming\\Project Asik MARISEL\\storage\\app/private\\fisheries_datasets/Y0rjTZzJIaHpVwxKXrPLQlGW8P6OcTTLGgQoOSc0.csv",
+  "output_file": "D:\\02_Programming\\Project Asik MARISEL\\ai-engine/outputs/forecast_runs/RUN-2027-003\\canonical_quarterly_cpue.csv",
+  "total_source_rows": 16,
+  "total_canonical_rows": 16,
+  "excluded_rows": 0,
+  "corrections_applied": 0,
+  "preprocessing_timestamp": "2026-11-09T18:47:49.010352Z",
+  "column_mapping": {}
+}

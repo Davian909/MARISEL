@@ -1,0 +1,13 @@
+model_name,forecast_quarter,scenario_a_cpue,scenario_b_cpue,scenario_b2_cpue,delta_b_minus_a,delta_b2_minus_a,scenario_spread_kg_per_trip,sensitivity_classification,sensitivity_note
+Historical_Median,Q1,1.2034,1.2034,1.8822,0.0,0.6788,0.6788,MODERATE,Historical_Median output changes by 0.6788 kg/trip between Scenarios A and B2. Historical Median exhibits higher sensitivity (+0.68 kg/trip) due to sample truncation (19 vs 18 obs).
+Historical_Median,Q2,1.2034,1.2034,1.8822,0.0,0.6788,0.6788,MODERATE,Historical_Median output changes by 0.6788 kg/trip between Scenarios A and B2. Historical Median exhibits higher sensitivity (+0.68 kg/trip) due to sample truncation (19 vs 18 obs).
+Historical_Median,Q3,1.2034,1.2034,1.8822,0.0,0.6788,0.6788,MODERATE,Historical_Median output changes by 0.6788 kg/trip between Scenarios A and B2. Historical Median exhibits higher sensitivity (+0.68 kg/trip) due to sample truncation (19 vs 18 obs).
+Historical_Median,Q4,1.2034,1.2034,1.8822,0.0,0.6788,0.6788,MODERATE,Historical_Median output changes by 0.6788 kg/trip between Scenarios A and B2. Historical Median exhibits higher sensitivity (+0.68 kg/trip) due to sample truncation (19 vs 18 obs).
+Huber_Robust_AR1,Q1,1.7015,1.8899,1.6975,0.1884,-0.004,0.1924,LOW_STABLE,Huber_Robust_AR1 exhibits minimal sensitivity (0.1924 kg/trip) across scenario filters.
+Huber_Robust_AR1,Q2,1.7014,1.8898,1.6975,0.1884,-0.0039,0.1923,LOW_STABLE,Huber_Robust_AR1 exhibits minimal sensitivity (0.1923 kg/trip) across scenario filters.
+Huber_Robust_AR1,Q3,1.7014,1.8898,1.6975,0.1884,-0.0039,0.1923,LOW_STABLE,Huber_Robust_AR1 exhibits minimal sensitivity (0.1923 kg/trip) across scenario filters.
+Huber_Robust_AR1,Q4,1.7014,1.8898,1.6975,0.1884,-0.0039,0.1923,LOW_STABLE,Huber_Robust_AR1 exhibits minimal sensitivity (0.1923 kg/trip) across scenario filters.
+Naive_Persistence,Q1,2.5611,2.5611,2.5611,0.0,0.0,0.0,LOW_STABLE,Naive_Persistence exhibits minimal sensitivity (0.0 kg/trip) across scenario filters.
+Naive_Persistence,Q2,2.5611,2.5611,2.5611,0.0,0.0,0.0,LOW_STABLE,Naive_Persistence exhibits minimal sensitivity (0.0 kg/trip) across scenario filters.
+Naive_Persistence,Q3,2.5611,2.5611,2.5611,0.0,0.0,0.0,LOW_STABLE,Naive_Persistence exhibits minimal sensitivity (0.0 kg/trip) across scenario filters.
+Naive_Persistence,Q4,2.5611,2.5611,2.5611,0.0,0.0,0.0,LOW_STABLE,Naive_Persistence exhibits minimal sensitivity (0.0 kg/trip) across scenario filters.

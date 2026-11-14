@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "task": "Task 4.3 \u2014 Exploratory Data Preprocessing, Quarterly CPUE Construction & Baseline Benchmarking",
+    "timestamp": "2026-11-09T01:29:33.459427",
+    "authoritative_workbook": "ai-engine/data/raw/semua tahun (2).xlsx",
+    "workbook_sha256": "4332f7861df46aae9ea4c968aa981333a6f0bcc355600317e003f9849e440dcb"
+  },
+  "observation_reconciliation": {
+    "total_rows_in_workbook": 20,
+    "calculable_cpue_rows": 20,
+    "calendar_complete_quarters": 19,
+    "calendar_partial_quarters": 1,
+    "partial_quarter_identity": "2026-Q4",
+    "scenario_a_standalone_complete_observations": 19,
+    "scenario_a_supervised_target_transitions": 18,
+    "scenario_b_standalone_eligible_observations": 18,
+    "scenario_b_supervised_target_transitions": 17,
+    "scenario_b2_supervised_target_transitions": 16,
+    "seasonal_naive_lag4_transitions_scenario_a": 15,
+    "seasonal_naive_lag4_transitions_scenario_b": 14,
+    "seasonal_naive_lag4_transitions_scenario_b2": 14,
+    "total_catch_all_20_rows_kg": 399689,
+    "total_catch_19_complete_quarters_kg": 398751,
+    "q1_2022_catch_kg": 344533,
+    "q1_2022_pct_of_20_rows": 86.2,
+    "q1_2022_pct_of_19_complete": 86.4
+  },
+  "benchmark_champion": {
+    "model": "Naive Persistence (y_t)",
+    "scenario_a_mae": 10.7961,
+    "scenario_a_rmse": 31.0753,
+    "scenario_a_wape_pct": 359.86,
+    "scenario_b_mae": 11.278,
+    "scenario_b_rmse": 31.97,
+    "scenario_b_wape_pct": 355.04,
+    "scenario_b2_mae": 11.7196,
+    "scenario_b2_rmse": 32.9371,
+    "scenario_b2_wape_pct": 376.61
+  },
+  "status_classifications": {
+    "EXPLORATORY_DATASET_READY": true,
+    "EXPLORATORY_BASELINE_TESTED": true,
+    "FURTHER_MODELING_CONDITIONALLY_JUSTIFIED": true,
+    "OPERATIONAL_FORECAST_NOT_VALIDATED": true
+  }
+}

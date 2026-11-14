@@ -1,0 +1,835 @@
+﻿<!DOCTYPE html>
+
+<html lang="id" class="notranslate" translate="no"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-error": "#ffffff",
+          "tertiary-fixed-dim": "#4edad2",
+          "surface-container-lowest": "#ffffff",
+          "surface-variant": "#d1e5fc",
+          "on-tertiary-container": "#00a29b",
+          "surface": "#f7f9ff",
+          "on-secondary-container": "#005979",
+          "on-background": "#081d2e",
+          "tertiary-container": "#00302d",
+          "primary-fixed": "#d3e4ff",
+          "primary-container": "#082b4c",
+          "on-secondary": "#ffffff",
+          "on-tertiary-fixed-variant": "#00504c",
+          "on-secondary-fixed-variant": "#004c69",
+          "on-tertiary-fixed": "#00201e",
+          "surface-container-highest": "#d1e5fc",
+          "on-primary-fixed": "#001c38",
+          "on-surface": "#081d2e",
+          "secondary-container": "#7bd0ff",
+          "on-error-container": "#93000a",
+          "surface-dim": "#c8dcf4",
+          "primary-fixed-dim": "#acc9f2",
+          "tertiary": "#001918",
+          "on-secondary-fixed": "#001e2c",
+          "on-tertiary": "#ffffff",
+          "primary": "#00162e",
+          "on-primary-container": "#7793ba",
+          "on-primary-fixed-variant": "#2b486b",
+          "outline-variant": "#c3c6cf",
+          "on-surface-variant": "#43474e",
+          "background": "#f7f9ff",
+          "on-primary": "#ffffff",
+          "surface-bright": "#f7f9ff",
+          "error": "#ba1a1a",
+          "secondary": "#00668a",
+          "outline": "#73777f",
+          "secondary-fixed-dim": "#7bd0ff",
+          "inverse-primary": "#acc9f2",
+          "secondary-fixed": "#c4e7ff",
+          "surface-tint": "#446084",
+          "surface-container-high": "#d9eaff",
+          "inverse-surface": "#1f3244",
+          "surface-container-low": "#edf4ff",
+          "surface-container": "#e3efff",
+          "error-container": "#ffdad6",
+          "tertiary-fixed": "#70f7ee",
+          "inverse-on-surface": "#e8f2ff"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "space-xl": "2.5rem",
+          "space-xs": "0.25rem",
+          "margin": "2rem",
+          "space-lg": "1.5rem",
+          "gutter": "1.5rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem"
+        },
+        "fontFamily": {
+          "display-xl": [
+            "Inter"
+          ],
+          "title-sm": [
+            "Inter"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "title-md": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Inter"
+          ],
+          "headline-lg-mobile": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "headline-lg": [
+            "Inter"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "headline-sm": [
+            "Inter"
+          ],
+          "display-xl-mobile": [
+            "Inter"
+          ],
+          "label-md": [
+            "Inter"
+          ]
+        },
+        "fontSize": {
+          "display-xl": [
+            "48px",
+            {
+              "lineHeight": "56px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "title-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "500"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-sm": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "title-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg-mobile": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-sm": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "600"
+            }
+          ],
+          "display-xl-mobile": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "700"
+            }
+          ],
+          "label-md": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-[#F5FAFC] font-body text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-primary-container z-50 flex flex-col pt-space-lg pb-space-lg"><div class="px-space-lg mb-space-lg flex items-center gap-space-sm"><span class="material-symbols-outlined text-tertiary-fixed text-headline-md">water</span><span class="text-headline-sm font-headline font-bold tracking-tight text-on-primary">MARISEL</span></div><nav class="flex-1 px-space-md space-y-space-xs" data-active-classes="bg-surface/10 text-on-primary font-bold rounded-lg"><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">dashboard</span>Dashboard</a><a class="flex items-center px-space-md py-space-sm rounded-lg bg-surface/10 text-on-primary font-bold transition-all" data-path="manajemen-pengguna" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">group</span>Manajemen Pengguna</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="manajemen-dataset" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">database</span>Manajemen Dataset</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="pengukuran-lapangan-iot" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">sensors</span>Pengukuran &amp; IoT</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="pengelolaan-analisis" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">analytics</span>Pengelolaan Analisis</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="publikasi-data" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">public</span>Publikasi Data</a></nav><div class="px-space-lg pt-space-md border-t border-surface/10 flex items-center gap-space-md"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XRnR3dviM1eSAoMDGDPYjEb1ZtLr6IuO43wfTUuWToFMPQ-bwuN1Zxw1VnXoW1cqa_7P79JuOI_FRb-o3TovLbo_LCUZJ25CZcX_69eWDZKOJ4YDMU2Up1r-qbHt1OxkQlSAWmZIEsTbYBe3jKKiJw0CQX5rybC6GaKZy2kycsoLZWvh4WLdgh7vYJurihsdw5AYHnnhEukeGeKovidUfnhvzBhuPMAMyFcTcsbk2kKQj8U2EdkqFT0Q"/><div class="flex flex-col"><span class="text-title-sm text-on-primary font-medium">Admin MARISEL</span><span class="text-body-sm text-on-primary-container">System Operator</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-[#F5FAFC]/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs text-title-sm text-on-surface-variant"><span class="hover:text-on-surface cursor-pointer">Home</span><span class="material-symbols-outlined text-xs">chevron_right</span><span class="text-on-surface font-medium">Dashboard</span></div><div class="h-4 w-[1px] bg-outline-variant/40"></div><div class="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-high rounded-full text-label-sm text-on-surface"><span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span><span>Study Area: Banda Sea Sector</span></div><div class="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-high rounded-full text-label-sm text-on-surface"><span class="material-symbols-outlined text-xs text-tertiary-container">check_circle</span><span>System Optimal</span></div></div><div class="flex items-center gap-space-md"><button class="relative p-space-xs rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><div class="flex items-center gap-space-sm cursor-pointer"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XRnR3dviM1eSAoMDGDPYjEb1ZtLr6IuO43wfTUuWToFMPQ-bwuN1Zxw1VnXoW1cqa_7P79JuOI_FRb-o3TovLbo_LCUZJ25CZcX_69eWDZKOJ4YDMU2Up1r-qbHt1OxkQlSAWmZIEsTbYBe3jKKiJw0CQX5rybC6GaKZy2kycsoLZWvh4WLdgh7vYJurihsdw5AYHnnhEukeGeKovidUfnhvzBhuPMAMyFcTcsbk2kKQj8U2EdkqFT0Q"/><span class="material-symbols-outlined text-on-surface-variant text-sm">expand_more</span></div></div></header><main class="relative pt-16 bg-[#F5FAFC] min-h-screen"><div class="flex flex-col w-full pb-16">
+<!-- Page Header -->
+<div class="px-space-lg pt-space-lg pb-space-md flex flex-col md:flex-row md:items-center md:justify-between gap-space-md bg-surface border-b border-outline-variant/20">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-title-sm text-on-surface-variant">
+<span>Beranda</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-on-surface font-medium">Manajemen Pengguna</span>
+</div>
+<h1 class="text-headline-lg font-headline font-bold text-on-surface tracking-tight">Manajemen Pengguna</h1>
+<p class="text-body-md text-on-surface-variant">Kelola akun, hak akses, dan status pengguna yang memiliki akses ke sistem MARISEL.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-space-xs px-space-md py-space-sm bg-primary text-on-primary font-label-md rounded-xl hover:bg-secondary transition-all shadow-sm" onclick="openAddModal()">
+<span class="material-symbols-outlined text-sm">person_add</span>
+<span>+ Tambah Pengguna</span>
+</button>
+</div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-lg">
+<!-- User Summary Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1 -->
+<div class="group relative bg-surface-container-low rounded-xl p-space-md cursor-pointer hover:bg-surface-container-high transition-all shadow-sm" onclick="filterTableByCard('all')">
+<div class="absolute top-space-md right-space-md px-2 py-0.5 bg-surface-container text-label-sm text-on-surface-variant rounded-full">Data Demo</div>
+<div class="flex items-center gap-space-md mb-space-sm">
+<div class="w-10 h-10 rounded-xl bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">group</span>
+</div>
+<span class="text-label-md text-on-surface-variant">Total Pengguna</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="text-headline-lg font-bold text-on-surface">128</span>
+<span class="text-body-sm text-on-surface-variant">Seluruh akun</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative bg-surface-container-low rounded-xl p-space-md cursor-pointer hover:bg-surface-container-high transition-all shadow-sm" onclick="filterTableByCard('Administrator')">
+<div class="absolute top-space-md right-space-md px-2 py-0.5 bg-surface-container text-label-sm text-on-surface-variant rounded-full">Data Demo</div>
+<div class="flex items-center gap-space-md mb-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined">admin_panel_settings</span>
+</div>
+<span class="text-label-md text-on-surface-variant">Administrator</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="text-headline-lg font-bold text-on-surface">4</span>
+<span class="text-body-sm text-on-surface-variant">Akses penuh</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative bg-surface-container-low rounded-xl p-space-md cursor-pointer hover:bg-surface-container-high transition-all shadow-sm" onclick="filterTableByCard('Pengguna')">
+<div class="absolute top-space-md right-space-md px-2 py-0.5 bg-surface-container text-label-sm text-on-surface-variant rounded-full">Data Demo</div>
+<div class="flex items-center gap-space-md mb-space-sm">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed-dim/30 flex items-center justify-center text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined">badge</span>
+</div>
+<span class="text-label-md text-on-surface-variant">Pengguna</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="text-headline-lg font-bold text-on-surface">116</span>
+<span class="text-body-sm text-on-surface-variant">Umum / Peneliti</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group relative bg-surface-container-low rounded-xl p-space-md cursor-pointer hover:bg-surface-container-high transition-all shadow-sm" onclick="filterTableByCard('Nonaktif')">
+<div class="absolute top-space-md right-space-md px-2 py-0.5 bg-surface-container text-label-sm text-on-surface-variant rounded-full">Data Demo</div>
+<div class="flex items-center gap-space-md mb-space-sm">
+<div class="w-10 h-10 rounded-xl bg-error-container flex items-center justify-center text-on-error-container">
+<span class="material-symbols-outlined">person_off</span>
+</div>
+<span class="text-label-md text-on-surface-variant">Akun Nonaktif</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="text-headline-lg font-bold text-on-surface">8</span>
+<span class="text-body-sm text-on-surface-variant">Dinonaktifkan</span>
+</div>
+</div>
+</div>
+<!-- User List & Management Table Section -->
+<div class="bg-surface rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<!-- Search & Filters Toolbar -->
+<div class="flex flex-col lg:flex-row gap-space-md items-center justify-between">
+<div class="relative w-full lg:w-96">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">search</span>
+</span>
+<input class="w-full pl-10 pr-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-tertiary-fixed-dim transition-all" id="searchInput" onkeyup="filterTable()" placeholder="Cari nama atau alamat email..." type="text"/>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm w-full lg:w-auto">
+<select class="px-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none" id="roleFilter" onchange="filterTable()">
+<option value="">Semua Peran</option>
+<option value="Administrator">Administrator</option>
+<option value="Pengguna">Pengguna</option>
+</select>
+<select class="px-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none" id="statusFilter" onchange="filterTable()">
+<option value="">Semua Status</option>
+<option value="Aktif">Aktif</option>
+<option value="Nonaktif">Nonaktif</option>
+</select>
+<button class="px-space-md py-2 bg-surface-container-low text-on-surface hover:bg-surface-container-high rounded-xl text-label-md transition-all" onclick="resetFilters()">Reset</button>
+</div>
+</div>
+<!-- Table -->
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left border-collapse" id="userTable">
+<thead>
+<tr class="border-b border-outline-variant/20 text-title-sm text-on-surface-variant">
+<th class="py-space-sm px-space-md font-medium">Pengguna</th>
+<th class="py-space-sm px-space-md font-medium">Peran</th>
+<th class="py-space-sm px-space-md font-medium">Tanggal Bergabung</th>
+<th class="py-space-sm px-space-md font-medium">Aktivitas Terakhir</th>
+<th class="py-space-sm px-space-md font-medium">Status Akun</th>
+<th class="py-space-sm px-space-md font-medium text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10 text-body-md text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors" data-role="Administrator" data-status="Aktif">
+<td class="py-space-md px-space-md flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-title-sm">AP</div>
+<div>
+<div class="font-medium text-on-surface">Andi Pratama</div>
+<div class="text-body-sm text-on-surface-variant">andi.pratama@marisel.gov.id</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-2.5 py-1 bg-primary-container/10 text-primary rounded-full text-label-sm font-medium">Administrator</span>
+</td>
+<td class="py-space-md px-space-md text-on-surface-variant">12 Jan 2023</td>
+<td class="py-space-md px-space-md text-on-surface-variant">Hari ini, 10:45</td>
+<td class="py-space-md px-space-md">
+<span class="px-2.5 py-1 bg-tertiary-fixed-dim/20 text-on-tertiary-container rounded-full text-label-sm font-medium">Aktif</span>
+</td>
+<td class="py-space-md px-space-md text-right relative">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-on-surface-variant" onclick="openDetailDrawer('Andi Pratama', 'andi.pratama@marisel.gov.id', 'Administrator', 'Aktif', 'USR-001', '12 Jan 2023', 'Hari ini, 10:45')" title="Detail">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-on-surface-variant" onclick="openEditModal('Andi Pratama', 'andi.pratama@marisel.gov.id', 'Administrator', 'Aktif')" title="Edit">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-error" onclick="openStatusDialog('Andi Pratama', 'Nonaktif')" title="Nonaktifkan">
+<span class="material-symbols-outlined text-sm">block</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors" data-role="Pengguna" data-status="Aktif">
+<td class="py-space-md px-space-md flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-title-sm">SR</div>
+<div>
+<div class="font-medium text-on-surface">Siti Rahmawati</div>
+<div class="text-body-sm text-on-surface-variant">siti.rahmawati@brin.go.id</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-2.5 py-1 bg-surface-container text-on-surface-variant rounded-full text-label-sm font-medium">Pengguna</span>
+</td>
+<td class="py-space-md px-space-md text-on-surface-variant">05 Mar 2023</td>
+<td class="py-space-md px-space-md text-on-surface-variant">Kemarin, 16:20</td>
+<td class="py-space-md px-space-md">
+<span class="px-2.5 py-1 bg-tertiary-fixed-dim/20 text-on-tertiary-container rounded-full text-label-sm font-medium">Aktif</span>
+</td>
+<td class="py-space-md px-space-md text-right relative">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-on-surface-variant" onclick="openDetailDrawer('Siti Rahmawati', 'siti.rahmawati@brin.go.id', 'Pengguna', 'Aktif', 'USR-002', '05 Mar 2023', 'Kemarin, 16:20')" title="Detail">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-on-surface-variant" onclick="openEditModal('Siti Rahmawati', 'siti.rahmawati@brin.go.id', 'Pengguna', 'Aktif')" title="Edit">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-error" onclick="openStatusDialog('Siti Rahmawati', 'Nonaktif')" title="Nonaktifkan">
+<span class="material-symbols-outlined text-sm">block</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors" data-role="Pengguna" data-status="Aktif">
+<td class="py-space-md px-space-md flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold text-title-sm">RM</div>
+<div>
+<div class="font-medium text-on-surface">Rizky Maulana</div>
+<div class="text-body-sm text-on-surface-variant">rizky.maulana@kelautan.go.id</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-2.5 py-1 bg-surface-container text-on-surface-variant rounded-full text-label-sm font-medium">Pengguna</span>
+</td>
+<td class="py-space-md px-space-md text-on-surface-variant">19 Jun 2023</td>
+<td class="py-space-md px-space-md text-on-surface-variant">2 hari lalu</td>
+<td class="py-space-md px-space-md">
+<span class="px-2.5 py-1 bg-tertiary-fixed-dim/20 text-on-tertiary-container rounded-full text-label-sm font-medium">Aktif</span>
+</td>
+<td class="py-space-md px-space-md text-right relative">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-on-surface-variant" onclick="openDetailDrawer('Rizky Maulana', 'rizky.maulana@kelautan.go.id', 'Pengguna', 'Aktif', 'USR-003', '19 Jun 2023', '2 hari lalu')" title="Detail">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-on-surface-variant" onclick="openEditModal('Rizky Maulana', 'rizky.maulana@kelautan.go.id', 'Pengguna', 'Aktif')" title="Edit">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-error" onclick="openStatusDialog('Rizky Maulana', 'Nonaktif')" title="Nonaktifkan">
+<span class="material-symbols-outlined text-sm">block</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors" data-role="Pengguna" data-status="Aktif">
+<td class="py-space-md px-space-md flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-primary-container/40 text-on-surface flex items-center justify-center font-bold text-title-sm">NP</div>
+<div>
+<div class="font-medium text-on-surface">Nabila Putri</div>
+<div class="text-body-sm text-on-surface-variant">nabila.putri@univ-riau.ac.id</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-2.5 py-1 bg-surface-container text-on-surface-variant rounded-full text-label-sm font-medium">Pengguna</span>
+</td>
+<td class="py-space-md px-space-md text-on-surface-variant">10 Agu 2023</td>
+<td class="py-space-md px-space-md text-on-surface-variant">3 hari lalu</td>
+<td class="py-space-md px-space-md">
+<span class="px-2.5 py-1 bg-tertiary-fixed-dim/20 text-on-tertiary-container rounded-full text-label-sm font-medium">Aktif</span>
+</td>
+<td class="py-space-md px-space-md text-right relative">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-on-surface-variant" onclick="openDetailDrawer('Nabila Putri', 'nabila.putri@univ-riau.ac.id', 'Pengguna', 'Aktif', 'USR-004', '10 Agu 2023', '3 hari lalu')" title="Detail">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-on-surface-variant" onclick="openEditModal('Nabila Putri', 'nabila.putri@univ-riau.ac.id', 'Pengguna', 'Aktif')" title="Edit">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-error" onclick="openStatusDialog('Nabila Putri', 'Nonaktif')" title="Nonaktifkan">
+<span class="material-symbols-outlined text-sm">block</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors" data-role="Pengguna" data-status="Nonaktif">
+<td class="py-space-md px-space-md flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-outline-variant text-on-surface-variant flex items-center justify-center font-bold text-title-sm">FR</div>
+<div>
+<div class="font-medium text-on-surface">Fajar Ramadhan</div>
+<div class="text-body-sm text-on-surface-variant">fajar.ramadhan@private.com</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-2.5 py-1 bg-surface-container text-on-surface-variant rounded-full text-label-sm font-medium">Pengguna</span>
+</td>
+<td class="py-space-md px-space-md text-on-surface-variant">14 Sep 2023</td>
+<td class="py-space-md px-space-md text-on-surface-variant">1 bulan lalu</td>
+<td class="py-space-md px-space-md">
+<span class="px-2.5 py-1 bg-error-container text-on-error-container rounded-full text-label-sm font-medium">Nonaktif</span>
+</td>
+<td class="py-space-md px-space-md text-right relative">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-on-surface-variant" onclick="openDetailDrawer('Fajar Ramadhan', 'fajar.ramadhan@private.com', 'Pengguna', 'Nonaktif', 'USR-005', '14 Sep 2023', '1 bulan lalu')" title="Detail">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-on-surface-variant" onclick="openEditModal('Fajar Ramadhan', 'fajar.ramadhan@private.com', 'Pengguna', 'Nonaktif')" title="Edit">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+<button class="p-1 hover:bg-surface-container-high rounded-lg text-tertiary-container" onclick="openStatusDialog('Fajar Ramadhan', 'Aktif')" title="Aktifkan">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Footer -->
+<div class="flex flex-col sm:flex-row items-center justify-between pt-space-md border-t border-outline-variant/10 gap-space-md">
+<span class="text-body-sm text-on-surface-variant">Menampilkan 1-5 dari 128 pengguna</span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 bg-surface-container-low rounded-lg text-body-sm text-on-surface disabled:opacity-50" disabled="">Sebelumnya</button>
+<button class="px-space-sm py-1 bg-primary text-on-primary rounded-lg text-body-sm">1</button>
+<button class="px-space-sm py-1 bg-surface-container-low hover:bg-surface-container-high rounded-lg text-body-sm text-on-surface">2</button>
+<button class="px-space-sm py-1 bg-surface-container-low hover:bg-surface-container-high rounded-lg text-body-sm text-on-surface">3</button>
+<span class="px-space-sm text-on-surface-variant">...</span>
+<button class="px-space-sm py-1 bg-surface-container-low hover:bg-surface-container-high rounded-lg text-body-sm text-on-surface">26</button>
+<button class="px-space-sm py-1 bg-surface-container-low hover:bg-surface-container-high rounded-lg text-body-sm text-on-surface">Selanjutnya</button>
+</div>
+</div>
+</div>
+<!-- User Activity Section -->
+<div class="bg-surface rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h2 class="text-headline-sm font-semibold text-on-surface">Aktivitas Administrasi Pengguna</h2>
+<span class="text-label-sm text-on-surface-variant">Real-time Log</span>
+</div>
+<div class="flex flex-col divide-y divide-outline-variant/10">
+<div class="py-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-tertiary-container bg-tertiary-fixed-dim/20 p-2 rounded-xl">person_add</span>
+<div>
+<p class="text-body-md text-on-surface font-medium">Akun baru berhasil ditambahkan: <span class="text-primary font-semibold">Nabila Putri</span></p>
+<p class="text-body-sm text-on-surface-variant">Oleh: Andi Pratama (Administrator)</p>
+</div>
+</div>
+<span class="text-body-sm text-on-surface-variant">10 Agu 2023, 14:22</span>
+</div>
+<div class="py-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-error bg-error-container p-2 rounded-xl">block</span>
+<div>
+<p class="text-body-md text-on-surface font-medium">Akun dinonaktifkan: <span class="text-error font-semibold">Fajar Ramadhan</span></p>
+<p class="text-body-sm text-on-surface-variant">Oleh: Andi Pratama (Administrator)</p>
+</div>
+</div>
+<span class="text-body-sm text-on-surface-variant">14 Sep 2023, 09:15</span>
+</div>
+<div class="py-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-secondary bg-secondary-container p-2 rounded-xl">manage_accounts</span>
+<div>
+<p class="text-body-md text-on-surface font-medium">Perubahan peran akses untuk: <span class="text-secondary font-semibold">Siti Rahmawati</span></p>
+<p class="text-body-sm text-on-surface-variant">Oleh: Andi Pratama (Administrator)</p>
+</div>
+</div>
+<span class="text-body-sm text-on-surface-variant">05 Mar 2023, 11:00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- MODAL: Tambah Pengguna -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm hidden flex items-center justify-center p-space-md" id="addModal">
+<div class="bg-surface rounded-xl shadow-xl w-full max-w-lg p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="text-headline-sm font-semibold text-on-surface">Tambah Pengguna Baru</h3>
+<button class="p-1 hover:bg-surface-container-high rounded-full text-on-surface-variant" onclick="closeAddModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<form class="flex flex-col gap-space-md" onsubmit="handleFormSubmit(event, 'Pengguna berhasil ditambahkan!')">
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-sm text-on-surface">Nama Lengkap</label>
+<input class="px-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-tertiary-fixed-dim" placeholder="Masukkan nama lengkap" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-sm text-on-surface">Alamat Email</label>
+<input class="px-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-tertiary-fixed-dim" placeholder="nama@instansi.go.id" required="" type="email"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-sm text-on-surface">Kata Sandi</label>
+<input class="px-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-tertiary-fixed-dim" placeholder="••••••••" required="" type="password"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-sm text-on-surface">Konfirmasi Kata Sandi</label>
+<input class="px-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-tertiary-fixed-dim" placeholder="••••••••" required="" type="password"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-sm text-on-surface">Peran Pengguna</label>
+<select class="px-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none">
+<option value="Pengguna">Pengguna (Umum/Peneliti)</option>
+<option value="Administrator">Administrator</option>
+</select>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="text-body-md text-on-surface">Status Aktif</span>
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-tertiary-fixed-dim" type="checkbox"/>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-sm">
+<button class="px-space-md py-2 bg-surface-container-low hover:bg-surface-container-high rounded-xl text-label-md text-on-surface transition-all" onclick="closeAddModal()" type="button">Batal</button>
+<button class="px-space-md py-2 bg-primary hover:bg-secondary text-on-primary rounded-xl text-label-md transition-all" type="submit">Simpan Pengguna</button>
+</div>
+</form>
+</div>
+</div>
+<!-- MODAL: Edit Pengguna -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm hidden flex items-center justify-center p-space-md" id="editModal">
+<div class="bg-surface rounded-xl shadow-xl w-full max-w-lg p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="text-headline-sm font-semibold text-on-surface">Edit Informasi Pengguna</h3>
+<button class="p-1 hover:bg-surface-container-high rounded-full text-on-surface-variant" onclick="closeEditModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<form class="flex flex-col gap-space-md" onsubmit="handleFormSubmit(event, 'Perubahan berhasil disimpan!')">
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-sm text-on-surface">Nama Lengkap</label>
+<input class="px-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-tertiary-fixed-dim" id="editName" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-sm text-on-surface">Alamat Email</label>
+<input class="px-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-tertiary-fixed-dim" id="editEmail" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-sm text-on-surface">Peran Pengguna</label>
+<select class="px-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none" id="editRole">
+<option value="Administrator">Administrator</option>
+<option value="Pengguna">Pengguna</option>
+</select>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="text-label-sm text-on-surface">Status Akun</label>
+<select class="px-space-md py-2 bg-surface-container-low rounded-xl text-body-md text-on-surface focus:outline-none" id="editStatus">
+<option value="Aktif">Aktif</option>
+<option value="Nonaktif">Nonaktif</option>
+</select>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-sm">
+<button class="px-space-md py-2 bg-surface-container-low hover:bg-surface-container-high rounded-xl text-label-md text-on-surface transition-all" onclick="closeEditModal()" type="button">Batal</button>
+<button class="px-space-md py-2 bg-primary hover:bg-secondary text-on-primary rounded-xl text-label-md transition-all" type="submit">Simpan Perubahan</button>
+</div>
+</form>
+</div>
+</div>
+<!-- MODAL: Status Confirmation Dialog -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm hidden flex items-center justify-center p-space-md" id="statusDialog">
+<div class="bg-surface rounded-xl shadow-xl w-full max-w-sm p-space-lg flex flex-col gap-space-md text-center">
+<div class="w-12 h-12 rounded-full bg-error-container text-error flex items-center justify-center mx-auto">
+<span class="material-symbols-outlined text-2xl">warning</span>
+</div>
+<h3 class="text-headline-sm font-semibold text-on-surface" id="statusDialogTitle">Konfirmasi Perubahan Status</h3>
+<p class="text-body-md text-on-surface-variant" id="statusDialogDesc">Apakah Anda yakin ingin mengubah status pengguna ini?</p>
+<div class="flex items-center justify-center gap-space-sm pt-space-xs">
+<button class="flex-1 px-space-md py-2 bg-surface-container-low hover:bg-surface-container-high rounded-xl text-label-md text-on-surface transition-all" onclick="closeStatusDialog()">Batal</button>
+<button class="flex-1 px-space-md py-2 bg-error text-on-error rounded-xl text-label-md transition-all" onclick="confirmStatusChange()">Ya, Lanjutkan</button>
+</div>
+</div>
+</div>
+<!-- DRAWER: Detail Pengguna -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm hidden" id="detailDrawerOverlay" onclick="closeDetailDrawer()"></div>
+<div class="fixed top-0 right-0 h-full w-full max-w-md bg-surface shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col" id="detailDrawer">
+<div class="p-space-lg border-b border-outline-variant/10 flex items-center justify-between">
+<h3 class="text-headline-sm font-semibold text-on-surface">Detail Pengguna</h3>
+<button class="p-1 hover:bg-surface-container-high rounded-full text-on-surface-variant" onclick="closeDetailDrawer()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-space-lg flex-1 overflow-y-auto flex flex-col gap-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-headline-md" id="drawerAvatar">AP</div>
+<div class="flex flex-col">
+<h4 class="text-title-md font-semibold text-on-surface" id="drawerName">Andi Pratama</h4>
+<span class="text-body-md text-on-surface-variant" id="drawerEmail">andi.pratama@marisel.gov.id</span>
+<span class="text-label-sm text-outline mt-1" id="drawerId">ID: USR-001</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-md p-space-md bg-surface-container-low rounded-xl">
+<div>
+<span class="text-label-sm text-on-surface-variant block mb-1">Peran Akses</span>
+<span class="px-2.5 py-1 bg-primary-container/10 text-primary rounded-full text-label-sm font-medium" id="drawerRole">Administrator</span>
+</div>
+<div>
+<span class="text-label-sm text-on-surface-variant block mb-1">Status Akun</span>
+<span class="px-2.5 py-1 bg-tertiary-fixed-dim/20 text-on-tertiary-container rounded-full text-label-sm font-medium" id="drawerStatus">Aktif</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="text-label-sm text-on-surface-variant">Tanggal Bergabung</span>
+<span class="text-body-md font-medium text-on-surface" id="drawerJoined">12 Jan 2023</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="text-label-sm text-on-surface-variant">Aktivitas Terakhir</span>
+<span class="text-body-md font-medium text-on-surface" id="drawerActivity">Hari ini, 10:45</span>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-md border-t border-outline-variant/10">
+<span class="text-title-sm font-semibold text-on-surface mb-2">Riwayat Login Terakhir</span>
+<div class="flex flex-col gap-space-xs text-body-sm text-on-surface-variant">
+<div class="flex justify-between py-1 border-b border-outline-variant/10">
+<span>IP: 36.75.12.90 (Jakarta)</span>
+<span>Hari ini, 10:45</span>
+</div>
+<div class="flex justify-between py-1 border-b border-outline-variant/10">
+<span>IP: 36.75.12.90 (Jakarta)</span>
+<span>Kemarin, 08:30</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-lg border-t border-outline-variant/10 flex items-center justify-end gap-space-sm">
+<button class="px-space-md py-2 bg-surface-container-low hover:bg-surface-container-high rounded-xl text-label-md text-on-surface transition-all" onclick="closeDetailDrawer(); openEditModalFromDrawer()">Edit Pengguna</button>
+<button class="px-space-md py-2 bg-primary hover:bg-secondary text-on-primary rounded-xl text-label-md transition-all" onclick="closeDetailDrawer()">Tutup</button>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 bg-primary text-on-primary px-space-lg py-space-sm rounded-xl shadow-xl transform translate-y-20 opacity-0 transition-all duration-300 flex items-center gap-space-sm" id="toast">
+<span class="material-symbols-outlined text-tertiary-fixed-dim">check_circle</span>
+<span class="text-body-md font-medium" id="toastMessage">Aksi berhasil dilakukan</span>
+</div>
+<!-- JavaScript Interactivity -->
+<script>
+    function filterTable() {
+      const input = document.getElementById('searchInput').value.toLowerCase();
+      const roleFilter = document.getElementById('roleFilter').value;
+      const statusFilter = document.getElementById('statusFilter').value;
+      const table = document.getElementById('userTable');
+      const rows = table.getElementsByTagName('tr');
+
+      for (let i = 1; i < rows.length; i++) {
+        const row = rows[i];
+        const text = row.innerText.toLowerCase();
+        const role = row.getAttribute('data-role');
+        const status = row.getAttribute('data-status');
+
+        let matchesSearch = text.includes(input);
+        let matchesRole = !roleFilter || role === roleFilter;
+        let matchesStatus = !statusFilter || status === statusFilter;
+
+        if (matchesSearch && matchesRole && matchesStatus) {
+          row.style.display = "";
+        } else {
+          row.style.display = "none";
+        }
+      }
+    }
+
+    function filterTableByCard(type) {
+      document.getElementById('searchInput').value = "";
+      if (type === 'all') {
+        document.getElementById('roleFilter').value = "";
+        document.getElementById('statusFilter').value = "";
+      } else if (type === 'Administrator' || type === 'Pengguna') {
+        document.getElementById('roleFilter').value = type;
+        document.getElementById('statusFilter').value = "";
+      } else if (type === 'Nonaktif') {
+        document.getElementById('roleFilter').value = "";
+        document.getElementById('statusFilter').value = "Nonaktif";
+      }
+      filterTable();
+    }
+
+    function resetFilters() {
+      document.getElementById('searchInput').value = "";
+      document.getElementById('roleFilter').value = "";
+      document.getElementById('statusFilter').value = "";
+      filterTable();
+    }
+
+    function openAddModal() {
+      document.getElementById('addModal').classList.remove('hidden');
+    }
+
+    function closeAddModal() {
+      document.getElementById('addModal').classList.add('hidden');
+    }
+
+    function openEditModal(name, email, role, status) {
+      document.getElementById('editName').value = name;
+      document.getElementById('editEmail').value = email;
+      document.getElementById('editRole').value = role;
+      document.getElementById('editStatus').value = status;
+      document.getElementById('editModal').classList.remove('hidden');
+    }
+
+    function closeEditModal() {
+      document.getElementById('editModal').classList.add('hidden');
+    }
+
+    let currentSelectedUser = '';
+    function openStatusDialog(name, targetStatus) {
+      currentSelectedUser = name;
+      document.getElementById('statusDialogTitle').innerText = targetStatus === 'Nonaktif' ? 'Nonaktifkan Akun?' : 'Aktifkan Akun?';
+      document.getElementById('statusDialogDesc').innerText = `Apakah Anda yakin ingin mengubah status ${name} menjadi ${targetStatus}?`;
+      document.getElementById('statusDialog').classList.remove('hidden');
+    }
+
+    function closeStatusDialog() {
+      document.getElementById('statusDialog').classList.add('hidden');
+    }
+
+    function confirmStatusChange() {
+      closeStatusDialog();
+      showToast(`Status pengguna ${currentSelectedUser} berhasil diubah!`);
+    }
+
+    function openDetailDrawer(name, email, role, status, id, joined, activity) {
+      document.getElementById('drawerName').innerText = name;
+      document.getElementById('drawerEmail').innerText = email;
+      document.getElementById('drawerRole').innerText = role;
+      document.getElementById('drawerStatus').innerText = status;
+      document.getElementById('drawerId').innerText = `ID: ${id}`;
+      document.getElementById('drawerJoined').innerText = joined;
+      document.getElementById('drawerActivity').innerText = activity;
+      
+      const initials = name.split(' ').map(n => n[0]).join('').substring(0,2).toUpperCase();
+      document.getElementById('drawerAvatar').innerText = initials;
+
+      document.getElementById('detailDrawerOverlay').classList.remove('hidden');
+      document.getElementById('detailDrawer').classList.remove('translate-x-full');
+    }
+
+    function closeDetailDrawer() {
+      document.getElementById('detailDrawerOverlay').classList.add('hidden');
+      document.getElementById('detailDrawer').classList.add('translate-x-full');
+    }
+
+    function openEditModalFromDrawer() {
+      const name = document.getElementById('drawerName').innerText;
+      const email = document.getElementById('drawerEmail').innerText;
+      const role = document.getElementById('drawerRole').innerText;
+      const status = document.getElementById('drawerStatus').innerText;
+      openEditModal(name, email, role, status);
+    }
+
+    function handleFormSubmit(event, message) {
+      event.preventDefault();
+      closeAddModal();
+      closeEditModal();
+      showToast(message);
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMessage').innerText = message;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 3000);
+    }
+  </script>
+</div></main></div></body></html>

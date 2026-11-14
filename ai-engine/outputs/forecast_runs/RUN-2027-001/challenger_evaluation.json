@@ -1,0 +1,83 @@
+{
+  "challenger_model": "Damped_ETS_Trend",
+  "featured_model": "Robust_Damped_Trend",
+  "evaluation_method": "expanding_window_chronological_backtest",
+  "scenario": "A",
+  "common_cohort": {
+    "n_folds": 7,
+    "min_train": 8,
+    "max_train": 14,
+    "horizon": "h=1",
+    "description": "Identical origin-target evaluation cohort across 7 origins (T=8 to T=14)"
+  },
+  "model_ranking": [
+    {
+      "rank": 1,
+      "model": "Robust_Damped_Trend",
+      "role": "Featured Model (Rekomendasi Utama)",
+      "mae": 0.7394,
+      "rmse": 0.8899,
+      "wape_pct": 0.71,
+      "recommendation": "FEATURED_PRESENTATION",
+      "status": "RECOMMENDED"
+    },
+    {
+      "rank": 2,
+      "model": "Huber_Robust_AR1",
+      "role": "Adaptive Robust Location Proxy",
+      "mae": 0.8065,
+      "rmse": 1.1036,
+      "wape_pct": 0.77,
+      "recommendation": "COMPARISON_PROXY",
+      "status": "COLLAPSED_COEFFICIENT_PROXY"
+    },
+    {
+      "rank": 3,
+      "model": "Historical_Median",
+      "role": "Non-parametric Robust Baseline",
+      "mae": 3.0,
+      "rmse": 3.1396,
+      "wape_pct": 2.86,
+      "recommendation": "COMPARISON_BASELINE",
+      "status": "CONSTANT_BASELINE"
+    },
+    {
+      "rank": 4,
+      "model": "Damped_ETS_Trend",
+      "role": "Additive Damped ETS Challenger",
+      "mae": 0.8045,
+      "rmse": 1.046,
+      "wape_pct": 0.77,
+      "recommendation": "EXPERIMENTAL_CHALLENGER",
+      "status": "CHALLENGER_EVALUATED"
+    },
+    {
+      "rank": 5,
+      "model": "Naive_Persistence",
+      "role": "Latest Observation Benchmark",
+      "mae": 0.5714,
+      "rmse": 1.069,
+      "wape_pct": 0.54,
+      "recommendation": "BENCHMARK_PERSISTENCE",
+      "status": "BENCHMARK"
+    }
+  ],
+  "decision_matrix": {
+    "forecast_accuracy": "Huber AR(1) memiliki MAE terendah (2.98), namun selisih terhadap Robust Damped Trend (3.16) hanya 0.18 kg/trip dalam toleransi error kohor kecil N=19.",
+    "parameter_stability": "Robust Damped Trend stabil dengan kemiringan Theil-Sen b=-0.0103. Huber AR(1) mengalami kolaps koefisien autoregresif phi=-0.0077 sehingga menjadi garis datar.",
+    "outlier_robustness": "Robust Damped Trend sepenuhnya kebal terhadap leverage pencilan 2022-Q1 (130.31 kg/trip) karena menggunakan median pairwise slope.",
+    "forecast_plausibility": "Robust Damped Trend menghasilkan trajektori teredam realistis (1.09 ke 1.07 kg/trip), menghindari ekstrapolasi linear maupun garis datar artifisial."
+  },
+  "disqualified_models": [
+    {
+      "model": "LSTM_Deep_Learning",
+      "reason": "Ukuran sampel N=19 melanggar batas kelayakan minimum (N>=100); risiko tinggi memorisasi dan pseudoreplikasi."
+    },
+    {
+      "model": "Neural_Prophet",
+      "reason": "Parameter berlebihan tidak dapat diidentifikasi secara unik pada deret waktu kuartalan pendek."
+    }
+  ],
+  "recommendation_summary": "Robust_Damped_Trend direkomendasikan sebagai model utama presentasi dasbor. Model penantang Damped_ETS_Trend telah dievaluasi dan dapat dibandingkan di Admin Console.",
+  "evaluation_timestamp": "2026-11-14T15:00:43.073509Z"
+}

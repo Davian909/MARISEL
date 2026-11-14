@@ -1,0 +1,11 @@
+model,model_type,training_window,scen_a_h1_mae,scen_a_h1_rmse,scen_a_h1_wape,scen_a_h1_count,scen_b_h1_mae,scen_b_h1_rmse,scen_b_h1_wape,scen_b_h1_count,scen_b2_h1_mae,scen_b2_h1_rmse,scen_b2_h1_wape,scen_b2_h1_count,scen_a_avg_h1_5_mae,scen_b_avg_h1_5_mae,scen_b2_avg_h1_5_mae,beats_persistence_h1_scen_a,beats_persistence_h1_scen_b,beats_persistence_h1_scen_b2
+AR1_Linear,statistical,8,3.1045,5.2293,94.27,11,3.0836,5.3835,85.13,10,3.3063,5.6633,92.96,9,3.4288,3.5652,3.6779,True,True,True
+AR1_Log1p,statistical,8,3.0321,5.4342,92.08,11,3.1543,5.6706,87.08,10,3.2139,5.9133,90.36,9,3.4788,3.7474,3.819,True,True,True
+Drift_Baseline,baseline,8,3.7408,6.3552,113.6,11,4.1149,6.6654,113.6,10,4.104,6.8842,115.39,9,4.0887,4.5789,4.6118,True,True,True
+Historical_Mean,baseline,8,10.9092,11.5814,331.28,11,10.8905,11.6288,300.65,10,11.4083,12.0806,320.75,9,10.7466,10.6171,10.7955,False,False,False
+Historical_Median,baseline,8,3.0183,5.616,91.66,11,3.221,5.8818,88.92,10,3.1973,6.0933,89.89,9,3.6453,4.0238,4.0608,True,True,True
+Huber_Robust_AR1,statistical,8,2.9773,5.4276,90.41,11,3.1187,5.671,86.1,10,3.1548,5.9048,88.7,9,3.5269,3.8261,3.8896,True,True,True
+Naive_Persistence,baseline,8,3.9868,6.4074,121.07,11,4.125,6.6695,113.88,10,4.1153,6.8886,115.7,9,4.7701,4.7662,4.7883,False,False,False
+Ridge_Linear,machine_learning,8,3.9696,5.8638,120.55,11,3.7506,5.8334,103.54,10,4.0854,6.144,114.86,9,4.5602,4.8165,4.9213,True,True,True
+Seasonal_Naive_Lag4,baseline,8,4.8766,7.6703,148.09,11,5.2975,8.0419,146.25,10,5.73,8.4639,161.1,9,4.7861,5.3067,5.1497,False,False,False
+Simple_Exponential_Smoothing,baseline,8,4.0147,6.3339,121.92,11,4.0812,6.558,112.67,10,4.0852,6.78,114.86,9,4.7235,4.7197,4.7444,False,True,True

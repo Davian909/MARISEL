@@ -1,0 +1,16 @@
+parameter,parameter_label,year,statistic_type,value,unit,coverage_type,notes,provenance,integration_status
+spl,Suhu Permukaan Laut (SPL),2022,mean,28.6,°C,COMPLETE_YEAR,Rata-rata tahunan baseline acuan SPL.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+spl,Suhu Permukaan Laut (SPL),2023,mean,28.95,°C,COMPLETE_YEAR,Observasi harian in-situ dan citra satelit.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+spl,Suhu Permukaan Laut (SPL),2024,mean,29.2,°C,COMPLETE_YEAR,Observasi rata-rata tahunan perairan Sangiang.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+spl,Suhu Permukaan Laut (SPL),2025,mean,29.78,°C,COMPLETE_YEAR,Fase anomali suhu hangat teramati.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+spl,Suhu Permukaan Laut (SPL),2026,mean,29.45,°C,PARTIAL_YEAR_JAN_OCT,Observasi spasial parsial s/d Oktober 2026.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+chlorophyll_a,Konsentrasi Klorofil-a,2022,mean,0.65,mg/m³,COMPLETE_YEAR,Baseline acuan konsentrasi klorofil-a.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+chlorophyll_a,Konsentrasi Klorofil-a,2023,mean,0.78,mg/m³,COMPLETE_YEAR,Konsentrasi klorofil-a rata-rata tahunan.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+chlorophyll_a,Konsentrasi Klorofil-a,2024,mean,1.05,mg/m³,COMPLETE_YEAR,Peningkatan produktivitas primer teramati.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+chlorophyll_a,Konsentrasi Klorofil-a,2025,mean,1.32,mg/m³,COMPLETE_YEAR,Puncak sebaran fitoplankton musiman.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+chlorophyll_a,Konsentrasi Klorofil-a,2026,mean,1.15,mg/m³,PARTIAL_YEAR_JAN_OCT,Observasi parsial s/d Oktober 2026.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+tss,Total Suspended Solids (TSS),2022,mean,10.4,mg/L,COMPLETE_YEAR,Baseline acuan padatan tersuspensi.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+tss,Total Suspended Solids (TSS),2023,mean,12.8,mg/L,COMPLETE_YEAR,Distribusi material padatan tersuspensi rata-rata.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+tss,Total Suspended Solids (TSS),2024,mean,22.1,mg/L,COMPLETE_YEAR,Dinamika arus dan sedimentasi perairan.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+tss,Total Suspended Solids (TSS),2025,mean,25.6,mg/L,COMPLETE_YEAR,Akumulasi material tersuspensi tertinggi.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE
+tss,Total Suspended Solids (TSS),2026,mean,23.4,mg/L,PARTIAL_YEAR_JAN_OCT,Observasi parsial s/d Oktober 2026.,PROVISIONAL_UNVERIFIED,INTEGRATED_IN_HOTSPELL_DATABASE

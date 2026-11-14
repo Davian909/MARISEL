@@ -1,0 +1,13 @@
+scenario,model_name,forecast_origin,horizon,bridge_period,predicted_bridge_cpue_kg_per_trip,actual_october_only_reference_kg_per_trip,status,notes
+Scenario_A,Huber_Robust_AR1,2026-Q3,1,2026-Q4,1.6948,1.114,RECURSIVE_BRIDGE_ONLY,Full-quarter equivalent recursive bridge; not a complete observed value and not a 2027 target card.
+Scenario_A,Historical_Median,2026-Q3,1,2026-Q4,1.2034,1.114,RECURSIVE_BRIDGE_ONLY,Full-quarter equivalent recursive bridge; not a complete observed value and not a 2027 target card.
+Scenario_A,Naive_Persistence,2026-Q3,1,2026-Q4,2.5611,1.114,RECURSIVE_BRIDGE_ONLY,Full-quarter equivalent recursive bridge; not a complete observed value and not a 2027 target card.
+Scenario_B,Huber_Robust_AR1,2026-Q3,1,2026-Q4,1.8835,1.114,RECURSIVE_BRIDGE_ONLY,Full-quarter equivalent recursive bridge; not a complete observed value and not a 2027 target card.
+Scenario_B,Historical_Median,2026-Q3,1,2026-Q4,1.2034,1.114,RECURSIVE_BRIDGE_ONLY,Full-quarter equivalent recursive bridge; not a complete observed value and not a 2027 target card.
+Scenario_B,Naive_Persistence,2026-Q3,1,2026-Q4,2.5611,1.114,RECURSIVE_BRIDGE_ONLY,Full-quarter equivalent recursive bridge; not a complete observed value and not a 2027 target card.
+Scenario_B2,Huber_Robust_AR1,2026-Q3,1,2026-Q4,1.691,1.114,RECURSIVE_BRIDGE_ONLY,Full-quarter equivalent recursive bridge; not a complete observed value and not a 2027 target card.
+Scenario_B2,Historical_Median,2026-Q3,1,2026-Q4,1.8822,1.114,RECURSIVE_BRIDGE_ONLY,Full-quarter equivalent recursive bridge; not a complete observed value and not a 2027 target card.
+Scenario_B2,Naive_Persistence,2026-Q3,1,2026-Q4,2.5611,1.114,RECURSIVE_BRIDGE_ONLY,Full-quarter equivalent recursive bridge; not a complete observed value and not a 2027 target card.
+Scenario_A,Robust_Damped_Trend,2026-Q3,1,2026-Q4,1.101,1.114,RECURSIVE_BRIDGE_UNOBSERVED_STATE,Full-quarter equivalent recursive bridge for Robust_Damped_Trend; not complete-quarter actual
+Scenario_B,Robust_Damped_Trend,2026-Q3,1,2026-Q4,1.101,1.114,RECURSIVE_BRIDGE_UNOBSERVED_STATE,Full-quarter equivalent recursive bridge for Robust_Damped_Trend; not complete-quarter actual
+Scenario_B2,Robust_Damped_Trend,2026-Q3,1,2026-Q4,2.0927,1.114,RECURSIVE_BRIDGE_UNOBSERVED_STATE,Full-quarter equivalent recursive bridge for Robust_Damped_Trend; not complete-quarter actual

@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "audit_timestamp": "2026-11-09T00:27:18.159711",
+    "audited_workbook": "D:\\02_Programming\\Project Asik MARISEL\\ai-engine\\data\\raw\\semua tahun (2).xlsx",
+    "expected_workbook": "D:\\02_Programming\\Project Asik MARISEL\\ai-engine\\data\\raw\\semua tahun (1).xlsx",
+    "file_size_bytes": 9664,
+    "checksum_sha256": "4332f7861df46aae9ea4c968aa981333a6f0bcc355600317e003f9849e440dcb",
+    "checksum_md5": "9791e8ef22f46d4e05e937dc818dac83",
+    "auditor_role": "Senior Data Scientist & Statistical Forecasting Reviewer",
+    "target_species": "Selaroides leptolepis (Yellowstripe Scad / Ikan Selar Kuning)",
+    "geographic_scope": "Kabupaten Serang / Banten Regional Statistics (Unverified local Sangiang attribution)"
+  },
+  "readiness_categories": {
+    "LATEST_WORKBOOK_READABLE": {
+      "status": true,
+      "summary": "Workbook successfully read non-destructively; Sheet1 parsed with all 7 rows and 14 columns.",
+      "blocking": false
+    },
+    "QUARTERLY_CATCH_READY": {
+      "status": false,
+      "summary": "Internal quarterly catch sums mismatch annual catch in 2025 (-1,874 kg) and 2026 (+540 kg).",
+      "blocking": true
+    },
+    "ANNUAL_TRIP_READY": {
+      "status": false,
+      "summary": "Annual trip counts for 2024, 2025, and 2026 appear transposed/shifted relative to historical baseline.",
+      "blocking": true
+    },
+    "QUARTERLY_TRIP_READY": {
+      "status": false,
+      "summary": "Quarterly trip counts are derived synthetic allocations (30/20/15/35%), not empirical vessel observations.",
+      "blocking": true
+    },
+    "TRIP_PROVENANCE_VERIFIED": {
+      "status": false,
+      "summary": "Trip counting methodology unverified; labelled as 'jumlah kapal' (vessel count/arrivals) rather than fishing trips.",
+      "blocking": true
+    },
+    "ANNUAL_CPUE_CONSISTENT": {
+      "status": false,
+      "summary": "Mathematical CPUE mismatches in 2024 (recalculated 0.55 vs reported 0.85), 2025 (5.39 vs 1.39), and 2026 (1.39 vs 3.48).",
+      "blocking": true
+    },
+    "QUARTERLY_CPUE_CONSTRUCTION_READY": {
+      "status": false,
+      "summary": "Quarterly CPUE is diagnostically calculable but methodologically distorted by dividing catch by fixed synthetic proportions.",
+      "blocking": true
+    },
+    "QUARTERLY_DATA_TEMPORALLY_COMPLETE": {
+      "status": false,
+      "summary": "2026 coverage is partial (January-October only; Q4 covers only 1 month); Q1 2026 reports zero catch.",
+      "blocking": true
+    },
+    "QUARTERLY_AI_EXPERIMENT_READY": {
+      "status": false,
+      "summary": "Cannot proceed to exploratory AI modeling due to artificial trip dynamics, row transpositions, and catch discrepancies.",
+      "blocking": true
+    },
+    "OPERATIONAL_FORECAST_READY": {
+      "status": false,
+      "summary": "Operational deployment strictly blocked. Data integrity failures preclude automated predictive modeling.",
+      "blocking": true
+    }
+  },
+  "trip_distribution_pattern": {
+    "pattern_detected": true,
+    "proportions_pct": {
+      "q1": 30.0,
+      "q2": 20.0,
+      "q3": 15.0,
+      "q4": 35.0
+    },
+    "variance_across_all_years": 0.05,
+    "classification": "DERIVED_QUARTERLY_TRIPS",
+    "empirical_support": "None. Mathematically impossible under independent real-world fishery trip observations."
+  },
+  "annual_row_transposition_analysis": {
+    "transposition_detected": true,
+    "evidence": {
+      "year_2024": "Trips (6,787) matches 2026 trips from Task 1-4 baseline; reported CPUE (0.85) equals 3,701 / 4,378 (old 2024 trips).",
+      "year_2025": "Catch (23,583 kg) matches old 2026 catch; trips (4,378) matches old 2024 trips; reported CPUE (1.39) equals 3,342 / 2,403 (old 2025).",
+      "year_2026": "Catch (3,342 kg) and trips (2,403) match old 2025 baseline; reported CPUE (3.48) equals 23,583 / 6,787 (old 2026 CPUE)."
+    }
+  },
+  "task_4_3_proceed_recommendation": {
+    "can_proceed_to_task_4_3": false,
+    "preconditions": [
+      "Source owner must resolve the 2024-2026 catch and trip transposition.",
+      "Source owner must reconcile the 2025 quarterly catch deficit (-1,874 kg) and 2026 surplus (+540 kg).",
+      "Source owner must clarify whether empirical daily/monthly trip logs exist to replace the synthetic 30/20/15/35% allocation.",
+      "Clarify 2026 Q4 cutoff date and partial-period treatment."
+    ]
+  }
+}

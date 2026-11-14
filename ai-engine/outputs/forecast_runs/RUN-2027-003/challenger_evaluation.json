@@ -1,0 +1,18 @@
+{
+  "challenger_model": "Damped_ETS_Trend",
+  "evaluation_method": "expanding_window_chronological_backtest",
+  "scenario": "A",
+  "backtest_summary": {
+    "rmse": 1.046032944524192,
+    "mae": 0.8045360811249022,
+    "mape": 0.7682100125532226,
+    "n_folds": 7
+  },
+  "fitted_params": {
+    "alpha": 0.41586204014332206,
+    "beta": 0.4157620401433221,
+    "phi": 0.9958975675106949
+  },
+  "evaluation_timestamp": "2026-11-09T18:47:49.951052Z",
+  "recommendation": "Challenger model evaluated. Review backtest metrics before promoting to featured model."
+}

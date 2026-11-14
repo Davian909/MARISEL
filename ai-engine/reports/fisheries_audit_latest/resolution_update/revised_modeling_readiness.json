@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "update_task": "Task 4.2.1 \u2014 Research Team Resolution & Modeling Methodology Update",
+    "timestamp": "2026-11-09T00:58:15.722127",
+    "authoritative_workbook": "D:\\02_Programming\\Project Asik MARISEL\\ai-engine\\data\\raw\\semua tahun (2).xlsx",
+    "workbook_checksum_sha256": "4332f7861df46aae9ea4c968aa981333a6f0bcc355600317e003f9849e440dcb",
+    "target_species": "Selaroides leptolepis (Yellowstripe Scad / Ikan Selar Kuning)",
+    "geographic_scope": "Regional Dinas Kelautan dan Perikanan (DKP) Serang Regency / Banten"
+  },
+  "research_team_decisions": {
+    "decision_1_latest_workbook_accepted": {
+      "status": "CONFIRMED",
+      "description": "Latest workbook values accepted as authoritative. No row swapping or transposition applied."
+    },
+    "decision_2_derived_trips_accepted": {
+      "status": "CONFIRMED",
+      "description": "Derived quarterly trip allocations (30/20/15/35%) used as DERIVED_QUARTERLY_TRIPS."
+    },
+    "decision_3_q1_2026_zero_retained": {
+      "status": "CONFIRMED",
+      "description": "Source zero retained for Q1 2026 under discrepancy classification. Scenarios A & B defined."
+    },
+    "decision_4_2026_cutoff_confirmed": {
+      "status": "CONFIRMED",
+      "description": "2026 cutoff confirmed at October 2026. Q4 is partial; Q3 is latest complete quarterly origin."
+    }
+  },
+  "granular_readiness_classifications": {
+    "source_file_integrity": {
+      "classification": "LATEST_WORKBOOK_ACCEPTED_AS_PRIMARY_SOURCE",
+      "status": true,
+      "summary": "Authoritative workbook verified intact (9,664 bytes, SHA-256 confirmed)."
+    },
+    "arithmetic_consistency": {
+      "classification": "SOURCE_ACCEPTED_BUT_INTERNALLY_INCONSISTENT",
+      "status": false,
+      "summary": "Annual CPUE discrepancies in 2024-2026; catch reconciliation gaps in 2025 (-1,874 kg) and 2026 (+540 kg)."
+    },
+    "trip_provenance": {
+      "classification": "DERIVED_QUARTERLY_TRIPS",
+      "status": false,
+      "summary": "Quarterly effort is synthetic 30/20/15/35% allocation, not empirical dock logs."
+    },
+    "cpue_construction_feasibility": {
+      "classification": "PROVISIONAL_QUARTERLY_CPUE_CONSTRUCTIBLE",
+      "status": true,
+      "summary": "Provisional quarterly CPUE series can be constructed for all 20 quarters with explicit diagnostic flags."
+    },
+    "exploratory_modeling_eligibility": {
+      "classification": "EXPLORATORY_MODELING_CONDITIONALLY_ALLOWED",
+      "status": true,
+      "summary": "Task 4.3 exploratory preprocessing and baseline comparison conditionally permitted under sensitivity scenarios A, B, and C."
+    },
+    "operational_forecasting_readiness": {
+      "classification": "OPERATIONAL_QUARTERLY_FORECAST_NOT_VALIDATED",
+      "status": false,
+      "summary": "Operational deployment strictly blocked. Synthetic effort, catch gaps, and 5-step horizon prevent operational claims."
+    }
+  },
+  "task_4_3_sensitivity_scenarios": {
+    "scenario_a_primary_provisional": {
+      "name": "Primary Provisional Dataset",
+      "description": "Latest source catch values, DERIVED_QUARTERLY_TRIPS, Q1 2026 zero retained, Q4 2026 target excluded.",
+      "total_observations": 20,
+      "training_target_eligible_observations": 18
+    },
+    "scenario_b_q1_exclusion": {
+      "name": "Q1 2026 Target Exclusion Sensitivity Dataset",
+      "description": "Same source and trips, but Q1 2026 excluded from training target (without substituting Q2).",
+      "total_observations": 20,
+      "training_target_eligible_observations": 17
+    },
+    "scenario_c_annual_reference": {
+      "name": "Annual Reference Dataset",
+      "description": "Latest annual catch & trips, recalculated CPUE (40.51, 2.36, 0.55, 5.39, 1.39 kg/trip), 2026 partial-year.",
+      "total_observations": 5,
+      "training_target_eligible_observations": 4
+    }
+  },
+  "task_4_3_proceed_recommendation": {
+    "can_proceed_to_task_4_3_exploratory": true,
+    "can_proceed_to_operational_deployment": false,
+    "required_safeguards": [
+      "Evaluate all three sensitivity scenarios (A, B, C) in parallel.",
+      "Never substitute Q2 2026 for Q1 2026.",
+      "Exclude Q4 2026 from complete-quarter training targets.",
+      "Maintain horizon-specific backtesting for 5-step horizon to 2027.",
+      "Preserve all data quality flags and unverified denominator labels."
+    ]
+  }
+}

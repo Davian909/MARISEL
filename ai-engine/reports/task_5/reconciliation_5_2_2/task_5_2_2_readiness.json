@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "task": "Task 5.2.2 Cross-Task Data Provenance Reconciliation & Final Model Readiness Review",
+    "timestamp": "2026-11-09T02:25:00",
+    "authoritative_source": "ai-engine/data/raw/semua tahun (2).xlsx",
+    "authoritative_sha256": "4332f7861df46aae9ea4c968aa981333a6f0bcc355600317e003f9849e440dcb"
+  },
+  "readiness_classifications": {
+    "AUTHORITATIVE_SOURCE_TRACEABLE": true,
+    "Q4_2026_CATCH_DISCREPANCY_RESOLVED": true,
+    "Q1_2026_EFFORT_DISCREPANCY_RESOLVED": true,
+    "CROSS_TASK_DATA_LINEAGE_VERIFIED": true,
+    "STATISTICAL_TESTS_SEPARATELY_VERIFIED": true,
+    "HUBER_FORMULATION_APPROPRIATE": false,
+    "TASK_5_METRICS_REMAIN_VALID": true,
+    "TASK_5_REEVALUATION_REQUIRED": false,
+    "ROBUST_SUPERIOR_MODEL_ESTABLISHED": false,
+    "FIVE_STEP_FORECAST_EVIDENCE_SUFFICIENT": false,
+    "OPERATIONAL_FORECAST_NOT_VALIDATED": true
+  },
+  "reconciliation_findings": {
+    "q4_2026_catch": {
+      "authoritative_value_cell_j7": 938,
+      "dataset_value": 938,
+      "prose_report_error_value": 4000,
+      "status": "RESOLVED_NARRATIVE_DISCREPANCY",
+      "impact_on_metrics": "NONE (excluded from complete quarterly evaluation)"
+    },
+    "q1_2026_effort": {
+      "authoritative_value_cell_c7": 721,
+      "dataset_value": 721,
+      "prose_report_error_value": 1,
+      "status": "RESOLVED_NARRATIVE_DISCREPANCY",
+      "impact_on_metrics": "NONE (CPUE is 0.0000 regardless; dataset already used 721)"
+    },
+    "statistical_tests": {
+      "paired_head_to_head_origins": 11,
+      "huber_wins": 6,
+      "median_wins": 5,
+      "exact_two_sided_sign_test_p_value": 1.0,
+      "wilcoxon_signed_rank_statistic_w": 30.0,
+      "wilcoxon_signed_rank_p_value": 0.83105,
+      "conclusion": "PRACTICALLY_COMPETITIVE_NO_STATISTICAL_SUPERIORITY"
+    },
+    "huber_formulation": {
+      "implemented_delta": 1.345,
+      "residual_scale_standardized": false,
+      "fitted_slope_phi": -0.007,
+      "functional_behavior": "ROBUST_LOCATION_ESTIMATOR_SIMILAR_TO_MEDIAN"
+    }
+  }
+}

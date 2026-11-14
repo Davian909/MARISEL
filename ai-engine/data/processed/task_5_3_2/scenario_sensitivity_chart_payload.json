@@ -1,0 +1,60 @@
+{
+  "chart_id": "graph_3_scenario_sensitivity",
+  "chart_title": "Sensitivitas Prediksi Berdasarkan Skenario",
+  "chart_subtitle": "Dampak Perlakuan Data Nol 2026-Q1 pada Model Robust_Damped_Trend",
+  "chart_type": "grouped_bar",
+  "x_axis": {
+    "title": "Kuartal Target 2027",
+    "categories": [
+      "2027-Q1",
+      "2027-Q2",
+      "2027-Q3",
+      "2027-Q4"
+    ]
+  },
+  "y_axis": {
+    "title": "CPUE Terprediksi (kg/trip)",
+    "min": 0.0,
+    "max": 2.5
+  },
+  "model_selected": "Robust_Damped_Trend",
+  "series": [
+    {
+      "name": "Skenario A (Observasi Nol Disertakan Penuh)",
+      "color": "#3B82F6",
+      "data": [
+        1.0926,
+        1.0851,
+        1.0783,
+        1.0722
+      ]
+    },
+    {
+      "name": "Skenario B (Observasi Nol Dikecualikan dari Target)",
+      "color": "#10B981",
+      "data": [
+        1.0926,
+        1.0851,
+        1.0783,
+        1.0722
+      ]
+    },
+    {
+      "name": "Skenario B2 (Observasi Nol Dikecualikan dari Tren)",
+      "color": "#EC4899",
+      "data": [
+        2.1243,
+        2.1527,
+        2.1783,
+        2.2013
+      ]
+    }
+  ],
+  "spread_analysis": {
+    "quarter_max_sensitivity": "2027-Q4",
+    "max_spread_kg_per_trip": 1.1291,
+    "min_spread_kg_per_trip": 1.0317,
+    "average_spread_kg_per_trip": 1.0821,
+    "spread_explanation": "Pada Skenario B2, penghilangan observasi nol pada 2026-Q1 membalik kemiringan tren Theil-Sen dari negatif (-0.0103) menjadi positif (+0.0390), menaikkan tingkat prediksi dari ~1.08 menjadi ~2.18 kg/trip."
+  }
+}

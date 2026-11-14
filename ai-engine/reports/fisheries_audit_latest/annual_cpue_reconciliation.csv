@@ -1,0 +1,6 @@
+year,reported_annual_catch_kg,reported_annual_trips,reported_cpue_text,reported_cpue_numeric,recalculated_cpue_from_reported_catch,recalculated_cpue_from_quarterly_sum,absolute_difference,percentage_difference_pct,validation_status,provenance_diagnosis
+2022,356941,8812,"40,51 kg/trip.",40.51,40.5062,40.5062,0.0038,-0.01,MATCH,"Mathematical consistency confirmed between reported catch, trips, and CPUE."
+2023,13456,5711,2.36 kg/trip.,2.36,2.3562,2.3562,0.0038,-0.16,MATCH,"Mathematical consistency confirmed between reported catch, trips, and CPUE."
+2024,3701,6787,0.85 kg/trip,0.85,0.5453,0.5453,0.3047,-35.85,CRITICAL_MISMATCH,"Trips (6,787) was swapped with old 2026 trips, while reported CPUE (0.85) remains 3701/4378."
+2025,23583,4378,1.39 kg/trip,1.39,5.3867,4.9587,3.9967,287.53,CRITICAL_MISMATCH,"Catch (23,583) from old 2026 combined with trips (4,378) from old 2024; reported CPUE (1.39) remains old 2025."
+2026,3342,2403,3.48 kg/trip,3.48,1.3908,1.6155,2.0892,-60.04,CRITICAL_MISMATCH,"Catch (3,342) and trips (2,403) from old 2025; reported CPUE (3.48) remains old 2026."

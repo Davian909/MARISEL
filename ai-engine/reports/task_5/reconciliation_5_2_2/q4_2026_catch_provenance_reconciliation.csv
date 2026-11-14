@@ -1,0 +1,8 @@
+attribute,value,source_provenance,reconciliation_notes
+Target Quarter,2026-Q4 (October only),DKP Kabupaten Serang / KKP,Represents partial reporting through October 2026 (1 month only).
+Authoritative Workbook Cell,Sheet1!J7,semua tahun (2).xlsx,Header 'triwulan 4 - jumlah tangkapan/kg'. Raw cell string: '938'.
+Authoritative Raw Value,938 kg,semua tahun (2).xlsx,Exactly 938 kg reported for Q4 2026.
+Task 4.3 Processed Dataset Value,938 kg,scenario_A_quarterly_cpue.csv (row 20),"Catch = 938, Trips = 842, CPUE = 1.1140 kg/trip. Target eligible = False."
+Task 5 Model Input Status,EXCLUDED,chronological_evaluator.py,Excluded from all 19 complete-quarter training folds and target evaluation sets.
+Task 5.2.1 Narrative Report Prose,"4,000 kg",task_5_2_1_audit_executive_summary.md / data_integrity_verification.md,"Discrepancy: narrative reporting error in markdown text; 4,000 kg never existed in Excel or CSV."
+Resolved Authoritative Value,938 kg,Authoritative Source Sheet1!J7,Verified source value is 938 kg. Zero impact on Task 5 models/metrics because Q4 2026 was excluded.

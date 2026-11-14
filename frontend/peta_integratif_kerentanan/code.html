@@ -1,0 +1,536 @@
+﻿<!DOCTYPE html>
+
+<html lang="id" class="notranslate" translate="no"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-error-container": "#93000a", "outline": "#73777f", "on-error": "#ffffff", "outline-variant": "#c3c6cf", "tertiary-fixed": "#70f7ee", "on-secondary-container": "#005979", "surface-bright": "#f7f9ff", "on-tertiary-fixed": "#00201e", "on-primary": "#ffffff", "error-container": "#ffdad6", "surface-container-high": "#d9eaff", "surface-container-lowest": "#ffffff", "secondary": "#00668a", "surface-dim": "#c8dcf4", "tertiary-fixed-dim": "#4edad2", "inverse-primary": "#acc9f2", "on-surface": "#081d2e", "tertiary-container": "#00302d", "background": "#f7f9ff", "on-primary-fixed": "#001c38", "on-secondary-fixed": "#001e2c", "inverse-on-surface": "#e8f2ff", "secondary-fixed": "#c4e7ff", "on-secondary-fixed-variant": "#004c69", "surface-variant": "#d1e5fc", "on-primary-container": "#7793ba", "on-tertiary-container": "#00a29b", "primary-container": "#082b4c", "inverse-surface": "#1f3244", "primary-fixed-dim": "#acc9f2", "secondary-container": "#7bd0ff", "surface-tint": "#446084", "primary": "#00162e", "primary-fixed": "#d3e4ff", "on-surface-variant": "#43474e", "secondary-fixed-dim": "#7bd0ff", "tertiary": "#001918", "surface-container": "#e3efff", "on-secondary": "#ffffff", "surface-container-low": "#edf4ff", "on-background": "#081d2e", "on-tertiary-fixed-variant": "#00504c", "surface": "#f7f9ff", "surface-container-highest": "#d1e5fc", "on-primary-fixed-variant": "#2b486b", "error": "#ba1a1a", "on-tertiary": "#ffffff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xl": "2.5rem", "margin": "2rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "gutter": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem" }, "fontFamily": { "headline-lg": ["Inter"], "headline-sm": ["Inter"], "headline-md": ["Inter"], "headline-lg-mobile": ["Inter"], "title-sm": ["Inter"], "display-xl-mobile": ["Inter"], "body-md": ["Inter"], "label-sm": ["Inter"], "label-md": ["Inter"], "title-md": ["Inter"], "body-lg": ["Inter"], "body-sm": ["Inter"], "display-xl": ["Inter"] }, "fontSize": { "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "title-sm": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "display-xl-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }], "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "display-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } }</script><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-surface font-body text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><div class="flex items-center gap-6"><div class="flex items-center gap-2"><img alt="MARISEL Logo" class="" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD85fE6a_17FGqvczYxMo3yL8abxCNjeBSEZlVFRzyz7ExFLbf5eYfja2AP89ckU5dZ3wC6dWeVmRKUcaUzQMKXzakXyJiasAVtzF4si0a8W-8XQ_N46pQ9GNXAfY7x8OjqRGmYt73HQg6OshT4iTxndMlnAC0Zm_S1GhmmV47VnMFfIZuJw8ii5rPW9B3j0qxnXTRdFNWkYYiATemJt6-zZNsICc7t3Rl1Ro0DZ6afbB96pkeIf8w" style="max-width: 135px; height: 34px; object-fit: contain;"/></div><span class="hidden lg:inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-surface-container-high text-on-surface">Perairan sekitar Pulau Sangiang, Banten</span></div><nav class="hidden xl:flex items-center gap-6" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-lg px-3 py-1.5"><a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="dashboard" href="#">Dashboard</a><a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="hotspell-lingkungan" href="#">Hotspell &amp; Lingkungan</a><a aria-current="page" class="transition-colors bg-primary-container text-on-primary-container font-bold rounded-lg px-3 py-1.5" data-path="smart-catch-forecast" href="#">Smart Catch Forecast</a><a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="peta-integratif-kerentanan" href="#">Peta Integratif Kerentanan</a><a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="publikasi-data" href="#">Publikasi Data</a></nav><div class="flex items-center gap-4"><div class="relative"><button class="p-2 text-on-surface-variant hover:text-on-surface transition-colors relative" onclick="toggleNotificationDropdown(event)"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><div class="absolute right-0 mt-2 w-80 bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.08)] py-3 px-3 hidden z-50 border border-outline-variant/20" id="notification-dropdown"><div class="flex items-center justify-between pb-2 mb-2 border-b border-outline-variant/20"><span class="font-bold text-sm text-on-surface">Pemberitahuan</span><button class="text-xs text-secondary font-semibold hover:underline" onclick="markAllRead()">Tandai Semua Dibaca</button></div><div class="space-y-2 max-h-64 overflow-y-auto"><div class="p-2 rounded-lg hover:bg-surface-container cursor-pointer flex gap-3 items-start relative bg-surface-container-low"><span class="material-symbols-outlined text-secondary text-lg mt-0.5">waves</span><div class="flex-1"><p class="text-xs font-bold text-on-surface">Peringatan Hotspell Aktif</p><p class="text-[11px] text-on-surface-variant">Suhu permukaan laut meningkat di Sangiang Utara.</p><span class="text-[10px] text-on-surface-variant mt-1 block">10 menit lalu</span></div><span class="w-2 h-2 rounded-full bg-error absolute top-3 right-2"></span></div><div class="p-2 rounded-lg hover:bg-surface-container cursor-pointer flex gap-3 items-start relative"><span class="material-symbols-outlined text-secondary text-lg mt-0.5">phishing</span><div class="flex-1"><p class="text-xs font-bold text-on-surface">Smart Catch Forecast Diperbarui</p><p class="text-[11px] text-on-surface-variant">Rekomendasi area Blok B-3 siap.</p><span class="text-[10px] text-on-surface-variant mt-1 block">1 jam lalu</span></div></div></div><div class="pt-2 mt-2 border-t border-outline-variant/20 text-center"><a class="text-xs font-semibold text-secondary hover:underline" href="#">Lihat Semua</a></div></div></div><div class="relative group"><button class="flex items-center gap-2 p-1 rounded-full hover:bg-surface-container transition-colors"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XRnR3dviM1eSAoMDGDPYjEb1ZtLr6IuO43wfTUuWToFMPQ-bwuN1Zxw1VnXoW1cqa_7P79JuOI_FRb-o3TovLbo_LCUZJ25CZcX_69eWDZKOJ4YDMU2Up1r-qbHt1OxkQlSAWmZIEsTbYBe3jKKiJw0CQX5rybC6GaKZy2kycsoLZWvh4WLdgh7vYJurihsdw5AYHnnhEukeGeKovidUfnhvzBhuPMAMyFcTcsbk2kKQj8U2EdkqFT0Q"/></button><div class="absolute right-0 mt-2 w-48 bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.08)] py-2 hidden group-hover:block"><div class="px-4 py-3 border-b border-outline-variant/20"><p class="text-sm font-bold text-on-surface">Dr. Rian Hidayat</p><p class="text-xs text-on-surface-variant">rian.hidayat@marisel.id</p><span class="inline-block mt-1 px-2 py-0.5 bg-secondary-container/30 text-on-secondary-container text-[10px] rounded-full font-semibold">Pengguna MARISEL</span></div><a class="block px-4 py-2 text-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface" data-path="profil-saya" href="#">Profil Saya</a><a class="block px-4 py-2 text-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface" data-path="informasi-marisel" href="#">Informasi MARISEL</a><div class="border-t border-outline-variant/20 my-1"></div><button class="w-full text-left block px-4 py-2 text-sm text-error hover:bg-error-container" onclick="openLogoutModal()">Keluar</button></div></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[819px]"><div class="flex flex-col w-full bg-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 py-8 w-full">
+<!-- PAGE HEADER -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4 mb-8">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="px-3 py-1 bg-secondary-container/40 text-on-secondary-container text-xs font-semibold rounded-full flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm">location_on</span> Wilayah Studi · Perairan Pulau Sangiang, Banten
+          </span>
+<span class="px-3 py-1 bg-surface-container-high text-on-surface text-xs font-semibold rounded-full flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm">schedule</span> Diperbarui: 15 Okt 2026, 08:30 WIB
+          </span>
+</div>
+<h1 class="text-headline-lg md:text-display-xl text-on-surface font-bold tracking-tight">Peta Integratif Kerentanan</h1>
+<p class="text-body-lg text-on-surface-variant max-w-3xl mt-2">
+          Visualisasi spasial terpadu untuk memahami keterkaitan kondisi perairan, paparan Hotspell, dan potensi perikanan ikan selar kuning di sekitar Pulau Sangiang.
+        </p>
+</div>
+<div class="flex items-center gap-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-tertiary-container text-on-tertiary-container text-xs font-semibold">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span> Data Terpublikasi
+        </span>
+<button class="px-4 py-2 bg-primary text-on-primary font-semibold text-sm rounded-xl hover:bg-primary-container transition-colors flex items-center gap-2 shadow-sm" onclick="toggleExportModal()">
+<span class="material-symbols-outlined text-sm">download</span> Ekspor Peta &amp; Data
+        </button>
+</div>
+</div>
+<!-- MAIN WEBGIS LAYOUT -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-10">
+<!-- MAP CONTAINER (8 Cols) -->
+<div class="lg:col-span-8 flex flex-col bg-surface-container-lowest rounded-2xl shadow-sm overflow-hidden relative border border-outline-variant/10">
+<!-- Floating Toolbar -->
+<div class="absolute top-4 left-4 z-20 flex flex-wrap items-center gap-2 bg-surface-container-lowest/90 backdrop-blur-md p-2 rounded-xl shadow-lg border border-outline-variant/20">
+<div class="flex items-center gap-1 border-r border-outline-variant/30 pr-2">
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface transition-colors" title="Zoom In"><span class="material-symbols-outlined text-sm">add</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface transition-colors" title="Zoom Out"><span class="material-symbols-outlined text-sm">remove</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface transition-colors" title="Reset Extent"><span class="material-symbols-outlined text-sm">next_plan</span></button>
+</div>
+<div class="flex items-center gap-1 border-r border-outline-variant/30 pr-2">
+<select class="bg-surface text-on-surface text-xs font-semibold px-3 py-1.5 rounded-lg border border-outline-variant/30 focus:outline-none" id="basemap-select" onchange="changeBasemap(this.value)">
+<option value="peta-laut">Peta Laut (Bathymetry)</option>
+<option value="citra-satelit">Citra Satelit</option>
+<option value="peta-jalan">Peta Standar</option>
+</select>
+</div>
+<div class="flex items-center gap-1">
+<select class="bg-surface text-on-surface text-xs font-semibold px-3 py-1.5 rounded-lg border border-outline-variant/30 focus:outline-none" id="period-select">
+<option>7 Hari Terakhir</option>
+<option>30 Hari Terakhir</option>
+<option>3 Bulan Terakhir</option>
+</select>
+<select class="bg-surface text-on-surface text-xs font-semibold px-3 py-1.5 rounded-lg border border-outline-variant/30 focus:outline-none" id="resolution-select">
+<option>Grid 1 km</option>
+<option>Grid 5 km</option>
+</select>
+</div>
+</div>
+<!-- Simulated Leaflet Map Canvas -->
+<div class="w-full h-[520px] bg-cover bg-center relative flex items-center justify-center overflow-hidden" data-location="Pulau Sangiang, Banten, Indonesia" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCaTiRIRLPN_y5wqipX45F39u-8g6yaqwgTwxgvuX6LW-TGA-tZ6oWD5-OER3OoNqclCkp9wmL1EKOaJwEb7Wn6NsAy7LCmR_KrMZJ6AHBC7QC0dccq7vlqB1OHTUX2qU4F3xh8tZLt46tA_593UWky8R3ikJlnJheRISS2Crd1z2b_R1mL6UhY9NDCWuYgdkalwm4Hgv80DiPIEHX6fnfVSigNtUbjwuL6ktLx4Q')">
+<!-- Ambient Map Background Styling Overlay -->
+<div class="absolute inset-0 bg-[#00162e]/20 backdrop-brightness-95"></div>
+<!-- Map Mock Interactive Markers & Grid Lines Overlay -->
+<div class="absolute inset-0 grid grid-cols-6 grid-rows-5 opacity-40 pointer-events-none">
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono">A-1</div>
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono bg-error/35">A-2 (Hotspot)</div>
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono">A-3</div>
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono">A-4</div>
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono">A-5</div>
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono">A-6</div>
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono">B-1</div>
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono bg-secondary/40">B-2 (Sangiang)</div>
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono bg-tertiary-container/60 font-bold text-tertiary-fixed">B-3 (Selar+)</div>
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono">B-4</div>
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono">B-5</div>
+<div class="border border-white/20 flex items-center justify-center text-[10px] text-white font-mono">B-6</div>
+</div>
+<!-- Active Marker Pin Clickable -->
+<div class="absolute cursor-pointer transform -translate-x-1/2 -translate-y-1/2 top-[55%] left-[58%] group" onclick="selectGrid('B-3')">
+<div class="w-8 h-8 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shadow-lg animate-bounce">
+<span class="material-symbols-outlined text-sm">phishing</span>
+</div>
+<div class="absolute bottom-full mb-2 left-1/2 transform -translate-x-1/2 bg-surface text-on-surface text-xs font-bold px-2 py-1 rounded shadow-md whitespace-nowrap">
+              Blok B-3 (Optimal)
+            </div>
+</div>
+<div class="absolute cursor-pointer transform -translate-x-1/2 -translate-y-1/2 top-[30%] left-[35%] group" onclick="selectGrid('A-2')">
+<div class="w-8 h-8 rounded-full bg-error text-on-error flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-sm">waves</span>
+</div>
+<div class="absolute bottom-full mb-2 left-1/2 transform -translate-x-1/2 bg-surface text-on-surface text-xs font-bold px-2 py-1 rounded shadow-md whitespace-nowrap">
+              Blok A-2 (Hotspell)
+            </div>
+</div>
+<!-- Floating Map Legend (Bottom Left) -->
+<div class="absolute bottom-4 left-4 bg-surface-container-lowest/90 backdrop-blur-md p-3 rounded-xl shadow-lg border border-outline-variant/20 text-xs space-y-1.5 z-10">
+<p class="font-bold text-on-surface mb-1">Legenda Peta</p>
+<div class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-error inline-block"></span><span class="text-on-surface-variant">Hotspell Aktif (&gt; 30.5°C)</span></div>
+<div class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-secondary inline-block"></span><span class="text-on-surface-variant">Suhu Normal / Optimal</span></div>
+<div class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-tertiary inline-block"></span><span class="text-on-surface-variant">Potensi Selar Kuning Tinggi</span></div>
+</div>
+<!-- Floating Scale & Attribution -->
+<div class="absolute bottom-4 right-4 bg-surface-container-lowest/80 backdrop-blur-sm px-2 py-1 rounded text-[10px] text-on-surface-variant font-mono z-10">
+            Leaflet | © MARISEL GIS Engine 2.4
+          </div>
+</div>
+<!-- Selected Location Details Bar / Popup -->
+<div class="p-4 bg-surface-container-lowest border-t border-outline-variant/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4" id="grid-detail-panel">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center font-bold">
+              B3
+            </div>
+<div>
+<div class="flex items-center gap-2">
+<h4 class="text-title-md font-bold text-on-surface">Grid Blok B-3 (Perairan Timur Sangiang)</h4>
+<span class="px-2 py-0.5 bg-tertiary-container text-on-tertiary-container text-[10px] font-semibold rounded">Prediksi AI</span>
+</div>
+<p class="text-body-sm text-on-surface-variant">Koordinat: 5°57'S, 105°52'E · SST: 29.2°C (Anomali +0.8°C)</p>
+</div>
+</div>
+<div class="flex items-center gap-3 w-full md:w-auto justify-end">
+<div class="text-right hidden sm:block">
+<p class="text-xs text-on-surface-variant">CPUE Aktual / Prediksi</p>
+<p class="text-sm font-bold text-secondary">42.5 kg/trip <span class="text-xs font-normal text-tertiary">(AI: Tinggi)</span></p>
+</div>
+<button class="px-4 py-2 bg-secondary text-on-secondary rounded-xl font-semibold text-sm hover:bg-secondary/90 transition-colors" onclick="openRegionDetailModal()">
+              Lihat Detail Wilayah
+            </button>
+</div>
+</div>
+</div>
+<!-- MAP LAYERS PANEL (4 Cols) -->
+<div class="lg:col-span-4 flex flex-col gap-4">
+<div class="bg-surface-container-lowest rounded-2xl p-5 shadow-sm border border-outline-variant/10 flex flex-col h-full">
+<div class="flex items-center justify-between pb-3 border-b border-outline-variant/10 mb-4">
+<h3 class="text-headline-sm font-bold text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">layers</span> Lapisan Peta Integratif
+            </h3>
+<span class="text-xs font-semibold text-secondary cursor-pointer hover:underline" onclick="toggleAllLayers()">Atur Semua</span>
+</div>
+<div class="space-y-4 flex-1 overflow-y-auto pr-1">
+<!-- Category 1: Kondisi Lingkungan -->
+<div class="space-y-2">
+<p class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">1. Kondisi Lingkungan</p>
+<label class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container/50 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface">Suhu Permukaan Laut (SST)</span>
+</div>
+<span class="text-[10px] bg-secondary-container/30 text-on-secondary-container px-2 py-0.5 rounded font-semibold">Observasi</span>
+</label>
+<label class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container/50 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface">Anomali Suhu (SST Anomaly)</span>
+</div>
+<span class="text-[10px] bg-secondary-container/30 text-on-secondary-container px-2 py-0.5 rounded font-semibold">Observasi</span>
+</label>
+</div>
+<!-- Category 2: Hotspell -->
+<div class="space-y-2">
+<p class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">2. Hotspell (Marine Heatwave)</p>
+<label class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container/50 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface">Distribusi &amp; Intensitas Hotspell</span>
+</div>
+<span class="text-[10px] bg-error-container text-on-error-container px-2 py-0.5 rounded font-semibold">Peringatan</span>
+</label>
+<label class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container/50 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface">Area Paparan Kritis (&gt; 3 Hari)</span>
+</div>
+<span class="text-[10px] bg-error-container text-on-error-container px-2 py-0.5 rounded font-semibold">Analisis</span>
+</label>
+</div>
+<!-- Category 3: Aktivitas Perikanan -->
+<div class="space-y-2">
+<p class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">3. Aktivitas Perikanan</p>
+<label class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container/50 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface">Lokasi Tangkapan Selar Kuning</span>
+</div>
+<span class="text-[10px] bg-surface-container-high text-on-surface px-2 py-0.5 rounded font-semibold">Logbook</span>
+</label>
+<label class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container/50 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface">CPUE (Catch Per Unit Effort)</span>
+</div>
+<span class="text-[10px] bg-surface-container-high text-on-surface px-2 py-0.5 rounded font-semibold">Logbook</span>
+</label>
+</div>
+<!-- Category 4: Prediksi dan Kerentanan -->
+<div class="space-y-2">
+<p class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">4. Prediksi &amp; Kerentanan</p>
+<label class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container/50 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface">Prediksi CPUE Smart Catch</span>
+</div>
+<span class="text-[10px] bg-tertiary-container text-on-tertiary-container px-2 py-0.5 rounded font-semibold">AI Model</span>
+</label>
+<label class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container/50 hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface">Zonasi Kerentanan Ekosistem</span>
+</div>
+<span class="text-[10px] bg-tertiary-container text-on-tertiary-container px-2 py-0.5 rounded font-semibold">AI Model</span>
+</label>
+</div>
+</div>
+<div class="pt-4 mt-4 border-t border-outline-variant/10">
+<button class="w-full py-2.5 bg-primary text-on-primary font-semibold text-sm rounded-xl hover:bg-primary-container transition-colors shadow-sm" onclick="applyLayerSettings()">
+              Perarui Tampilan Peta
+            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- INTEGRATIVE ANALYSIS SUMMARY CARDS -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm border border-outline-variant/10 flex items-center justify-between">
+<div>
+<p class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider">Wilayah Teranalisis</p>
+<h3 class="text-headline-lg font-bold text-on-surface mt-1">24 Grid Blok</h3>
+<p class="text-xs text-secondary mt-1 flex items-center gap-1 font-medium"><span class="material-symbols-outlined text-sm">grid_view</span> Seluruh Perairan Sangiang</p>
+</div>
+<div class="w-12 h-12 rounded-xl bg-secondary-container/40 text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined">map</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm border border-outline-variant/10 flex items-center justify-between">
+<div>
+<p class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider">Terpapar Hotspell</p>
+<h3 class="text-headline-lg font-bold text-error mt-1">8 Blok</h3>
+<p class="text-xs text-error mt-1 flex items-center gap-1 font-medium"><span class="material-symbols-outlined text-sm">warning</span> Peningkatan Suhu Kritis</p>
+</div>
+<div class="w-12 h-12 rounded-xl bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined">waves</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm border border-outline-variant/10 flex items-center justify-between">
+<div>
+<p class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider">Potensi Tangkapan Optimal</p>
+<h3 class="text-headline-lg font-bold text-tertiary-container mt-1">12 Blok</h3>
+<p class="text-xs text-tertiary-container mt-1 flex items-center gap-1 font-medium"><span class="material-symbols-outlined text-sm">phishing</span> CPUE &gt; 35 kg/trip</p>
+</div>
+<div class="w-12 h-12 rounded-xl bg-tertiary-container/30 text-on-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined">task_alt</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm border border-outline-variant/10 flex items-center justify-between">
+<div>
+<p class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider">Status Integrasi</p>
+<h3 class="text-headline-lg font-bold text-on-surface mt-1">Lengkap</h3>
+<p class="text-xs text-secondary mt-1 flex items-center gap-1 font-medium"><span class="material-symbols-outlined text-sm">check_circle</span> Data Demo &amp; Validasi Selesai</p>
+</div>
+<div class="w-12 h-12 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined">verified</span>
+</div>
+</div>
+</div>
+<!-- SUPPORTING ANALYTICAL VISUALIZATIONS -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+<!-- Chart 1: Perbandingan Hotspell dan CPUE -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/10 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-6">
+<div>
+<h3 class="text-headline-sm font-bold text-on-surface">Perbandingan Hotspell &amp; CPUE</h3>
+<p class="text-body-sm text-on-surface-variant">Tren anomali suhu bulanan terhadap hasil tangkapan ikan selar kuning</p>
+</div>
+<span class="px-3 py-1 bg-surface-container text-on-surface text-xs font-semibold rounded-lg">Time-Series 2026</span>
+</div>
+<!-- Simulated Inline Chart SVG -->
+<div class="w-full h-64 flex flex-col justify-between relative">
+<svg class="w-full h-48 overflow-visible" viewbox="0 0 500 200">
+<!-- Grid Lines -->
+<line stroke="#c3c6cf" stroke-dasharray="4 4" stroke-opacity="0.3" x1="0" x2="500" y1="40" y2="40"></line>
+<line stroke="#c3c6cf" stroke-dasharray="4 4" stroke-opacity="0.3" x1="0" x2="500" y1="100" y2="100"></line>
+<line stroke="#c3c6cf" stroke-dasharray="4 4" stroke-opacity="0.3" x1="0" x2="500" y1="160" y2="160"></line>
+<!-- CPUE Line (Secondary / Teal) -->
+<path d="M 0,120 Q 80,90 160,110 T 320,70 T 500,100" fill="none" stroke="#00668a" stroke-width="3"></path>
+<!-- Hotspell Severity Line (Error / Red) -->
+<path d="M 0,160 Q 80,150 160,130 T 320,50 T 500,80" fill="none" stroke="#ba1a1a" stroke-dasharray="5 5" stroke-width="3"></path>
+</svg>
+<div class="flex justify-between text-xs text-on-surface-variant font-mono pt-2 border-t border-outline-variant/10">
+<span>Jan</span><span>Mar</span><span>May</span><span>Jul</span><span>Sep</span><span>Nov</span>
+</div>
+</div>
+<div class="flex items-center justify-center gap-6 mt-4 text-xs font-semibold">
+<span class="flex items-center gap-2"><span class="w-3 h-1 bg-secondary rounded"></span> CPUE Selar (kg/trip)</span>
+<span class="flex items-center gap-2"><span class="w-3 h-1 bg-error rounded"></span> Tingkat Hotspell (°C Anomali)</span>
+</div>
+</div>
+<!-- Chart 2: Distribusi Wilayah Berdasarkan Kelas Analisis -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/10 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-6">
+<div>
+<h3 class="text-headline-sm font-bold text-on-surface">Distribusi Wilayah per Kelas Analisis</h3>
+<p class="text-body-sm text-on-surface-variant">Proporsi grid blok berdasarkan tingkat kerentanan dan potensi</p>
+</div>
+<span class="px-3 py-1 bg-surface-container text-on-surface text-xs font-semibold rounded-lg">Distribusi Spasial</span>
+</div>
+<!-- Simulated Bar Chart Bars -->
+<div class="w-full h-64 flex items-end justify-between gap-4 px-4 pb-4 border-b border-outline-variant/10">
+<div class="flex flex-col items-center gap-2 flex-1 h-full justify-end">
+<span class="text-xs font-bold text-on-surface">35%</span>
+<div class="w-full bg-secondary rounded-t-lg transition-all duration-500 hover:opacity-90" style="height: 70%;"></div>
+<span class="text-[11px] text-on-surface-variant text-center truncate w-full">Optimal &amp; Stabil</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1 h-full justify-end">
+<span class="text-xs font-bold text-on-surface">25%</span>
+<div class="w-full bg-tertiary-container rounded-t-lg transition-all duration-500 hover:opacity-90" style="height: 50%;"></div>
+<span class="text-[11px] text-on-surface-variant text-center truncate w-full">Potensi Tinggi</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1 h-full justify-end">
+<span class="text-xs font-bold text-on-surface">20%</span>
+<div class="w-full bg-error rounded-t-lg transition-all duration-500 hover:opacity-90" style="height: 40%;"></div>
+<span class="text-[11px] text-on-surface-variant text-center truncate w-full">Paparan Hotspell</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1 h-full justify-end">
+<span class="text-xs font-bold text-on-surface">20%</span>
+<div class="w-full bg-outline-variant/40 rounded-t-lg transition-all duration-500 hover:opacity-90" style="height: 40%;"></div>
+<span class="text-[11px] text-on-surface-variant text-center truncate w-full">Rentan / Kritis</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant mt-4">
+<span>Total Sampel Grid: 24 Blok Perairan Sangiang</span>
+<span class="font-semibold text-secondary">Akurasi Validasi: 94.2%</span>
+</div>
+</div>
+</div>
+<!-- INTERPRETATION, METHODOLOGY & FOOTER -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-10">
+<!-- Interpretation Summary -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/10 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-secondary">lightbulb</span>
+<h4 class="text-title-md font-bold text-on-surface">Interpretasi Wilayah</h4>
+</div>
+<p class="text-body-md text-on-surface-variant leading-relaxed">
+            Analisis spasial menunjukkan bahwa wilayah perairan timur Pulau Sangiang (Blok B-3) mempertahankan kestabilan suhu yang mendukung tingginya CPUE Ikan Selar Kuning, meskipun perairan utara mengalami paparan Hotspell ringan akibat anomali musiman.
+          </p>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/10 flex items-center justify-between text-xs">
+<span class="text-on-surface-variant">Rekomendasi Aksi:</span>
+<span class="font-bold text-secondary">Fokus Operasi di Sektor Timur</span>
+</div>
+</div>
+<!-- Compatibility & Status Check -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/10 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-tertiary">verified_user</span>
+<h4 class="text-title-md font-bold text-on-surface">Status Integrasi Data</h4>
+</div>
+<ul class="space-y-2 text-body-md text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">check_circle</span> Sinkronisasi Sensor SST (NOAA/MODIS)</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">check_circle</span> Validasi Logbook Nelayan Sangiang</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">check_circle</span> Model Prediksi AI Smart Catch V2</li>
+</ul>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/10 flex items-center justify-between text-xs">
+<span class="text-on-surface-variant">Kualitas Sistem:</span>
+<span class="font-bold text-tertiary-container">Optimal (100%)</span>
+</div>
+</div>
+<!-- Methodology Transparency -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/10 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary">science</span>
+<h4 class="text-title-md font-bold text-on-surface">Metodologi &amp; Sumber</h4>
+</div>
+<p class="text-body-md text-on-surface-variant leading-relaxed">
+            Metode interpolasi spasial Kriging digunakan untuk memetakan sebaran suhu dan anomali. Model machine learning random forest dilatih menggunakan data historis CPUE dan parameter oseanografi.
+          </p>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-xs text-on-surface-variant">Dokumentasi Teknis</span>
+<button class="text-xs font-bold text-secondary hover:underline flex items-center gap-1" onclick="toggleMethodologyModal()">
+<span>Baca Selengkapnya</span> <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- RELATED PUBLICATIONS SECTION -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/10 mb-6">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-headline-sm font-bold text-on-surface">Publikasi &amp; Dokumen Terkait</h3>
+<a class="text-xs font-semibold text-secondary hover:underline" href="#">Lihat Semua Publikasi</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="p-4 rounded-xl bg-surface-container/40 hover:bg-surface-container transition-colors flex items-start gap-3 cursor-pointer">
+<span class="material-symbols-outlined text-secondary text-xl mt-0.5">description</span>
+<div>
+<h5 class="text-title-sm font-bold text-on-surface">Dampak Marine Heatwave terhadap Dinamika Stok Ikan Selar Kuning di Selat Sunda</h5>
+<p class="text-body-sm text-on-surface-variant mt-1">Jurnal Riset Oseanografi MARISEL · Vol. 4 No. 2 (2026)</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container/40 hover:bg-surface-container transition-colors flex items-start gap-3 cursor-pointer">
+<span class="material-symbols-outlined text-secondary text-xl mt-0.5">description</span>
+<div>
+<h5 class="text-title-sm font-bold text-on-surface">Panduan Operasional WebGIS Kerentanan Pesisir dan Perikanan Tangkap Pulau Sangiang</h5>
+<p class="text-body-sm text-on-surface-variant mt-1">Dokumen Teknis MARISEL · Edisi Revisi 3.1</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- MODAL: REGION DETAIL / DETAIL WILAYAH -->
+<div class="fixed inset-0 z-50 bg-primary/60 backdrop-blur-sm hidden items-center justify-center p-6" id="region-detail-modal">
+<div class="bg-surface-container-lowest max-w-xl w-full p-6 rounded-2xl shadow-2xl border border-outline-variant/20 relative animate-in fade-in zoom-in duration-200">
+<div class="flex items-center justify-between pb-3 border-b border-outline-variant/10 mb-4">
+<h3 class="text-headline-sm font-bold text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">info</span> Detail Wilayah Grid Blok B-3
+        </h3>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="closeRegionDetailModal()"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="space-y-4 text-body-md text-on-surface-variant">
+<div class="grid grid-cols-2 gap-4 bg-surface-container/40 p-4 rounded-xl">
+<div>
+<p class="text-xs text-on-surface-variant font-medium">Suhu Permukaan Laut (SST)</p>
+<p class="text-lg font-bold text-on-surface mt-0.5">29.2 °C</p>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant font-medium">Anomali Suhu</p>
+<p class="text-lg font-bold text-secondary mt-0.5">+0.8 °C (Stabil)</p>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant font-medium">Prediksi CPUE AI</p>
+<p class="text-lg font-bold text-tertiary-container mt-0.5">42.5 kg/trip</p>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant font-medium">Status Hotspell</p>
+<p class="text-lg font-bold text-secondary mt-0.5">Aman / Optimal</p>
+</div>
+</div>
+<p>
+          Grid Blok B-3 menunjukkan karakteristik oseanografi yang sangat kondusif untuk konsentrasi ikan Selar Kuning. Kenaikan suhu yang moderat disertai ketersediaan klorofil-a mendukung produktivitas primer tinggi di area ini.
+        </p>
+</div>
+<div class="flex justify-end gap-3 mt-6 pt-4 border-t border-outline-variant/10">
+<button class="px-4 py-2 rounded-xl bg-surface-container text-on-surface font-semibold hover:bg-surface-container-high transition-colors text-sm" onclick="closeRegionDetailModal()">Tutup</button>
+<button class="px-4 py-2 rounded-xl bg-primary text-on-primary font-semibold hover:bg-primary-container transition-colors text-sm" onclick="alert('Data laporan wilayah berhasil diunduh.')">Unduh Laporan Blok</button>
+</div>
+</div>
+</div>
+<!-- MODAL: METHODOLOGY -->
+<div class="fixed inset-0 z-50 bg-primary/60 backdrop-blur-sm hidden items-center justify-center p-6" id="methodology-modal">
+<div class="bg-surface-container-lowest max-w-2xl w-full p-6 rounded-2xl shadow-2xl border border-outline-variant/20 relative animate-in fade-in zoom-in duration-200">
+<div class="flex items-center justify-between pb-3 border-b border-outline-variant/10 mb-4">
+<h3 class="text-headline-sm font-bold text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">science</span> Metodologi Analisis Spasial MARISEL
+        </h3>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="toggleMethodologyModal()"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="space-y-4 text-body-md text-on-surface-variant max-h-[614px] overflow-y-auto pr-2">
+<p>
+          Sistem WebGIS Integratif Kerentanan MARISEL memadukan berbagai sumber data satelit penginderaan jauh, data in-situ sensor oseanografi, dan catatan logbook penangkapan ikan nelayan lokal di sekitar Pulau Sangiang, Banten.
+        </p>
+<h5 class="text-title-sm font-bold text-on-surface mt-2">1. Interpolasi &amp; Pemetaan Suhu (SST &amp; Anomali)</h5>
+<p>
+          Data suhu permukaan laut diperoleh dari sensor MODIS dan NOAA dengan resolusi spasial tinggi, dikoreksi secara atmosferik dan diinterpolasi menggunakan metode Ordinary Kriging.
+        </p>
+<h5 class="text-title-sm font-bold text-on-surface mt-2">2. Deteksi Hotspell (Marine Heatwave)</h5>
+<p>
+          Definisi Hotspell mengacu pada ambang batas anomali suhu positif yang persisten selama lebih dari 3 hari berturut-turut di atas persentil ke-90 klimatologi historis wilayah Selat Sunda.
+        </p>
+<h5 class="text-title-sm font-bold text-on-surface mt-2">3. Pemodelan AI Smart Catch</h5>
+<p>
+          Algoritma machine learning (Random Forest &amp; XGBoost) dilatih untuk memprediksi nilai Catch Per Unit Effort (CPUE) berdasarkan variabel prediktor: SST, salinitas, arus laut, dan klorofil-a.
+        </p>
+</div>
+<div class="flex justify-end gap-3 mt-6 pt-4 border-t border-outline-variant/10">
+<button class="px-4 py-2 rounded-xl bg-primary text-on-primary font-semibold hover:bg-primary-container transition-colors text-sm" onclick="toggleMethodologyModal()">Mengerti</button>
+</div>
+</div>
+</div>
+<!-- SCRIPT FOR INTERACTIVITY -->
+<script>
+    function selectGrid(gridId) {
+      const panel = document.getElementById('grid-detail-panel');
+      panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      // Visual feedback highlight
+      panel.classList.add('bg-secondary-container/20');
+      setTimeout(() => { panel.classList.remove('bg-secondary-container/20'); }, 1000);
+    }
+
+    function openRegionDetailModal() {
+      const modal = document.getElementById('region-detail-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeRegionDetailModal() {
+      const modal = document.getElementById('region-detail-modal');
+      modal.classList.remove('flex');
+      modal.classList.add('hidden');
+    }
+
+    function toggleMethodologyModal() {
+      const modal = document.getElementById('methodology-modal');
+      modal.classList.toggle('hidden');
+      modal.classList.toggle('flex');
+    }
+
+    function toggleExportModal() {
+      alert('Menyiapkan file ekspor GeoJSON dan Laporan Integratif PDF...');
+    }
+
+    function changeBasemap(val) {
+      alert('Mengubah basemap peta ke: ' + val);
+    }
+
+    function applyLayerSettings() {
+      alert('Lapisan peta berhasil diperbarui sesuai pilihan.');
+    }
+
+    function toggleAllLayers() {
+      const checkboxes = document.querySelectorAll('.lg\\:col-span-4 input[type="checkbox"]');
+      const allChecked = Array.from(checkboxes).every(cb => cb.checked);
+      checkboxes.forEach(cb => cb.checked = !allChecked);
+    }
+  </script>
+</div></main><footer class="w-full bg-white py-6 mt-20 border-t border-outline-variant/10 text-center"><p class="text-sm text-[#526579]">© 2026. Seluruh hak cipta dilindungi.</p></footer>
+<div class="fixed inset-0 z-50 bg-primary/60 backdrop-blur-sm hidden items-center justify-center p-6" id="logout-modal"><div class="bg-surface-container-lowest max-w-sm w-full p-6 rounded-2xl shadow-2xl border border-outline-variant/20 relative animate-in fade-in zoom-in duration-200"><h3 class="text-headline-sm font-bold text-on-surface mb-2">Konfirmasi Keluar</h3><p class="text-body-sm text-on-surface-variant mb-6">Apakah Anda yakin ingin keluar dari sesi MARISEL?</p><div class="flex justify-end gap-3"><button class="px-4 py-2 rounded-lg bg-surface-container text-on-surface font-semibold hover:bg-surface-container-high transition-colors text-sm" onclick="closeLogoutModal()">Batal</button><button class="px-4 py-2 rounded-lg bg-error text-on-error font-semibold hover:bg-error/90 transition-colors text-sm" onclick="confirmLogout()">Keluar</button></div></div></div><script>function toggleNotificationDropdown(e) { e.stopPropagation(); const dd = document.getElementById('notification-dropdown'); dd.classList.toggle('hidden'); } function markAllRead() { const dot = document.querySelector('header .bg-error.rounded-full'); if(dot) dot.remove(); const unread = document.querySelectorAll('#notification-dropdown .bg-surface-container-low'); unread.forEach(el => el.classList.remove('bg-surface-container-low')); const redDot = document.querySelectorAll('#notification-dropdown .bg-error'); redDot.forEach(el => el.remove()); } function openLogoutModal() { document.getElementById('logout-modal').classList.remove('hidden'); document.getElementById('logout-modal').classList.add('flex'); } function closeLogoutModal() { document.getElementById('logout-modal').classList.remove('flex'); document.getElementById('logout-modal').classList.add('hidden'); } function confirmLogout() { alert('Anda telah berhasil keluar.'); window.location.reload(); } window.addEventListener('click', function(e) { const dd = document.getElementById('notification-dropdown'); if(dd && !dd.contains(e.target)) { dd.classList.add('hidden'); } });</script></body></html>

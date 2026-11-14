@@ -1,0 +1,99 @@
+{
+  "model": "Robust_Damped_Trend",
+  "scenario": "A",
+  "forecast_year": 2027,
+  "forecast_origin": "2026-Q3",
+  "forecast_origin_index": 19,
+  "fitted_params": {
+    "Robust_Damped_Trend": {
+      "phi": 0.9,
+      "theil_sen_slope_b": -0.010349,
+      "robust_intercept_a": 1.306882,
+      "level_T": 1.110247
+    },
+    "Damped_ETS_Trend": {
+      "alpha": 0.45299206223748656,
+      "beta": 0.00010000000374973955,
+      "phi": 0.49479618407558745
+    },
+    "Huber_Robust_AR1": {
+      "parameters": 2,
+      "delta_huber": 1.345,
+      "c": 1.71460469194158,
+      "phi": -0.007739337342673411
+    }
+  },
+  "backtest_summary": {
+    "Historical_Median": {
+      "mae": 3.0183,
+      "rmse": 5.616,
+      "wape": 91.66,
+      "median_abs_error": 1.563,
+      "mean_bias": 2.3397,
+      "n_folds": 11
+    },
+    "Huber_Robust_AR1": {
+      "mae": 2.9773,
+      "rmse": 5.4276,
+      "wape": 90.41,
+      "median_abs_error": 1.2757,
+      "mean_bias": 1.8365,
+      "n_folds": 11
+    },
+    "Naive_Persistence": {
+      "mae": 3.9868,
+      "rmse": 6.4074,
+      "wape": 121.07,
+      "median_abs_error": 1.6514,
+      "mean_bias": 0.1621,
+      "n_folds": 11
+    },
+    "Robust_Damped_Trend": {
+      "mae": 3.159,
+      "rmse": 5.7567,
+      "wape": 95.93,
+      "median_abs_error": 1.6608,
+      "mean_bias": 2.5617,
+      "n_folds": 11
+    },
+    "Damped_ETS_Trend": {
+      "mae": 3.6037,
+      "rmse": 5.8519,
+      "wape": 109.43,
+      "median_abs_error": 1.2034,
+      "mean_bias": 0.5926,
+      "n_folds": 11
+    }
+  },
+  "forecasts": [
+    {
+      "quarter": "Q1",
+      "period_id": "2027-Q1",
+      "horizon": 2,
+      "cpue_forecast": 1.0925,
+      "is_valid": true
+    },
+    {
+      "quarter": "Q2",
+      "period_id": "2027-Q2",
+      "horizon": 3,
+      "cpue_forecast": 1.085,
+      "is_valid": true
+    },
+    {
+      "quarter": "Q3",
+      "period_id": "2027-Q3",
+      "horizon": 4,
+      "cpue_forecast": 1.0782,
+      "is_valid": true
+    },
+    {
+      "quarter": "Q4",
+      "period_id": "2027-Q4",
+      "horizon": 5,
+      "cpue_forecast": 1.0721,
+      "is_valid": true
+    }
+  ],
+  "forecast_timestamp": "2026-11-09T20:04:33.412028Z"
+}

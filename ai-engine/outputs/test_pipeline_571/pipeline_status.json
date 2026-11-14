@@ -1,0 +1,43 @@
+{
+  "run_code": "test_pipeline_571",
+  "status": "failed",
+  "message": "Dataset BLOCKED by audit. Resolve fatal issues before proceeding.",
+  "timestamp": "2026-11-09T19:46:27.263997Z",
+  "details": {
+    "readiness_status": "BLOCKED",
+    "fatal_issues": [
+      {
+        "stage": "B",
+        "severity": "FATAL",
+        "code": "SCHEMA_MISSING_COLUMN",
+        "message": "Required column \"year\" not found in dataset.",
+        "column": "year",
+        "suggestion": "Add column \"year\" or use column mapping to remap an existing column."
+      },
+      {
+        "stage": "B",
+        "severity": "FATAL",
+        "code": "SCHEMA_MISSING_COLUMN",
+        "message": "Required column \"quarter\" not found in dataset.",
+        "column": "quarter",
+        "suggestion": "Add column \"quarter\" or use column mapping to remap an existing column."
+      },
+      {
+        "stage": "B",
+        "severity": "FATAL",
+        "code": "SCHEMA_MISSING_COLUMN",
+        "message": "Required column \"catch_kg\" not found in dataset.",
+        "column": "catch_kg",
+        "suggestion": "Add column \"catch_kg\" or use column mapping to remap an existing column."
+      },
+      {
+        "stage": "B",
+        "severity": "FATAL",
+        "code": "SCHEMA_MISSING_COLUMN",
+        "message": "Required column \"effort_trips\" not found in dataset.",
+        "column": "effort_trips",
+        "suggestion": "Add column \"effort_trips\" or use column mapping to remap an existing column."
+      }
+    ]
+  }
+}

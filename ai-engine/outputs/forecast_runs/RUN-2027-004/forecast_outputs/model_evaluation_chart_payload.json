@@ -1,0 +1,103 @@
+{
+  "chart_id": "graph_4_model_evaluation",
+  "chart_title": "Evaluasi & Validasi Metrik Model AI",
+  "chart_subtitle": "Perbandingan Backtesting Kronologis Expanding Window (N=11 Folds)",
+  "chart_type": "grouped_bar",
+  "evaluation_cohort": {
+    "scenario": "A",
+    "training_window": 8,
+    "horizon": "h=1 (1 Langkah ke Depan)",
+    "sample_count": 11,
+    "validation_origins": "Origin T=8 (2023-Q4) hingga T=18 (2026-Q2)",
+    "fairness_rule_verified": "Identical origin-target evaluation cohort verified across all 5 models."
+  },
+  "x_axis": {
+    "title": "Model Kandidat",
+    "categories": [
+      "Huber_Robust_AR1",
+      "Historical_Median",
+      "Robust_Damped_Trend",
+      "Damped_ETS_Trend",
+      "Naive_Persistence"
+    ]
+  },
+  "y_axis": {
+    "title": "Error Metrik (kg/trip)",
+    "min": 0.0,
+    "max": 7.0
+  },
+  "series": [
+    {
+      "name": "Mean Absolute Error (MAE)",
+      "color": "#3B82F6",
+      "unit": "kg/trip",
+      "data": [
+        2.9773,
+        3.0183,
+        3.159,
+        3.6037,
+        3.9868
+      ]
+    },
+    {
+      "name": "Root Mean Squared Error (RMSE)",
+      "color": "#EF4444",
+      "unit": "kg/trip",
+      "data": [
+        5.4276,
+        5.616,
+        5.7567,
+        5.8519,
+        6.4074
+      ]
+    }
+  ],
+  "metric_summary_table": [
+    {
+      "model": "Huber_Robust_AR1",
+      "eval_count": 11,
+      "mae": 2.9773,
+      "rmse": 5.4276,
+      "wape_pct": 90.41,
+      "median_abs_error": 1.2757,
+      "mean_bias": 1.8365
+    },
+    {
+      "model": "Historical_Median",
+      "eval_count": 11,
+      "mae": 3.0183,
+      "rmse": 5.616,
+      "wape_pct": 91.66,
+      "median_abs_error": 1.563,
+      "mean_bias": 2.3397
+    },
+    {
+      "model": "Robust_Damped_Trend",
+      "eval_count": 11,
+      "mae": 3.159,
+      "rmse": 5.7567,
+      "wape_pct": 95.93,
+      "median_abs_error": 1.6608,
+      "mean_bias": 2.5617
+    },
+    {
+      "model": "Damped_ETS_Trend",
+      "eval_count": 11,
+      "mae": 3.6037,
+      "rmse": 5.8519,
+      "wape_pct": 109.43,
+      "median_abs_error": 1.2034,
+      "mean_bias": 0.5926
+    },
+    {
+      "model": "Naive_Persistence",
+      "eval_count": 11,
+      "mae": 3.9868,
+      "rmse": 6.4074,
+      "wape_pct": 121.07,
+      "median_abs_error": 1.6514,
+      "mean_bias": 0.1621
+    }
+  ],
+  "performance_note": "Robust_Damped_Trend mengungguli benchmark utama Naive Persistence sebesar 20.8% MAE (3.16 vs 3.99 kg/trip) dan mendekati Huber AR(1) (2.98 kg/trip) sambil menyediakan lintasan tren teredam yang realistis."
+}

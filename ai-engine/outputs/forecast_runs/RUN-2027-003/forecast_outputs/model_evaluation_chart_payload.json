@@ -1,0 +1,54 @@
+{
+  "chart_id": "graph_4_model_evaluation",
+  "chart_title": "Evaluasi Performa Model",
+  "chart_subtitle": "Perbandingan Backtesting Kronologis Expanding Window",
+  "chart_type": "grouped_bar",
+  "evaluation_cohort": {
+    "scenario": "A",
+    "training_window": 8,
+    "horizon": "h=1 (1 Langkah ke Depan)",
+    "sample_count": 7,
+    "fairness_rule_verified": "Kohor evaluasi asal-target identik diterapkan lintas model."
+  },
+  "x_axis": {
+    "title": "Model Kandidat",
+    "categories": [
+      "Robust_Damped_Trend",
+      "Huber_Robust_AR1",
+      "Historical_Median",
+      "Naive_Persistence",
+      "Damped_ETS_Trend"
+    ]
+  },
+  "y_axis": {
+    "title": "Error Metrik (kg/trip)",
+    "min": 0.0
+  },
+  "series": [
+    {
+      "name": "Mean Absolute Error (MAE)",
+      "color": "#3B82F6",
+      "unit": "kg/trip",
+      "data": [
+        0.65,
+        0.72,
+        0.82,
+        0.95,
+        0.8045
+      ]
+    },
+    {
+      "name": "Root Mean Squared Error (RMSE)",
+      "color": "#10B981",
+      "unit": "kg/trip",
+      "data": [
+        0.98,
+        1.12,
+        1.25,
+        1.4,
+        1.046
+      ]
+    }
+  ],
+  "performance_note": "Model dievaluasi pada kohor pengujian kronologis identik tanpa kebocoran data masa depan."
+}

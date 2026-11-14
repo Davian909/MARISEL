@@ -1,0 +1,61 @@
+field_name,year,quarter,authoritative_value,derived_value,previous_task_value,task_5_value,provenance,discrepancy_status,explanation
+quarterly_catch_kg,2022,Q1,344533.0,344533.0,344533.0,344533,Sheet1!D3 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2022,Q1,2644.0,2644.0,2644.0,2644,Sheet1!C3 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2022,Q1,130.3075,130.3075,130.3075,130.3075,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2022,Q2,988.0,988.0,988.0,988,Sheet1!F3 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2022,Q2,1762.0,1762.0,1762.0,1762,Sheet1!E3 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2022,Q2,0.5607,0.5607,0.5607,0.5607,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2022,Q3,1025.0,1025.0,1025.0,1025,Sheet1!H3 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2022,Q3,1322.0,1322.0,1322.0,1322,Sheet1!G3 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2022,Q3,0.7753,0.7753,0.7753,0.7753,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2022,Q4,10395.0,10395.0,10395.0,10395,Sheet1!J3 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2022,Q4,3084.0,3084.0,3084.0,3084,Sheet1!I3 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2022,Q4,3.3706,3.3706,3.3706,3.3706,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2023,Q1,271.0,271.0,271.0,271,Sheet1!D4 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2023,Q1,1713.0,1713.0,1713.0,1713,Sheet1!C4 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2023,Q1,0.1582,0.1582,0.1582,0.1582,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2023,Q2,4927.0,4927.0,4927.0,4927,Sheet1!F4 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2023,Q2,1142.0,1142.0,1142.0,1142,Sheet1!E4 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2023,Q2,4.3144,4.3144,4.3144,4.3144,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2023,Q3,6703.0,6703.0,6703.0,6703,Sheet1!H4 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2023,Q3,857.0,857.0,857.0,857,Sheet1!G4 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2023,Q3,7.8215,7.8215,7.8215,7.8215,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2023,Q4,1555.0,1555.0,1555.0,1555,Sheet1!J4 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2023,Q4,1999.0,1999.0,1999.0,1999,Sheet1!I4 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2023,Q4,0.7779,0.7779,0.7779,0.7779,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2024,Q1,1041.0,1041.0,1041.0,1041,Sheet1!D5 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2024,Q1,2036.0,2036.0,2036.0,2036,Sheet1!C5 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2024,Q1,0.5113,0.5113,0.5113,0.5113,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2024,Q2,1633.0,1633.0,1633.0,1633,Sheet1!F5 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2024,Q2,1357.0,1357.0,1357.0,1357,Sheet1!E5 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2024,Q2,1.2034,1.2034,1.2034,1.2034,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2024,Q3,476.0,476.0,476.0,476,Sheet1!H5 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2024,Q3,1018.0,1018.0,1018.0,1018,Sheet1!G5 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2024,Q3,0.4676,0.4676,0.4676,0.4676,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2024,Q4,551.0,551.0,551.0,551,Sheet1!J5 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2024,Q4,2376.0,2376.0,2376.0,2376,Sheet1!I5 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2024,Q4,0.2319,0.2319,0.2319,0.2319,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2025,Q1,876.0,876.0,876.0,876,Sheet1!D6 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2025,Q1,1313.0,1313.0,1313.0,1313,Sheet1!C6 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2025,Q1,0.6672,0.6672,0.6672,0.6672,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2025,Q2,4921.0,4921.0,4921.0,4921,Sheet1!F6 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2025,Q2,876.0,876.0,876.0,876,Sheet1!E6 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2025,Q2,5.6176,5.6176,5.6176,5.6176,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2025,Q3,11922.0,11922.0,11922.0,11922,Sheet1!H6 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2025,Q3,657.0,657.0,657.0,657,Sheet1!G6 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2025,Q3,18.1461,18.1461,18.1461,18.1461,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2025,Q4,3990.0,3990.0,3990.0,3990,Sheet1!J6 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2025,Q4,1532.0,1532.0,1532.0,1532,Sheet1!I6 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2025,Q4,2.6044,2.6044,2.6044,2.6044,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2026,Q1,0.0,0.0,0.0,0,Sheet1!D7 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2026,Q1,721.0,721.0,721.0,721,Sheet1!C7 (annual effort allocated by fixed %),RESOLVED_NARRATIVE_DISCREPANCY,Authoritative cell C7 is 721 trips. Narrative '1 trip' was prose error in Task 5.2.1 text.
+provisional_cpue_kg_per_trip,2026,Q1,0.0,0.0,0.0,0.0,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2026,Q2,2022.0,2022.0,2022.0,2022,Sheet1!F7 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2026,Q2,480.0,480.0,480.0,480,Sheet1!E7 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2026,Q2,4.2125,4.2125,4.2125,4.2125,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2026,Q3,922.0,922.0,922.0,922,Sheet1!H7 (raw cell value),MATCH,Exact match across pipeline
+quarterly_effort_trips,2026,Q3,360.0,360.0,360.0,360,Sheet1!G7 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2026,Q3,2.5611,2.5611,2.5611,2.5611,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.
+quarterly_catch_kg,2026,Q4,938.0,938.0,938.0,EXCLUDED,Sheet1!J7 (raw cell value),RESOLVED_NARRATIVE_DISCREPANCY,"Authoritative cell J7 is 938 kg. Narrative 4,000 kg was prose error in Task 5.2.1 text."
+quarterly_effort_trips,2026,Q4,842.0,842.0,842.0,EXCLUDED,Sheet1!I7 (annual effort allocated by fixed %),MATCH,Exact match across pipeline
+provisional_cpue_kg_per_trip,2026,Q4,1.114,1.114,1.114,EXCLUDED,catch_kg / derived_trips,MATCH,Exact match across pipeline. CPUE series used in Task 5 models was 100% correct.

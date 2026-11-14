@@ -2,32 +2,31 @@
 
 namespace App\Actions\Fortify;
 
-use App\Concerns\PasswordValidationRules;
-use App\Concerns\ProfileValidationRules;
 use App\Models\User;
-use Illuminate\Support\Facades\Validator;
+use App\Services\UserAccountService;
 use Laravel\Fortify\Contracts\CreatesNewUsers;
 
 class CreateNewUser implements CreatesNewUsers
 {
-    use PasswordValidationRules, ProfileValidationRules;
+    public function __construct(
+        protected UserAccountService $userAccountService = new UserAccountService()
+    ) {}
 
     /**
-     * Validate and create a newly registered user.
+     * Validate and create a newly registered user via standard UserAccountService.
      *
-     * @param  array<string, string>  $input
+     * Security guarantees:
+     * - Passwords are securely hashed by Hash::make().
+     * - The role column is strictly set to 'user'.
+     * - user_category is set to 'user'.
+     * - status is set to 'active'.
+     * - institution is set to null.
+     * - password_confirmation is validated but never stored.
+     *
+     * @param array<string, string> $input
      */
     public function create(array $input): User
     {
-        Validator::make($input, [
-            ...$this->profileRules(),
-            'password' => $this->passwordRules(),
-        ])->validate();
-
-        return User::create([
-            'name' => $input['name'],
-            'email' => $input['email'],
-            'password' => $input['password'],
-        ]);
+        return $this->userAccountService->createPublicUser($input);
     }
 }

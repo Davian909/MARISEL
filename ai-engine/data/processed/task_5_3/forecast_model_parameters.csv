@@ -1,0 +1,10 @@
+scenario,model_name,model_type,effective_training_pairs,fitted_intercept_c,fitted_slope_phi,optimization_status,loss_tuning_delta,functional_characterization,effective_training_observations,fitted_median_value,fitted_origin_value
+Scenario_A,Huber_Robust_AR1,statistical_robust,18.0,1.714603,-0.00774,CONVERGED,1.345,Adaptive robust location estimator (slope collapsed near zero due to 2022-Q1 leverage),,,
+Scenario_A,Historical_Median,robust_baseline,,1.2034,0.0,EXACT_ORDER_STATISTIC,N/A,Order-statistic median location baseline,19.0,1.2034,
+Scenario_A,Naive_Persistence,persistence_baseline,,2.5611,0.0,EXACT_LAST_OBSERVATION,N/A,Flat persistence benchmark anchored to 2026-Q3 origin,1.0,,2.5611
+Scenario_B,Huber_Robust_AR1,statistical_robust,17.0,1.907455,-0.009346,CONVERGED,1.345,Adaptive robust location estimator (slope collapsed near zero due to 2022-Q1 leverage),,,
+Scenario_B,Historical_Median,robust_baseline,,1.2034,0.0,EXACT_ORDER_STATISTIC,N/A,Order-statistic median location baseline,19.0,1.2034,
+Scenario_B,Naive_Persistence,persistence_baseline,,2.5611,0.0,EXACT_LAST_OBSERVATION,N/A,Flat persistence benchmark anchored to 2026-Q3 origin,1.0,,2.5611
+Scenario_B2,Huber_Robust_AR1,statistical_robust,16.0,1.71018,-0.007496,CONVERGED,1.345,Adaptive robust location estimator (slope collapsed near zero due to 2022-Q1 leverage),,,
+Scenario_B2,Historical_Median,robust_baseline,,1.8822,0.0,EXACT_ORDER_STATISTIC,N/A,Order-statistic median location baseline,18.0,1.8822,
+Scenario_B2,Naive_Persistence,persistence_baseline,,2.5611,0.0,EXACT_LAST_OBSERVATION,N/A,Flat persistence benchmark anchored to 2026-Q3 origin,1.0,,2.5611

@@ -1,0 +1,123 @@
+{
+  "chart_id": "graph_2_historical_forecast",
+  "chart_title": "Tren Historis CPUE dan Proyeksi 2027",
+  "chart_subtitle": "Deret Waktu Observasi Terverifikasi dan Titik Sambung Prakiraan",
+  "chart_type": "line_with_confidence_band",
+  "full_view": {
+    "x_axis": {
+      "categories": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "2027-Q1",
+        "2027-Q2",
+        "2027-Q3",
+        "2027-Q4"
+      ]
+    },
+    "historical_series": {
+      "name": "CPUE Historis Aktual",
+      "data": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        102.0,
+        102.0,
+        102.0,
+        102.0,
+        104.0,
+        104.0,
+        104.0,
+        104.0,
+        106.0,
+        106.0,
+        106.0,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "forecast_series": {
+      "name": "Proyeksi Robust_Damped_Trend",
+      "data": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        106.95,
+        107.355,
+        107.7195,
+        108.0476
+      ]
+    }
+  },
+  "focused_view": {
+    "x_axis": {
+      "categories": [
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "2027-Q1",
+        "2027-Q2",
+        "2027-Q3",
+        "2027-Q4"
+      ]
+    },
+    "historical_series": {
+      "name": "CPUE Historis Terakhir",
+      "data": [
+        104.0,
+        106.0,
+        106.0,
+        106.0,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "forecast_series": {
+      "name": "Proyeksi Robust_Damped_Trend",
+      "data": [
+        null,
+        null,
+        null,
+        null,
+        106.95,
+        107.355,
+        107.7195,
+        108.0476
+      ]
+    }
+  },
+  "data_quality_annotation": {
+    "period": "Kuartal Parsial",
+    "rule": "Kuartal parsial terbaru tidak digabungkan ke deret aktual kuartal penuh."
+  }
+}

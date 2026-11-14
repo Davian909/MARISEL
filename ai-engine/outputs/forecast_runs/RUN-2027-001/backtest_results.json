@@ -1,0 +1,145 @@
+{
+  "common_cohort": {
+    "n_folds": 7,
+    "min_train": 8,
+    "max_train": 14,
+    "horizon": "h=1",
+    "description": "Identical origin-target evaluation cohort across 7 origins (T=8 to T=14)"
+  },
+  "model_metrics": {
+    "Historical_Median": {
+      "mae": 3.0,
+      "rmse": 3.1396,
+      "wape": 2.86,
+      "median_abs_error": 3.0,
+      "mean_bias": 3.0,
+      "n_folds": 7
+    },
+    "Huber_Robust_AR1": {
+      "mae": 0.8065,
+      "rmse": 1.1036,
+      "wape": 0.77,
+      "median_abs_error": 0.5866,
+      "mean_bias": 0.6569,
+      "n_folds": 7
+    },
+    "Naive_Persistence": {
+      "mae": 0.5714,
+      "rmse": 1.069,
+      "wape": 0.54,
+      "median_abs_error": 0.0,
+      "mean_bias": 0.5714,
+      "n_folds": 7
+    },
+    "Robust_Damped_Trend": {
+      "mae": 0.7394,
+      "rmse": 0.8899,
+      "wape": 0.71,
+      "median_abs_error": 0.45,
+      "mean_bias": 0.2109,
+      "n_folds": 7
+    },
+    "Damped_ETS_Trend": {
+      "mae": 0.8045,
+      "rmse": 1.046,
+      "wape": 0.77,
+      "median_abs_error": 0.6476,
+      "mean_bias": 0.2061,
+      "n_folds": 7
+    }
+  },
+  "summary": {
+    "mae": 0.7394,
+    "rmse": 0.8899,
+    "wape": 0.71,
+    "median_abs_error": 0.45,
+    "mean_bias": 0.2109,
+    "n_folds": 7
+  },
+  "folds": [
+    {
+      "origin_t": 8,
+      "target_t": 9,
+      "actual": 104.0,
+      "predictions": {
+        "Historical_Median": 101.0,
+        "Huber_Robust_AR1": 101.9999,
+        "Naive_Persistence": 102.0,
+        "Robust_Damped_Trend": 102.4667,
+        "Damped_ETS_Trend": 102.0
+      }
+    },
+    {
+      "origin_t": 9,
+      "target_t": 10,
+      "actual": 104.0,
+      "predictions": {
+        "Historical_Median": 102.0,
+        "Huber_Robust_AR1": 103.4134,
+        "Naive_Persistence": 104.0,
+        "Robust_Damped_Trend": 103.555,
+        "Damped_ETS_Trend": 103.9714
+      }
+    },
+    {
+      "origin_t": 10,
+      "target_t": 11,
+      "actual": 104.0,
+      "predictions": {
+        "Historical_Median": 102.0,
+        "Huber_Robust_AR1": 104.1681,
+        "Naive_Persistence": 104.0,
+        "Robust_Damped_Trend": 104.45,
+        "Damped_ETS_Trend": 104.6476
+      }
+    },
+    {
+      "origin_t": 11,
+      "target_t": 12,
+      "actual": 104.0,
+      "predictions": {
+        "Historical_Median": 102.0,
+        "Huber_Robust_AR1": 104.1034,
+        "Naive_Persistence": 104.0,
+        "Robust_Damped_Trend": 104.95,
+        "Damped_ETS_Trend": 104.8788
+      }
+    },
+    {
+      "origin_t": 12,
+      "target_t": 13,
+      "actual": 106.0,
+      "predictions": {
+        "Historical_Median": 102.0,
+        "Huber_Robust_AR1": 104.0747,
+        "Naive_Persistence": 104.0,
+        "Robust_Damped_Trend": 104.7022,
+        "Damped_ETS_Trend": 104.5365
+      }
+    },
+    {
+      "origin_t": 13,
+      "target_t": 14,
+      "actual": 106.0,
+      "predictions": {
+        "Historical_Median": 102.0,
+        "Huber_Robust_AR1": 105.3903,
+        "Naive_Persistence": 106.0,
+        "Robust_Damped_Trend": 105.95,
+        "Damped_ETS_Trend": 105.955
+      }
+    },
+    {
+      "origin_t": 14,
+      "target_t": 15,
+      "actual": 106.0,
+      "predictions": {
+        "Historical_Median": 102.0,
+        "Huber_Robust_AR1": 106.2521,
+        "Naive_Persistence": 106.0,
+        "Robust_Damped_Trend": 106.45,
+        "Damped_ETS_Trend": 106.5682
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "metadata": {
+    "task": "Task 5.3 Exploratory Quarterly CPUE Forecasting for 2027",
+    "forecast_origin": "2026-Q3",
+    "forecast_origin_cpue_kg_per_trip": 2.5611,
+    "timestamp": "2026-11-09T02:45:00",
+    "status": "EXPLORATORY_FORECAST_ONLY_NOT_OPERATIONAL"
+  },
+  "target_species": "Yellowstripe Scad (Selaroides leptolepis / Ikan Selar Kuning)",
+  "geographic_domain": "DKP Kabupaten Serang/Banten regional landing statistics",
+  "models_evaluated": [
+    "Huber_Robust_AR1",
+    "Historical_Median",
+    "Naive_Persistence"
+  ],
+  "scenarios_evaluated": [
+    "Scenario_A",
+    "Scenario_B",
+    "Scenario_B2"
+  ],
+  "bridge_period_2026_q4": {
+    "horizon": 1,
+    "purpose": "Recursive intermediate bridge only (not a complete observed target)",
+    "october_only_source_reference": 1.114,
+    "bridge_predictions": {
+      "Scenario_A": {
+        "Huber_Robust_AR1": 1.6948,
+        "Historical_Median": 1.2034,
+        "Naive_Persistence": 2.5611
+      },
+      "Scenario_B": {
+        "Huber_Robust_AR1": 1.8835,
+        "Historical_Median": 1.2034,
+        "Naive_Persistence": 2.5611
+      },
+      "Scenario_B2": {
+        "Huber_Robust_AR1": 1.691,
+        "Historical_Median": 1.8822,
+        "Naive_Persistence": 2.5611
+      }
+    }
+  },
+  "forecasts_2027": {
+    "Scenario_A": {
+      "Huber_Robust_AR1": {
+        "2027-Q1": 1.7015,
+        "2027-Q2": 1.7014,
+        "2027-Q3": 1.7014,
+        "2027-Q4": 1.7014
+      },
+      "Historical_Median": {
+        "2027-Q1": 1.2034,
+        "2027-Q2": 1.2034,
+        "2027-Q3": 1.2034,
+        "2027-Q4": 1.2034
+      },
+      "Naive_Persistence": {
+        "2027-Q1": 2.5611,
+        "2027-Q2": 2.5611,
+        "2027-Q3": 2.5611,
+        "2027-Q4": 2.5611
+      }
+    },
+    "Scenario_B": {
+      "Huber_Robust_AR1": {
+        "2027-Q1": 1.8899,
+        "2027-Q2": 1.8898,
+        "2027-Q3": 1.8898,
+        "2027-Q4": 1.8898
+      },
+      "Historical_Median": {
+        "2027-Q1": 1.2034,
+        "2027-Q2": 1.2034,
+        "2027-Q3": 1.2034,
+        "2027-Q4": 1.2034
+      },
+      "Naive_Persistence": {
+        "2027-Q1": 2.5611,
+        "2027-Q2": 2.5611,
+        "2027-Q3": 2.5611,
+        "2027-Q4": 2.5611
+      }
+    },
+    "Scenario_B2": {
+      "Huber_Robust_AR1": {
+        "2027-Q1": 1.6975,
+        "2027-Q2": 1.6975,
+        "2027-Q3": 1.6975,
+        "2027-Q4": 1.6975
+      },
+      "Historical_Median": {
+        "2027-Q1": 1.8822,
+        "2027-Q2": 1.8822,
+        "2027-Q3": 1.8822,
+        "2027-Q4": 1.8822
+      },
+      "Naive_Persistence": {
+        "2027-Q1": 2.5611,
+        "2027-Q2": 2.5611,
+        "2027-Q3": 2.5611,
+        "2027-Q4": 2.5611
+      }
+    }
+  },
+  "reference_comparisons_2025_scenario_a": {
+    "Huber_Robust_AR1": {
+      "2027-Q1": {
+        "forecast_cpue": 1.7015,
+        "observed_2025_cpue": 0.6672,
+        "absolute_change_kg_trip": 1.0343,
+        "percentage_change_pct": 155.02
+      },
+      "2027-Q2": {
+        "forecast_cpue": 1.7014,
+        "observed_2025_cpue": 5.6176,
+        "absolute_change_kg_trip": -3.9162,
+        "percentage_change_pct": -69.71
+      },
+      "2027-Q3": {
+        "forecast_cpue": 1.7014,
+        "observed_2025_cpue": 18.1461,
+        "absolute_change_kg_trip": -16.4447,
+        "percentage_change_pct": -90.62
+      },
+      "2027-Q4": {
+        "forecast_cpue": 1.7014,
+        "observed_2025_cpue": 2.6044,
+        "absolute_change_kg_trip": -0.903,
+        "percentage_change_pct": -34.67
+      }
+    },
+    "Historical_Median": {
+      "2027-Q1": {
+        "forecast_cpue": 1.2034,
+        "observed_2025_cpue": 0.6672,
+        "absolute_change_kg_trip": 0.5362,
+        "percentage_change_pct": 80.37
+      },
+      "2027-Q2": {
+        "forecast_cpue": 1.2034,
+        "observed_2025_cpue": 5.6176,
+        "absolute_change_kg_trip": -4.4142,
+        "percentage_change_pct": -78.58
+      },
+      "2027-Q3": {
+        "forecast_cpue": 1.2034,
+        "observed_2025_cpue": 18.1461,
+        "absolute_change_kg_trip": -16.9427,
+        "percentage_change_pct": -93.37
+      },
+      "2027-Q4": {
+        "forecast_cpue": 1.2034,
+        "observed_2025_cpue": 2.6044,
+        "absolute_change_kg_trip": -1.401,
+        "percentage_change_pct": -53.79
+      }
+    },
+    "Naive_Persistence": {
+      "2027-Q1": {
+        "forecast_cpue": 2.5611,
+        "observed_2025_cpue": 0.6672,
+        "absolute_change_kg_trip": 1.8939,
+        "percentage_change_pct": 283.86
+      },
+      "2027-Q2": {
+        "forecast_cpue": 2.5611,
+        "observed_2025_cpue": 5.6176,
+        "absolute_change_kg_trip": -3.0565,
+        "percentage_change_pct": -54.41
+      },
+      "2027-Q3": {
+        "forecast_cpue": 2.5611,
+        "observed_2025_cpue": 18.1461,
+        "absolute_change_kg_trip": -15.585,
+        "percentage_change_pct": -85.89
+      },
+      "2027-Q4": {
+        "forecast_cpue": 2.5611,
+        "observed_2025_cpue": 2.6044,
+        "absolute_change_kg_trip": -0.0433,
+        "percentage_change_pct": -1.66
+      }
+    }
+  },
+  "readiness_flags": {
+    "TASK_5_3_EXPLORATORY_FORECASTS_GENERATED": true,
+    "FORECAST_ORIGIN_VERIFIED": true,
+    "RECURSIVE_BRIDGE_HANDLED_CORRECTLY": true,
+    "SCENARIO_SENSITIVITY_COMPLETED": true,
+    "MODEL_COMPARISON_COMPLETED": true,
+    "PERCENTAGE_REFERENCE_VERIFIED": true,
+    "PREDICTION_INTERVAL_NOT_RELIABLY_CALIBRATED": true,
+    "FIVE_STEP_FORECAST_EVIDENCE_INSUFFICIENT": true,
+    "ROBUST_SUPERIOR_MODEL_ESTABLISHED": false,
+    "OPERATIONAL_FORECAST_NOT_VALIDATED": true
+  }
+}

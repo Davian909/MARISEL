@@ -1,0 +1,6 @@
+year,q1_trips,q2_trips,q3_trips,q4_trips,calculated_annual_trips,reported_annual_trips,difference,q1_pct,q2_pct,q3_pct,q4_pct,provenance_status,validation_status,pattern_assessment
+2022,2644,1762,1322,3084,8812,8812,0,30.0,20.0,15.0,35.0,DERIVED_QUARTERLY_TRIPS,MATCH_SUM_SYNTHETIC_ALLOCATION,Exact fixed-proportion synthetic pattern (30%-20%-15%-35%) confirmed.
+2023,1713,1142,857,1999,5711,5711,0,29.99,20.0,15.01,35.0,DERIVED_QUARTERLY_TRIPS,MATCH_SUM_SYNTHETIC_ALLOCATION,Exact fixed-proportion synthetic pattern (30%-20%-15%-35%) confirmed.
+2024,2036,1357,1018,2376,6787,6787,0,30.0,19.99,15.0,35.01,DERIVED_QUARTERLY_TRIPS,MATCH_SUM_SYNTHETIC_ALLOCATION,Exact fixed-proportion synthetic pattern (30%-20%-15%-35%) confirmed.
+2025,1313,876,657,1532,4378,4378,0,29.99,20.01,15.01,34.99,DERIVED_QUARTERLY_TRIPS,MATCH_SUM_SYNTHETIC_ALLOCATION,Exact fixed-proportion synthetic pattern (30%-20%-15%-35%) confirmed.
+2026,721,480,360,842,2403,2403,0,30.0,19.98,14.98,35.04,DERIVED_QUARTERLY_TRIPS,MATCH_SUM_SYNTHETIC_ALLOCATION,Exact fixed-proportion synthetic pattern (30%-20%-15%-35%) confirmed.

@@ -1,0 +1,10 @@
+{
+  "source_file": "ai-engine/data/raw/semua tahun (2).xlsx",
+  "output_file": "ai-engine/outputs/test_prep\\canonical_quarterly_cpue.csv",
+  "total_source_rows": 20,
+  "total_canonical_rows": 20,
+  "excluded_rows": 0,
+  "corrections_applied": 0,
+  "preprocessing_timestamp": "2026-11-09T19:41:38.861182Z",
+  "column_mapping": {}
+}

@@ -1,6 +1,28 @@
 #!/usr/bin/env php
 <?php
 
+// Automatically switch to Herd Lite PHP 8.5+ if invoked with an older PHP version (e.g. XAMPP PHP 8.2)
+if (PHP_VERSION_ID < 80401) {
+    $preferredPhp = 'C:\\Users\\ASUS\\.config\\herd-lite\\bin\\php.exe';
+    if (file_exists($preferredPhp)) {
+        $rawArgs = isset($argv) ? array_slice($argv, 1) : [];
+        $escapedArgs = array_map('escapeshellarg', $rawArgs);
+        $command = escapeshellarg($preferredPhp) . ' ' . escapeshellarg(__FILE__) . ($escapedArgs ? ' ' . implode(' ', $escapedArgs) : '');
+        passthru($command, $exitCode);
+        exit($exitCode);
+    }
+}
+
+// Clean up stale public/hot file when running serve if Vite dev server is not active
+if (isset($argv[1]) && $argv[1] === 'serve' && file_exists(__DIR__ . '/public/hot')) {
+    $conn = @fsockopen('127.0.0.1', 5173, $errno, $errstr, 0.1);
+    if (!is_resource($conn)) {
+        @unlink(__DIR__ . '/public/hot');
+    } else {
+        fclose($conn);
+    }
+}
+
 use Illuminate\Foundation\Application;
 use Symfony\Component\Console\Input\ArgvInput;
 

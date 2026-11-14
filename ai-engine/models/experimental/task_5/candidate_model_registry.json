@@ -1,0 +1,115 @@
+{
+  "metadata": {
+    "task": "Task 5.1 Candidate Model Registry",
+    "target": "Provisional Quarterly CPUE (Selaroides leptolepis)",
+    "governing_policy": "Parsimony First; Chronological Expanding-Window Validation"
+  },
+  "eligible_candidate_models": [
+    {
+      "name": "Naive_Persistence",
+      "type": "baseline",
+      "parameters": 0,
+      "required_observations": 1,
+      "status": "ACTIVE_BENCHMARK_CHAMPION",
+      "description": "Historical persistence baseline carrying forward the last known complete quarterly observation."
+    },
+    {
+      "name": "Historical_Median",
+      "type": "baseline",
+      "parameters": 1,
+      "required_observations": 1,
+      "status": "ACTIVE_ROBUST_BASELINE",
+      "description": "Predicts expanding sample median; highly resistant to 2022-Q1 catch spike."
+    },
+    {
+      "name": "Historical_Mean",
+      "type": "baseline",
+      "parameters": 1,
+      "required_observations": 1,
+      "status": "ACTIVE_REFERENCE_BASELINE",
+      "description": "Predicts expanding sample mean; provides sensitivity contrast for outlier inflation."
+    },
+    {
+      "name": "Drift_Baseline",
+      "type": "baseline",
+      "parameters": 1,
+      "required_observations": 2,
+      "status": "ACTIVE_TREND_BASELINE",
+      "description": "Simple linear drift extrapolating slope between first and last historical observations."
+    },
+    {
+      "name": "Simple_Exponential_Smoothing",
+      "type": "baseline",
+      "parameters": 2,
+      "required_observations": 3,
+      "status": "ACTIVE_SMOOTHING_BASELINE",
+      "description": "Grid-searched alpha smoothing factor producing flat multi-step level forecast."
+    },
+    {
+      "name": "Seasonal_Naive_Lag4",
+      "type": "baseline",
+      "parameters": 0,
+      "required_observations": 4,
+      "status": "ACTIVE_SEASONAL_BASELINE",
+      "description": "Seasonal benchmark carrying forward observation from same quarter of prior year."
+    },
+    {
+      "name": "AR1_Linear",
+      "type": "statistical",
+      "parameters": 2,
+      "required_observations": 4,
+      "status": "ACTIVE_STATISTICAL_CANDIDATE",
+      "description": "First-order autoregressive model fitted via OLS with non-negative bounded predictions."
+    },
+    {
+      "name": "AR1_Log1p",
+      "type": "statistical",
+      "parameters": 2,
+      "required_observations": 4,
+      "status": "ACTIVE_STATISTICAL_CANDIDATE",
+      "description": "First-order autoregressive model fitted on log(1+y) scale to stabilize variance."
+    },
+    {
+      "name": "Ridge_Linear",
+      "type": "machine_learning",
+      "parameters": 3,
+      "required_observations": 5,
+      "status": "ACTIVE_ML_CANDIDATE",
+      "description": "Regularized linear regression using Lag-1 and linear time index with L2 penalty."
+    },
+    {
+      "name": "Huber_Robust_AR1",
+      "type": "statistical",
+      "parameters": 2,
+      "required_observations": 4,
+      "status": "ACTIVE_ROBUST_CANDIDATE",
+      "description": "AR(1) model fitted via Huber loss (delta=1.345) to mitigate 2022-Q1 leverage."
+    }
+  ],
+  "excluded_complex_models": [
+    {
+      "name": "Random_Forest_Regressor",
+      "type": "ensemble_tree",
+      "status": "EXCLUDED_UNJUSTIFIED_COMPLEXITY_AND_SAMPLE_SIZE_LIMITATION",
+      "justification": "Requires dozens of split samples. With N <= 19 quarterly observations, tree bagging leads to extreme overfitting and arbitrary step functions."
+    },
+    {
+      "name": "XGBoost_LightGBM",
+      "type": "gradient_boosted_trees",
+      "status": "EXCLUDED_UNJUSTIFIED_COMPLEXITY_AND_SAMPLE_SIZE_LIMITATION",
+      "justification": "Gradient boosted trees require extensive hyperparameter tuning and cross-validation impossible on 19 points without severe data leakage."
+    },
+    {
+      "name": "LSTM_GRU_Recurrent_Neural_Networks",
+      "type": "deep_learning",
+      "status": "EXCLUDED_UNJUSTIFIED_COMPLEXITY_AND_SAMPLE_SIZE_LIMITATION",
+      "justification": "Recurrent neural networks require thousands of parameters, completely unidentifiable on 19 quarterly observations."
+    },
+    {
+      "name": "SARIMAX_with_Environmental_Exogenous",
+      "type": "exogenous_time_series",
+      "status": "EXCLUDED_TASK_5_SCOPE_DECOUPLING",
+      "justification": "Environmental data integration is strictly deferred to the Hotspell phase. No unverified environmental predictors may enter Task 5 models."
+    }
+  ]
+}

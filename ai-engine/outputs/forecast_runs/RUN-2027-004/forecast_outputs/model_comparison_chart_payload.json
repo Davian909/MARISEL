@@ -1,0 +1,194 @@
+{
+  "chart_id": "graph_1_model_comparison",
+  "chart_title": "Perbandingan Proyeksi Model CPUE Kuartalan 2027",
+  "chart_subtitle": "Komparasi Empiris Model Formulasi",
+  "chart_type": "line",
+  "x_axis": {
+    "title": "Kuartal Target",
+    "categories": [
+      "2027-Q1",
+      "2027-Q2",
+      "2027-Q3",
+      "2027-Q4"
+    ]
+  },
+  "y_axis": {
+    "title": "CPUE Nominal (kg/trip)",
+    "min": 0.0
+  },
+  "default_scenario": "Scenario_A",
+  "scenarios_data": {
+    "Scenario_A": [
+      {
+        "name": "Robust_Damped_Trend",
+        "color": "#8B5CF6",
+        "role": "Damped Trend Projection (phi=0.90)",
+        "data": [
+          1.0925,
+          1.085,
+          1.0782,
+          1.0721
+        ]
+      },
+      {
+        "name": "Huber_Robust_AR1",
+        "color": "#2563EB",
+        "role": "Adaptive Robust Location Proxy",
+        "data": [
+          1.7015,
+          1.7014,
+          1.7014,
+          1.7014
+        ]
+      },
+      {
+        "name": "Historical_Median",
+        "color": "#10B981",
+        "role": "Historical Median Baseline",
+        "data": [
+          1.2034,
+          1.2034,
+          1.2034,
+          1.2034
+        ]
+      },
+      {
+        "name": "Naive_Persistence",
+        "color": "#F59E0B",
+        "role": "Latest Observation Benchmark",
+        "data": [
+          2.5611,
+          2.5611,
+          2.5611,
+          2.5611
+        ]
+      },
+      {
+        "name": "Damped_ETS_Trend",
+        "color": "#EC4899",
+        "role": "Additive Damped ETS Challenger",
+        "data": [
+          3.2672,
+          3.2672,
+          3.2672,
+          3.2671
+        ]
+      }
+    ],
+    "Scenario_B": [
+      {
+        "name": "Robust_Damped_Trend",
+        "color": "#8B5CF6",
+        "role": "Damped Trend Projection (phi=0.90)",
+        "data": [
+          1.0925,
+          1.085,
+          1.0782,
+          1.0721
+        ]
+      },
+      {
+        "name": "Huber_Robust_AR1",
+        "color": "#2563EB",
+        "role": "Adaptive Robust Location Proxy",
+        "data": [
+          1.7015,
+          1.7014,
+          1.7014,
+          1.7014
+        ]
+      },
+      {
+        "name": "Historical_Median",
+        "color": "#10B981",
+        "role": "Historical Median Baseline",
+        "data": [
+          1.2034,
+          1.2034,
+          1.2034,
+          1.2034
+        ]
+      },
+      {
+        "name": "Naive_Persistence",
+        "color": "#F59E0B",
+        "role": "Latest Observation Benchmark",
+        "data": [
+          2.5611,
+          2.5611,
+          2.5611,
+          2.5611
+        ]
+      },
+      {
+        "name": "Damped_ETS_Trend",
+        "color": "#EC4899",
+        "role": "Additive Damped ETS Challenger",
+        "data": [
+          3.2672,
+          3.2672,
+          3.2672,
+          3.2671
+        ]
+      }
+    ],
+    "Scenario_B2": [
+      {
+        "name": "Robust_Damped_Trend",
+        "color": "#8B5CF6",
+        "role": "Damped Trend Projection (phi=0.90)",
+        "data": [
+          2.1243,
+          2.1527,
+          2.1783,
+          2.2013
+        ]
+      },
+      {
+        "name": "Huber_Robust_AR1",
+        "color": "#2563EB",
+        "role": "Adaptive Robust Location Proxy",
+        "data": [
+          1.7015,
+          1.7014,
+          1.7014,
+          1.7014
+        ]
+      },
+      {
+        "name": "Historical_Median",
+        "color": "#10B981",
+        "role": "Historical Median Baseline",
+        "data": [
+          1.2034,
+          1.2034,
+          1.2034,
+          1.2034
+        ]
+      },
+      {
+        "name": "Naive_Persistence",
+        "color": "#F59E0B",
+        "role": "Latest Observation Benchmark",
+        "data": [
+          2.5611,
+          2.5611,
+          2.5611,
+          2.5611
+        ]
+      },
+      {
+        "name": "Damped_ETS_Trend",
+        "color": "#EC4899",
+        "role": "Additive Damped ETS Challenger",
+        "data": [
+          3.2672,
+          3.2672,
+          3.2672,
+          3.2671
+        ]
+      }
+    ]
+  },
+  "methodology_note": "Model diuji dengan backtesting kronologis tanpa kebocoran data masa depan."
+}

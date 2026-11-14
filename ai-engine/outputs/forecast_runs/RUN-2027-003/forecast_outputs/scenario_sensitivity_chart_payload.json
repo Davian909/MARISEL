@@ -1,0 +1,57 @@
+{
+  "chart_id": "graph_3_scenario_sensitivity",
+  "chart_title": "Sensitivitas Prediksi Berdasarkan Skenario",
+  "chart_subtitle": "Dampak Perlakuan Data Nol pada Model Robust_Damped_Trend",
+  "chart_type": "grouped_bar",
+  "x_axis": {
+    "title": "Kuartal Target 2027",
+    "categories": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  "y_axis": {
+    "title": "CPUE Terprediksi (kg/trip)",
+    "min": 0.0
+  },
+  "model_selected": "Robust_Damped_Trend",
+  "series": [
+    {
+      "name": "Skenario A (Observasi Nol Disertakan Penuh)",
+      "color": "#3B82F6",
+      "data": [
+        106.95,
+        107.355,
+        107.7195,
+        108.0476
+      ]
+    },
+    {
+      "name": "Skenario B (Observasi Nol Dikecualikan dari Target)",
+      "color": "#10B981",
+      "data": [
+        112.2975,
+        112.7228,
+        113.1055,
+        113.45
+      ]
+    },
+    {
+      "name": "Skenario B2 (Observasi Nol Dikecualikan dari Tren)",
+      "color": "#EC4899",
+      "data": [
+        122.9925,
+        123.4582,
+        123.8774,
+        124.2547
+      ]
+    }
+  ],
+  "spread_analysis": {
+    "max_spread_kg_per_trip": 16.2071,
+    "min_spread_kg_per_trip": 16.0425,
+    "spread_explanation": "Variasi antar-skenario mengukur sensitivitas model terhadap observasi nol dan anomali deret waktu."
+  }
+}

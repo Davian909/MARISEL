@@ -1,0 +1,20 @@
+{
+  "analisis_hasil_prediksi": {
+    "card_title": "Analisis Hasil Prediksi",
+    "card_type": "NUMERICAL_OUTCOME_ANALYSIS",
+    "overall_2027_range": "1,07 hingga 2,56 kg/trip lintas model dan skenario",
+    "q1_to_q4_trajectory": "Model terpilih Robust Damped Trend memproyeksikan penurunan bertahap yang teredam dari 1,0926 kg/trip (Q1) menjadi 1,0722 kg/trip (Q4), mencerminkan kemiringan Theil-Sen historis b = -0,0103 kg/trip per kuartal.",
+    "model_comparison_synthesis": "Model Huber Robust AR(1) memproyeksikan lintasan datar pada ~1,70 kg/trip karena koefisien autoregresif mendekati nol. Historical Median konstan pada 1,20 kg/trip, sedangkan Naive Persistence konstan pada 2,56 kg/trip. Robust Damped Trend berhasil memberikan variasi tren bertahap tanpa menghasilkan lonjakan buatan.",
+    "reference_2025_comparison": "Dibandingkan tahun referensi 2025, Kuartal 1 menunjukkan kenaikan (+63,8% pada Damped Trend) karena 2025-Q1 merupakan palung historis (0,67 kg/trip). Sebaliknya, Kuartal 3 menunjukkan penurunan (-94,1%) akibat puncak anomali ekstrem 2025-Q3 (18,15 kg/trip).",
+    "scenario_sensitivity_summary": "Pengecualian observasi nol 2026-Q1 pada Skenario B2 menaikkan tingkat proyeksi Damped Trend dari ~1,08 menjadi ~2,18 kg/trip, membuktikan bahwa observasi nol tersebut memberikan pengaruh signifikan terhadap kemiringan tren robust."
+  },
+  "interpretasi_hasil_prediksi": {
+    "card_title": "Interpretasi Hasil Prediksi & Batasan Ilmiah",
+    "card_type": "SCIENTIFIC_CAVEATS_AND_BOUNDARIES",
+    "geographic_interpretation": "Proyeksi ini dihitung berdasarkan statistik pendaratan regional DKP Kabupaten Serang dan TIDAK BOLEH diartikan sebagai kelimpahan ikan lokal atau laju tangkapan spesifik di perairan sekitar Pulau Sangiang.",
+    "nominal_cpue_qualification": "Metrik CPUE menggunakan estimasi trip turunan (derived effort 30%, 20%, 15%, 35%) dan mencerminkan laju tangkapan nominal, bukan biomassa ikan yang terstandarisasi.",
+    "absence_of_seasonality": "Meskipun model Robust Damped Trend menghasilkan variasi bertahap, model ini TIDAK menangkap siklus musim kuartalan penuh karena ketiadaan komponen musiman (seasonal harmonic / dummy).",
+    "uncertainty_withholding": "Interval prediksi parametrik dan klaim akurasi persentase AI ditiadakan secara ketat karena keterbatasan ukuran sampel validasi bertingkat lima langkah untuk kalibrasi probabilitas yang dapat dipertanggungjawabkan.",
+    "operational_status": "Prakiraan ini berstatus EKSPLORATORI RISET dan secara ketat belum divalidasi untuk operasional penangkapan komersial maupun navigasi nelayan."
+  }
+}

@@ -1,0 +1,1135 @@
+﻿<!DOCTYPE html>
+
+<html lang="id" class="notranslate" translate="no"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-error": "#ffffff",
+          "tertiary-fixed-dim": "#4edad2",
+          "surface-container-lowest": "#ffffff",
+          "surface-variant": "#d1e5fc",
+          "on-tertiary-container": "#00a29b",
+          "surface": "#f7f9ff",
+          "on-secondary-container": "#005979",
+          "on-background": "#081d2e",
+          "tertiary-container": "#00302d",
+          "primary-fixed": "#d3e4ff",
+          "primary-container": "#082b4c",
+          "on-secondary": "#ffffff",
+          "on-tertiary-fixed-variant": "#00504c",
+          "on-secondary-fixed-variant": "#004c69",
+          "on-tertiary-fixed": "#00201e",
+          "surface-container-highest": "#d1e5fc",
+          "on-primary-fixed": "#001c38",
+          "on-surface": "#081d2e",
+          "secondary-container": "#7bd0ff",
+          "on-error-container": "#93000a",
+          "surface-dim": "#c8dcf4",
+          "primary-fixed-dim": "#acc9f2",
+          "tertiary": "#001918",
+          "on-secondary-fixed": "#001e2c",
+          "on-tertiary": "#ffffff",
+          "primary": "#00162e",
+          "on-primary-container": "#7793ba",
+          "on-primary-fixed-variant": "#2b486b",
+          "outline-variant": "#c3c6cf",
+          "on-surface-variant": "#43474e",
+          "background": "#f7f9ff",
+          "on-primary": "#ffffff",
+          "surface-bright": "#f7f9ff",
+          "error": "#ba1a1a",
+          "secondary": "#00668a",
+          "outline": "#73777f",
+          "secondary-fixed-dim": "#7bd0ff",
+          "inverse-primary": "#acc9f2",
+          "secondary-fixed": "#c4e7ff",
+          "surface-tint": "#446084",
+          "surface-container-high": "#d9eaff",
+          "inverse-surface": "#1f3244",
+          "surface-container-low": "#edf4ff",
+          "surface-container": "#e3efff",
+          "error-container": "#ffdad6",
+          "tertiary-fixed": "#70f7ee",
+          "inverse-on-surface": "#e8f2ff"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "space-xl": "2.5rem",
+          "space-xs": "0.25rem",
+          "margin": "2rem",
+          "space-lg": "1.5rem",
+          "gutter": "1.5rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem"
+        },
+        "fontFamily": {
+          "display-xl": [
+            "Inter"
+          ],
+          "title-sm": [
+            "Inter"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "title-md": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Inter"
+          ],
+          "headline-lg-mobile": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "headline-lg": [
+            "Inter"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "headline-sm": [
+            "Inter"
+          ],
+          "display-xl-mobile": [
+            "Inter"
+          ],
+          "label-md": [
+            "Inter"
+          ]
+        },
+        "fontSize": {
+          "display-xl": [
+            "48px",
+            {
+              "lineHeight": "56px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "title-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "500"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-sm": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "title-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg-mobile": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-sm": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "600"
+            }
+          ],
+          "display-xl-mobile": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "700"
+            }
+          ],
+          "label-md": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-[#F5FAFC] font-body text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-primary-container z-50 flex flex-col pt-space-lg pb-space-lg"><div class="px-space-lg mb-space-lg flex items-center gap-space-sm"><span class="material-symbols-outlined text-tertiary-fixed text-headline-md">water</span><span class="text-headline-sm font-headline font-bold tracking-tight text-on-primary">MARISEL</span></div><nav class="flex-1 px-space-md space-y-space-xs" data-active-classes="bg-surface/10 text-on-primary font-bold rounded-lg"><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">dashboard</span>Dashboard</a><a aria-current="page" class="flex items-center px-space-md py-space-sm transition-all bg-surface/10 text-on-primary font-bold rounded-lg" data-path="manajemen-pengguna" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">group</span>Manajemen Pengguna</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="manajemen-dataset" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">database</span>Manajemen Dataset</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="pengukuran-lapangan-iot" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">sensors</span>Pengukuran &amp; IoT</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="pengelolaan-analisis" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">analytics</span>Pengelolaan Analisis</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="publikasi-data" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">public</span>Publikasi Data</a></nav><div class="px-space-lg pt-space-md border-t border-surface/10 flex items-center gap-space-md"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XRnR3dviM1eSAoMDGDPYjEb1ZtLr6IuO43wfTUuWToFMPQ-bwuN1Zxw1VnXoW1cqa_7P79JuOI_FRb-o3TovLbo_LCUZJ25CZcX_69eWDZKOJ4YDMU2Up1r-qbHt1OxkQlSAWmZIEsTbYBe3jKKiJw0CQX5rybC6GaKZy2kycsoLZWvh4WLdgh7vYJurihsdw5AYHnnhEukeGeKovidUfnhvzBhuPMAMyFcTcsbk2kKQj8U2EdkqFT0Q"/><div class="flex flex-col"><span class="text-title-sm text-on-primary font-medium">Admin MARISEL</span><span class="text-body-sm text-on-primary-container">System Operator</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-[#F5FAFC]/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs text-title-sm text-on-surface-variant"><span class="hover:text-on-surface cursor-pointer">Home</span><span class="material-symbols-outlined text-xs">chevron_right</span><span class="text-on-surface font-medium">Dashboard</span></div><div class="h-4 w-[1px] bg-outline-variant/40"></div><div class="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-high rounded-full text-label-sm text-on-surface"><span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span><span>Study Area: Banda Sea Sector</span></div><div class="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-high rounded-full text-label-sm text-on-surface"><span class="material-symbols-outlined text-xs text-tertiary-container">check_circle</span><span>System Optimal</span></div></div><div class="flex items-center gap-space-md"><button class="relative p-space-xs rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><div class="flex items-center gap-space-sm cursor-pointer"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XRnR3dviM1eSAoMDGDPYjEb1ZtLr6IuO43wfTUuWToFMPQ-bwuN1Zxw1VnXoW1cqa_7P79JuOI_FRb-o3TovLbo_LCUZJ25CZcX_69eWDZKOJ4YDMU2Up1r-qbHt1OxkQlSAWmZIEsTbYBe3jKKiJw0CQX5rybC6GaKZy2kycsoLZWvh4WLdgh7vYJurihsdw5AYHnnhEukeGeKovidUfnhvzBhuPMAMyFcTcsbk2kKQj8U2EdkqFT0Q"/><span class="material-symbols-outlined text-on-surface-variant text-sm">expand_more</span></div></div></header><main class="relative pt-16 bg-[#F5FAFC] min-h-screen"><div class="flex flex-col w-full pb-space-xl">
+<!-- PAGE HEADER -->
+<div class="px-space-lg pt-space-lg pb-space-md flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm tracking-wide">Pusat Pengelolaan Data Kelautan</span>
+<span class="text-on-surface-variant text-body-sm">• Terakhir disinkronkan: Hari ini, 08:30 WIB</span>
+</div>
+<h1 class="text-headline-lg font-headline-lg text-on-surface tracking-tight">Manajemen Dataset</h1>
+<p class="text-body-md text-on-surface-variant mt-1">Kelola, unggah, periksa, dan validasi dataset yang digunakan dalam analisis kelautan MARISEL.</p>
+</div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="px-space-md py-space-sm rounded-xl border border-outline-variant text-on-surface font-title-sm hover:bg-surface-container-high transition-colors flex items-center gap-space-xs" onclick="openFormatGuideModal()">
+<span class="material-symbols-outlined text-sm">description</span>
+        Panduan Format Data
+      </button>
+<button class="px-space-md py-space-sm rounded-xl bg-secondary text-on-secondary font-title-sm hover:bg-on-secondary-container transition-colors flex items-center gap-space-xs shadow-sm" onclick="openUploadModal()">
+<span class="material-symbols-outlined text-sm">add</span>
+        Tambah Dataset
+      </button>
+</div>
+</div>
+<!-- SUMMARY CARDS (KPI) -->
+<div class="px-space-lg mb-space-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] border border-outline-variant/30 hover:border-secondary cursor-pointer transition-all relative overflow-group group" onclick="filterTable('all')">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="text-title-sm text-on-surface-variant font-title-sm">Total Dataset</span>
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">database</span>
+</div>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-headline-lg text-on-surface">24</span>
+<span class="text-body-sm text-tertiary-container font-medium">+2 minggu ini</span>
+</div>
+<span class="absolute bottom-1 right-2 text-[10px] text-outline opacity-40">Data Demo</span>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] border border-outline-variant/30 hover:border-tertiary-fixed-dim cursor-pointer transition-all relative overflow-group group" onclick="filterTable('Valid')">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="text-title-sm text-on-surface-variant font-title-sm">Dataset Valid</span>
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed/35 flex items-center justify-center text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-headline-lg text-on-surface">16</span>
+<span class="text-body-sm text-on-tertiary-container font-medium">Siap analisis</span>
+</div>
+<span class="absolute bottom-1 right-2 text-[10px] text-outline opacity-40">Data Demo</span>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] border border-outline-variant/30 hover:border-secondary-container cursor-pointer transition-all relative overflow-group group" onclick="filterTable('Menunggu Validasi')">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="text-title-sm text-on-surface-variant font-title-sm">Menunggu Validasi</span>
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-headline-lg text-on-surface">5</span>
+<span class="text-body-sm text-secondary font-medium">Antrean QA</span>
+</div>
+<span class="absolute bottom-1 right-2 text-[10px] text-outline opacity-40">Data Demo</span>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] border border-outline-variant/30 hover:border-error cursor-pointer transition-all relative overflow-group group" onclick="filterTable('Perlu Perbaikan')">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="text-title-sm text-on-surface-variant font-title-sm">Perlu Perbaikan</span>
+<div class="w-10 h-10 rounded-xl bg-error-container flex items-center justify-center text-error">
+<span class="material-symbols-outlined">error</span>
+</div>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-headline-lg text-on-surface">3</span>
+<span class="text-body-sm text-error font-medium">Catatan admin</span>
+</div>
+<span class="absolute bottom-1 right-2 text-[10px] text-outline opacity-40">Data Demo</span>
+</div>
+</div>
+<!-- DATASET CATEGORIES CHIPS -->
+<div class="px-space-lg mb-space-md flex items-center gap-space-sm overflow-x-auto pb-2">
+<button class="px-space-md py-1.5 rounded-full bg-primary text-on-primary text-title-sm font-title-sm transition-all whitespace-nowrap shadow-sm" id="cat-Semua" onclick="filterCategory('Semua')">Semua Kategori (24)</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface text-title-sm font-title-sm hover:bg-surface-variant transition-all whitespace-nowrap" id="cat-Lingkungan" onclick="filterCategory('Lingkungan')">Lingkungan (8)</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface text-title-sm font-title-sm hover:bg-surface-variant transition-all whitespace-nowrap" id="cat-Oseanografi" onclick="filterCategory('Oseanografi')">Oseanografi (6)</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface text-title-sm font-title-sm hover:bg-surface-variant transition-all whitespace-nowrap" id="cat-Perikanan" onclick="filterCategory('Perikanan')">Perikanan (4)</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface text-title-sm font-title-sm hover:bg-surface-variant transition-all whitespace-nowrap" id="cat-Spasial" onclick="filterCategory('Spasial')">Spasial (3)</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface text-title-sm font-title-sm hover:bg-surface-variant transition-all whitespace-nowrap" id="cat-Pengukuran" onclick="filterCategory('Pengukuran Lapangan')">Pengukuran Lapangan (3)</button>
+</div>
+<!-- MAIN SECTION: TABLE & TOOLBAR -->
+<div class="px-space-lg">
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] border border-outline-variant/30 overflow-hidden">
+<!-- Table Header & Toolbar -->
+<div class="p-space-md border-b border-outline-variant/20 flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div>
+<h2 class="text-headline-md font-headline-md text-on-surface">Daftar Dataset</h2>
+<p class="text-body-md text-on-surface-variant">Kelola seluruh sumber dan file data yang tersedia dalam sistem MARISEL.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-sm py-1.5 rounded-lg border border-outline-variant text-on-surface-variant text-body-sm hover:bg-surface-container flex items-center gap-space-xs" onclick="resetFilters()">
+<span class="material-symbols-outlined text-sm">restart_alt</span>
+              Reset
+            </button>
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container-high text-on-surface text-body-sm hover:bg-surface-variant flex items-center gap-space-xs font-medium" onclick="downloadList()">
+<span class="material-symbols-outlined text-sm">download</span>
+              Unduh Daftar
+            </button>
+</div>
+</div>
+<!-- Filter controls bar -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-space-sm">
+<div class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-outline">
+<span class="material-symbols-outlined text-sm">search</span>
+</span>
+<input class="w-full pl-9 pr-space-sm py-2 rounded-lg bg-surface text-on-surface text-body-md border border-outline-variant/50 focus:outline-none focus:border-secondary transition-colors" id="searchInput" oninput="applyTableFilters()" placeholder="Cari nama dataset / sumber..." type="text"/>
+</div>
+<div>
+<select class="w-full px-space-sm py-2 rounded-lg bg-surface text-on-surface text-body-md border border-outline-variant/50 focus:outline-none focus:border-secondary transition-colors" id="statusFilter" onchange="applyTableFilters()">
+<option value="">Semua Status Validasi</option>
+<option value="Valid">Valid</option>
+<option value="Menunggu Validasi">Menunggu Validasi</option>
+<option value="Perlu Perbaikan">Perlu Perbaikan</option>
+</select>
+</div>
+<div>
+<select class="w-full px-space-sm py-2 rounded-lg bg-surface text-on-surface text-body-md border border-outline-variant/50 focus:outline-none focus:border-secondary transition-colors" id="formatFilter" onchange="applyTableFilters()">
+<option value="">Semua Format File</option>
+<option value="NetCDF">NetCDF (.nc)</option>
+<option value="XLSX">Excel (.xlsx)</option>
+<option value="CSV">CSV (.csv)</option>
+<option value="GeoJSON">GeoJSON (.json)</option>
+</select>
+</div>
+<div>
+<select class="w-full px-space-sm py-2 rounded-lg bg-surface text-on-surface text-body-md border border-outline-variant/50 focus:outline-none focus:border-secondary transition-colors" id="timeFilter" onchange="applyTableFilters()">
+<option value="">Semua Periode Waktu</option>
+<option value="2026">Tahun 2026</option>
+<option value="2025">Tahun 2025</option>
+<option value="Realtime">Real-time Telemetry</option>
+</select>
+</div>
+<div class="flex items-center justify-end">
+<span class="text-body-sm text-on-surface-variant font-medium">Total tampil: <span id="visibleCount">5</span> dari 24</span>
+</div>
+</div>
+</div>
+<!-- Dataset Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse" id="datasetTable">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm border-b border-outline-variant/20">
+<th class="py-space-sm px-space-md">Dataset &amp; File</th>
+<th class="py-space-sm px-space-md">Kategori</th>
+<th class="py-space-sm px-space-md">Sumber Data</th>
+<th class="py-space-sm px-space-md">Periode Data</th>
+<th class="py-space-sm px-space-md">Format</th>
+<th class="py-space-sm px-space-md">Status Validasi</th>
+<th class="py-space-sm px-space-md">Tanggal Unggah</th>
+<th class="py-space-sm px-space-md text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10 text-body-md text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container/50 transition-colors" data-category="Oseanografi" data-format="NetCDF" data-status="Valid" data-time="2026">
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-base">waves</span>
+</div>
+<div>
+<a class="font-title-sm text-on-surface hover:text-secondary transition-colors" href="#" onclick="openDetailDrawer('SST Copernicus Banda Sea', 'NetCDF', 'Oseanografi')">SST Copernicus Banda Sea</a>
+<span class="block text-body-sm text-on-surface-variant">sst_banda_2026_v2.nc (450 MB)</span>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface text-label-sm">Oseanografi</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant">Copernicus Marine Service</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">Jan - Jun 2026</td>
+<td class="py-space-sm px-space-md"><span class="font-mono text-body-sm text-secondary font-medium">NetCDF</span></td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary-fixed/20 text-on-tertiary-container text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span> Valid
+                </span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">12 Okt 2026</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-secondary" onclick="openDetailDrawer('SST Copernicus Banda Sea', 'NetCDF', 'Oseanografi')" title="Detail"><span class="material-symbols-outlined text-sm">visibility</span></button>
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-tertiary-container" onclick="openValidationModal('SST Copernicus Banda Sea')" title="Periksa / QA"><span class="material-symbols-outlined text-sm">fact_check</span></button>
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface" onclick="openEditModal('SST Copernicus Banda Sea')" title="Edit"><span class="material-symbols-outlined text-sm">edit</span></button>
+<div class="relative">
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant" onclick="toggleRowMenu(event, 'menu-1')" title="Opsi"><span class="material-symbols-outlined text-sm">more_vert</span></button>
+<div class="hidden absolute right-0 mt-1 w-36 bg-surface-container-lowest rounded-xl shadow-lg border border-outline-variant/20 py-1 z-20" id="menu-1">
+<a class="block px-3 py-1.5 text-body-sm hover:bg-surface-container" href="#" onclick="previewDataset('SST')">Pratinjau Data</a>
+<a class="block px-3 py-1.5 text-body-sm hover:bg-surface-container" href="#" onclick="showToast('Mengunduh file dataset...')">Unduh File</a>
+<a class="block px-3 py-1.5 text-body-sm text-error hover:bg-error-container/20" href="#" onclick="confirmArchive('SST Copernicus Banda Sea')">Arsipkan</a>
+</div>
+</div>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container/50 transition-colors" data-category="Lingkungan" data-format="NetCDF" data-status="Valid" data-time="2026">
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-base">air</span>
+</div>
+<div>
+<a class="font-title-sm text-on-surface hover:text-secondary transition-colors" href="#" onclick="openDetailDrawer('Wave &amp; Current Copernicus', 'NetCDF', 'Lingkungan')">Wave &amp; Current Copernicus</a>
+<span class="block text-body-sm text-on-surface-variant">wave_banda_q3.nc (1.2 GB)</span>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface text-label-sm">Lingkungan</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant">Copernicus Marine</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">Jul - Sep 2026</td>
+<td class="py-space-sm px-space-md"><span class="font-mono text-body-sm text-secondary font-medium">NetCDF</span></td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary-fixed/20 text-on-tertiary-container text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span> Valid
+                </span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">08 Okt 2026</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-secondary" onclick="openDetailDrawer('Wave &amp; Current Copernicus', 'NetCDF', 'Lingkungan')" title="Detail"><span class="material-symbols-outlined text-sm">visibility</span></button>
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-tertiary-container" onclick="openValidationModal('Wave &amp; Current Copernicus')" title="Periksa / QA"><span class="material-symbols-outlined text-sm">fact_check</span></button>
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface" onclick="openEditModal('Wave &amp; Current Copernicus')" title="Edit"><span class="material-symbols-outlined text-sm">edit</span></button>
+<div class="relative">
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant" onclick="toggleRowMenu(event, 'menu-2')" title="Opsi"><span class="material-symbols-outlined text-sm">more_vert</span></button>
+<div class="hidden absolute right-0 mt-1 w-36 bg-surface-container-lowest rounded-xl shadow-lg border border-outline-variant/20 py-1 z-20" id="menu-2">
+<a class="block px-3 py-1.5 text-body-sm hover:bg-surface-container" href="#" onclick="previewDataset('Wave')">Pratinjau Data</a>
+<a class="block px-3 py-1.5 text-body-sm hover:bg-surface-container" href="#" onclick="showToast('Mengunduh file dataset...')">Unduh File</a>
+<a class="block px-3 py-1.5 text-body-sm text-error hover:bg-error-container/20" href="#" onclick="confirmArchive('Wave &amp; Current Copernicus')">Arsipkan</a>
+</div>
+</div>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container/50 transition-colors" data-category="Perikanan" data-format="XLSX" data-status="Menunggu Validasi" data-time="2026">
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed/50 flex items-center justify-center text-on-secondary-fixed shrink-0">
+<span class="material-symbols-outlined text-base">table_chart</span>
+</div>
+<div>
+<a class="font-title-sm text-on-surface hover:text-secondary transition-colors" href="#" onclick="openDetailDrawer('Selar Catch Statistics Q3', 'XLSX', 'Perikanan')">Selar Catch Statistics Q3</a>
+<span class="block text-body-sm text-on-surface-variant">selar_catch_q3_2026.xlsx (12 MB)</span>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface text-label-sm">Perikanan</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant">KKP / DKP Maluku</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">Jul - Sep 2026</td>
+<td class="py-space-sm px-space-md"><span class="font-mono text-body-sm text-secondary font-medium">XLSX</span></td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Menunggu Validasi
+                </span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">14 Okt 2026</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-secondary" onclick="openDetailDrawer('Selar Catch Statistics Q3', 'XLSX', 'Perikanan')" title="Detail"><span class="material-symbols-outlined text-sm">visibility</span></button>
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-tertiary-container" onclick="openValidationModal('Selar Catch Statistics Q3')" title="Periksa / QA"><span class="material-symbols-outlined text-sm">fact_check</span></button>
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface" onclick="openEditModal('Selar Catch Statistics Q3')" title="Edit"><span class="material-symbols-outlined text-sm">edit</span></button>
+<div class="relative">
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant" onclick="toggleRowMenu(event, 'menu-3')" title="Opsi"><span class="material-symbols-outlined text-sm">more_vert</span></button>
+<div class="hidden absolute right-0 mt-1 w-36 bg-surface-container-lowest rounded-xl shadow-lg border border-outline-variant/20 py-1 z-20" id="menu-3">
+<a class="block px-3 py-1.5 text-body-sm hover:bg-surface-container" href="#" onclick="previewDataset('Catch')">Pratinjau Data</a>
+<a class="block px-3 py-1.5 text-body-sm hover:bg-surface-container" href="#" onclick="showToast('Mengunduh file dataset...')">Unduh File</a>
+<a class="block px-3 py-1.5 text-body-sm text-error hover:bg-error-container/20" href="#" onclick="confirmArchive('Selar Catch Statistics Q3')">Arsipkan</a>
+</div>
+</div>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container/50 transition-colors" data-category="Pengukuran Lapangan" data-format="CSV" data-status="Perlu Perbaikan" data-time="2026">
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-error-container flex items-center justify-center text-error shrink-0">
+<span class="material-symbols-outlined text-base">sensors</span>
+</div>
+<div>
+<a class="font-title-sm text-on-surface hover:text-secondary transition-colors" href="#" onclick="openDetailDrawer('Field Observation IoT Buoy #4', 'CSV', 'Pengukuran Lapangan')">Field Observation IoT Buoy #4</a>
+<span class="block text-body-sm text-on-surface-variant">iot_buoy_04_raw.csv (4.5 MB)</span>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface text-label-sm">Pengukuran Lapangan</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant">MARISEL IoT Gateway</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">Okt 2026</td>
+<td class="py-space-sm px-space-md"><span class="font-mono text-body-sm text-secondary font-medium">CSV</span></td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-error-container text-error text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> Perlu Perbaikan
+                </span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">15 Okt 2026</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-secondary" onclick="openDetailDrawer('Field Observation IoT Buoy #4', 'CSV', 'Pengukuran Lapangan')" title="Detail"><span class="material-symbols-outlined text-sm">visibility</span></button>
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant text-error" onclick="openValidationModal('Field Observation IoT Buoy #4')" title="Periksa / QA"><span class="material-symbols-outlined text-sm">fact_check</span></button>
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface" onclick="openEditModal('Field Observation IoT Buoy #4')" title="Edit"><span class="material-symbols-outlined text-sm">edit</span></button>
+<div class="relative">
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant" onclick="toggleRowMenu(event, 'menu-4')" title="Opsi"><span class="material-symbols-outlined text-sm">more_vert</span></button>
+<div class="hidden absolute right-0 mt-1 w-36 bg-surface-container-lowest rounded-xl shadow-lg border border-outline-variant/20 py-1 z-20" id="menu-4">
+<a class="block px-3 py-1.5 text-body-sm hover:bg-surface-container" href="#" onclick="previewDataset('IoT')">Pratinjau Data</a>
+<a class="block px-3 py-1.5 text-body-sm hover:bg-surface-container" href="#" onclick="showToast('Mengunduh file dataset...')">Unduh File</a>
+<a class="block px-3 py-1.5 text-body-sm text-error hover:bg-error-container/20" href="#" onclick="confirmArchive('Field Observation IoT Buoy #4')">Arsipkan</a>
+</div>
+</div>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container/50 transition-colors" data-category="Spasial" data-format="GeoJSON" data-status="Valid" data-time="2025">
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-base">map</span>
+</div>
+<div>
+<a class="font-title-sm text-on-surface hover:text-secondary transition-colors" href="#" onclick="openDetailDrawer('Study Area Banda Sea Sector', 'GeoJSON', 'Spasial')">Study Area Banda Sea Sector</a>
+<span class="block text-body-sm text-on-surface-variant">banda_sector_boundary.json (2.1 MB)</span>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md"><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface text-label-sm">Spasial</span></td>
+<td class="py-space-sm px-space-md text-on-surface-variant">GIS Research Team</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">Tahunan 2025</td>
+<td class="py-space-sm px-space-md"><span class="font-mono text-body-sm text-secondary font-medium">GeoJSON</span></td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary-fixed/20 text-on-tertiary-container text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span> Valid
+                </span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface-variant">10 Jan 2025</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-secondary" onclick="openDetailDrawer('Study Area Banda Sea Sector', 'GeoJSON', 'Spasial')" title="Detail"><span class="material-symbols-outlined text-sm">visibility</span></button>
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-tertiary-container" onclick="openValidationModal('Study Area Banda Sea Sector')" title="Periksa / QA"><span class="material-symbols-outlined text-sm">fact_check</span></button>
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface" onclick="openEditModal('Study Area Banda Sea Sector')" title="Edit"><span class="material-symbols-outlined text-sm">edit</span></button>
+<div class="relative">
+<button class="p-1.5 rounded hover:bg-surface-container text-on-surface-variant" onclick="toggleRowMenu(event, 'menu-5')" title="Opsi"><span class="material-symbols-outlined text-sm">more_vert</span></button>
+<div class="hidden absolute right-0 mt-1 w-36 bg-surface-container-lowest rounded-xl shadow-lg border border-outline-variant/20 py-1 z-20" id="menu-5">
+<a class="block px-3 py-1.5 text-body-sm hover:bg-surface-container" href="#" onclick="previewDataset('Map')">Pratinjau Peta</a>
+<a class="block px-3 py-1.5 text-body-sm hover:bg-surface-container" href="#" onclick="showToast('Mengunduh file dataset...')">Unduh File</a>
+<a class="block px-3 py-1.5 text-body-sm text-error hover:bg-error-container/20" href="#" onclick="confirmArchive('Study Area Banda Sea Sector')">Arsipkan</a>
+</div>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Footer -->
+<div class="p-space-md border-t border-outline-variant/20 flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<span class="text-body-sm text-on-surface-variant">Menampilkan 1-5 dari 24 dataset</span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded border border-outline-variant text-on-surface-variant text-body-sm disabled:opacity-40" disabled="">Sebelumnya</button>
+<button class="px-space-sm py-1 rounded bg-secondary text-on-secondary text-body-sm font-medium">1</button>
+<button class="px-space-sm py-1 rounded border border-outline-variant text-on-surface text-body-sm hover:bg-surface-container">2</button>
+<button class="px-space-sm py-1 rounded border border-outline-variant text-on-surface text-body-sm hover:bg-surface-container">3</button>
+<button class="px-space-sm py-1 rounded border border-outline-variant text-on-surface text-body-sm hover:bg-surface-container">4</button>
+<button class="px-space-sm py-1 rounded border border-outline-variant text-on-surface text-body-sm hover:bg-surface-container">Berikutnya</button>
+</div>
+</div>
+</div>
+</div>
+<!-- DATASET ACTIVITY TIMELINE -->
+<div class="px-space-lg mt-space-xl">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.03)] border border-outline-variant/30">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Aktivitas Dataset Terbaru</h3>
+<p class="text-body-sm text-on-surface-variant">Riwayat unggahan, validasi, dan pembaruan file dalam sistem MARISEL.</p>
+</div>
+<span class="text-body-sm text-secondary font-medium cursor-pointer hover:underline" onclick="showToast('Memuat seluruh log aktivitas...')">Lihat Semua Log</span>
+</div>
+<div class="space-y-space-md">
+<div class="flex items-start gap-space-md">
+<div class="w-8 h-8 rounded-full bg-error-container text-error flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-sm">error</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-title-sm text-on-surface">Field Observation IoT Buoy #4 ditandai "Perlu Perbaikan"</span>
+<span class="text-body-sm text-outline">• 2 jam lalu</span>
+</div>
+<p class="text-body-md text-on-surface-variant mt-0.5">Admin MARISEL menemukan ketidakkonsistenan unit suhu pada kolom 12 (missing sensor calibration offset).</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-sm">upload_file</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-title-sm text-on-surface">Dataset baru diunggah: Selar Catch Statistics Q3</span>
+<span class="text-body-sm text-outline">• 5 jam lalu</span>
+</div>
+<p class="text-body-md text-on-surface-variant mt-0.5">Diunggah oleh KKP / DKP Maluku, menunggu antrean pemeriksaan kualitas otomatis.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed/30 text-on-tertiary-fixed-variant flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-sm">verified</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-title-sm text-on-surface">Validasi sukses untuk SST Copernicus Banda Sea</span>
+<span class="text-body-sm text-outline">• Kemarin</span>
+</div>
+<p class="text-body-md text-on-surface-variant mt-0.5">Pemeriksaan format NetCDF, kelengkapan metadata spasial, dan rentang waktu telah disetujui.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ==================== MODALS & DRAWERS (HIDDEN BY DEFAULT) ==================== -->
+<!-- 1. UPLOAD MODAL (Multi-step) -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center bg-primary/40 backdrop-blur-sm p-space-md" id="uploadModal">
+<div class="bg-surface-container-lowest w-full max-w-2xl rounded-2xl shadow-2xl border border-outline-variant/30 overflow-hidden flex flex-col max-h-[921px]">
+<!-- Header -->
+<div class="p-space-md bg-surface-container-low border-b border-outline-variant/20 flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary">cloud_upload</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Tambah &amp; Unggah Dataset Baru</h3>
+</div>
+<button class="p-1 rounded-full hover:bg-surface-container text-on-surface-variant" onclick="closeUploadModal()"><span class="material-symbols-outlined">close</span></button>
+</div>
+<!-- Step Indicator -->
+<div class="px-space-lg py-space-sm bg-surface flex items-center justify-between border-b border-outline-variant/20 text-body-sm">
+<span class="font-medium text-secondary" id="stepIndicatorTitle">Langkah 1 dari 3: Unggah Berkas</span>
+<div class="flex items-center gap-1">
+<div class="w-2.5 h-2.5 rounded-full bg-secondary" id="dot-1"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-outline-variant" id="dot-2"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-outline-variant" id="dot-3"></div>
+</div>
+</div>
+<!-- Body Form / Content -->
+<div class="p-space-lg overflow-y-auto flex-1">
+<!-- Step 1 Content -->
+<div class="space-y-space-md" id="uploadStep1">
+<label class="block text-title-sm font-title-sm text-on-surface mb-space-xs">Pilih atau Seret Berkas Dataset</label>
+<div class="border-2 border-dashed border-outline-variant rounded-2xl p-space-xl text-center hover:border-secondary transition-colors bg-surface-container/30 cursor-pointer" onclick="simulateFileSelect()">
+<span class="material-symbols-outlined text-4xl text-secondary mb-space-sm">folder_open</span>
+<p class="text-headline-sm font-headline-sm text-on-surface">Seret file ke sini atau klik untuk memilih</p>
+<p class="text-body-sm text-on-surface-variant mt-1">Mendukung format NetCDF (.nc), Excel (.xlsx), CSV (.csv), dan GeoJSON (.json) hingga 2 GB</p>
+<div class="mt-space-md hidden inline-flex items-center gap-space-xs px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-body-sm font-medium" id="selectedFileName">
+<span class="material-symbols-outlined text-sm">description</span>
+<span>sst_banda_sample_2026.nc (340 MB)</span>
+</div>
+</div>
+</div>
+<!-- Step 2 Content -->
+<div class="space-y-space-md hidden" id="uploadStep2">
+<h4 class="text-title-md font-title-md text-on-surface">Informasi &amp; Metadata Dataset</h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block text-label-sm font-label-sm text-on-surface-variant mb-1">Nama Dataset</label>
+<input class="w-full px-space-sm py-2 rounded-lg bg-surface border border-outline-variant/50 text-body-md text-on-surface" id="upName" type="text" value="SST Sample Banda Sector 2026"/>
+</div>
+<div>
+<label class="block text-label-sm font-label-sm text-on-surface-variant mb-1">Kategori</label>
+<select class="w-full px-space-sm py-2 rounded-lg bg-surface border border-outline-variant/50 text-body-md text-on-surface" id="upCat">
+<option value="Oseanografi">Oseanografi</option>
+<option value="Lingkungan">Lingkungan</option>
+<option value="Perikanan">Perikanan</option>
+<option value="Spasial">Spasial</option>
+<option value="Pengukuran Lapangan">Pengukuran Lapangan</option>
+</select>
+</div>
+<div>
+<label class="block text-label-sm font-label-sm text-on-surface-variant mb-1">Sumber Data / Instansi</label>
+<input class="w-full px-space-sm py-2 rounded-lg bg-surface border border-outline-variant/50 text-body-md text-on-surface" id="upSource" type="text" value="Copernicus Marine / Stasiun MARISEL"/>
+</div>
+<div>
+<label class="block text-label-sm font-label-sm text-on-surface-variant mb-1">Periode Temporal</label>
+<input class="w-full px-space-sm py-2 rounded-lg bg-surface border border-outline-variant/50 text-body-md text-on-surface" id="upPeriode" type="text" value="Oktober 2026"/>
+</div>
+</div>
+<div>
+<label class="block text-label-sm font-label-sm text-on-surface-variant mb-1">Deskripsi &amp; Catatan Metode</label>
+<textarea class="w-full px-space-sm py-2 rounded-lg bg-surface border border-outline-variant/50 text-body-md text-on-surface" rows="3">Dataset Sea Surface Temperature resolusi tinggi untuk pemodelan habitat ikan Selar di Laut Banda.</textarea>
+</div>
+</div>
+<!-- Step 3 Content -->
+<div class="space-y-space-md hidden text-center py-space-md" id="uploadStep3">
+<div class="w-16 h-16 rounded-full bg-tertiary-fixed/30 text-on-tertiary-fixed-variant flex items-center justify-center mx-auto mb-space-sm">
+<span class="material-symbols-outlined text-3xl">done</span>
+</div>
+<h4 class="text-headline-sm font-headline-sm text-on-surface">Siap untuk Diunggah dan Diverifikasi</h4>
+<p class="text-body-md text-on-surface-variant max-w-md mx-auto">Berkas Anda telah diperiksa integritas awalnya. Klik tombol konfirmasi di bawah untuk memproses unggahan ke server penyimpanan MARISEL.</p>
+</div>
+</div>
+<!-- Footer Buttons -->
+<div class="p-space-md bg-surface-container-low border-t border-outline-variant/20 flex items-center justify-between">
+<button class="px-space-md py-2 rounded-xl border border-outline-variant text-on-surface text-title-sm font-title-sm hover:bg-surface-container disabled:opacity-40" disabled="" id="prevBtn" onclick="prevUploadStep()">Sebelumnya</button>
+<button class="px-space-md py-2 rounded-xl bg-secondary text-on-secondary text-title-sm font-title-sm hover:bg-on-secondary-container shadow-sm" id="nextBtn" onclick="nextUploadStep()">Lanjutkan</button>
+</div>
+</div>
+</div>
+<!-- 2. DETAIL DRAWER (Slide-in right panel) -->
+<div class="hidden fixed inset-0 z-50 bg-primary/30 backdrop-blur-xs flex justify-end" id="detailDrawer">
+<div class="bg-surface-container-lowest w-full max-w-lg h-full shadow-2xl border-l border-outline-variant/30 flex flex-col transform transition-transform duration-300">
+<!-- Header -->
+<div class="p-space-md bg-surface-container-low border-b border-outline-variant/20 flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary">info</span>
+<div>
+<h3 class="text-title-md font-title-md text-on-surface" id="drawerTitle">Detail Dataset</h3>
+<span class="text-body-sm text-on-surface-variant" id="drawerCategory">Oseanografi • NetCDF</span>
+</div>
+</div>
+<button class="p-1 rounded-full hover:bg-surface-container text-on-surface-variant" onclick="closeDetailDrawer()"><span class="material-symbols-outlined">close</span></button>
+</div>
+<!-- Body Content -->
+<div class="p-space-lg overflow-y-auto flex-1 space-y-space-md">
+<div class="bg-surface p-space-md rounded-xl border border-outline-variant/20">
+<span class="text-label-sm text-secondary font-medium uppercase tracking-wider">Status Validasi</span>
+<div class="flex items-center justify-between mt-1">
+<span class="text-headline-sm font-headline-sm text-on-surface flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-tertiary-container inline-block"></span> Valid
+            </span>
+<span class="text-body-sm text-on-surface-variant">Diverifikasi oleh Admin Utama</span>
+</div>
+</div>
+<div class="space-y-space-sm">
+<h4 class="text-title-sm font-title-sm text-on-surface">Metadata Teknis</h4>
+<div class="grid grid-cols-2 gap-space-sm text-body-sm">
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<span class="text-on-surface-variant block">Format File</span>
+<span class="font-mono font-medium text-on-surface">NetCDF (.nc)</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<span class="text-on-surface-variant block">Ukuran Berkas</span>
+<span class="font-medium text-on-surface">450 MB</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<span class="text-on-surface-variant block">Resolusi Spasial</span>
+<span class="font-medium text-on-surface">0.05° x 0.05°</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<span class="text-on-surface-variant block">Sistem Koordinat</span>
+<span class="font-medium text-on-surface">WGS 84 (EPSG:4326)</span>
+</div>
+</div>
+</div>
+<div class="space-y-space-sm">
+<h4 class="text-title-sm font-title-sm text-on-surface">Sumber &amp; Referensi</h4>
+<p class="text-body-md text-on-surface-variant">Data satelit altimetri dan radiometer dikumpulkan melalui integrasi API Copernicus Marine Service dengan koreksi atmosfer lokal Laut Banda.</p>
+</div>
+<div class="space-y-space-sm">
+<h4 class="text-title-sm font-title-sm text-on-surface">Analisis Terkait</h4>
+<div class="space-y-2">
+<div class="p-space-sm bg-surface rounded-lg border border-outline-variant/20 flex items-center justify-between">
+<span class="text-body-md font-medium text-on-surface">Pemodelan Suhu Permukaan Laut Q3</span>
+<span class="text-body-sm text-secondary">Digunakan</span>
+</div>
+<div class="p-space-sm bg-surface rounded-lg border border-outline-variant/20 flex items-center justify-between">
+<span class="text-body-md font-medium text-on-surface">Prediksi Migrasi Ikan Selar</span>
+<span class="text-body-sm text-secondary">Digunakan</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="p-space-md bg-surface-container-low border-t border-outline-variant/20 flex items-center justify-between">
+<button class="px-space-md py-2 rounded-xl bg-surface-container-high text-on-surface text-title-sm font-title-sm hover:bg-surface-variant flex items-center gap-space-xs" onclick="showToast('Mengunduh arsip dataset...')">
+<span class="material-symbols-outlined text-sm">download</span>
+          Unduh File
+        </button>
+<button class="px-space-md py-2 rounded-xl bg-secondary text-on-secondary text-title-sm font-title-sm hover:bg-on-secondary-container" onclick="closeDetailDrawer()">Tutup</button>
+</div>
+</div>
+</div>
+<!-- 3. VALIDATION CHECKLIST MODAL -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center bg-primary/40 backdrop-blur-sm p-space-md" id="validationModal">
+<div class="bg-surface-container-lowest w-full max-w-xl rounded-2xl shadow-2xl border border-outline-variant/30 overflow-hidden flex flex-col">
+<div class="p-space-md bg-surface-container-low border-b border-outline-variant/20 flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-tertiary-container">fact_check</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface" id="valModalTitle">Panel Validasi &amp; QA Dataset</h3>
+</div>
+<button class="p-1 rounded-full hover:bg-surface-container text-on-surface-variant" onclick="closeValidationModal()"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="p-space-lg space-y-space-md">
+<p class="text-body-md text-on-surface-variant">Pemeriksaan kualitas otomatis dan verifikasi manual oleh administrator sistem MARISEL.</p>
+<div class="space-y-space-sm">
+<label class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface hover:bg-surface-container cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-secondary border-outline" type="checkbox"/>
+<span class="text-body-md text-on-surface font-medium">Format berkas sesuai standar (NetCDF/XLSX/GeoJSON terstruktur)</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface hover:bg-surface-container cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-secondary border-outline" type="checkbox"/>
+<span class="text-body-md text-on-surface font-medium">Kelengkapan metadata temporal dan spasial (WGS 84)</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface hover:bg-surface-container cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-secondary border-outline" type="checkbox"/>
+<span class="text-body-md text-on-surface font-medium">Konsistensi unit pengukuran dan ketiadaan outlier ekstrem</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface hover:bg-surface-container cursor-pointer">
+<input class="w-4 h-4 rounded text-secondary border-outline" type="checkbox"/>
+<span class="text-body-md text-on-surface font-medium">Uji korelasi silang dengan stasiun referensi terdekat</span>
+</label>
+</div>
+<div>
+<label class="block text-label-sm font-label-sm text-on-surface-variant mb-1">Catatan Keputusan Admin / Perbaikan</label>
+<textarea class="w-full px-space-sm py-2 rounded-lg bg-surface border border-outline-variant/50 text-body-md text-on-surface" id="valNotes" placeholder="Tuliskan catatan jika memerlukan perbaikan dari pengunggah..." rows="2"></textarea>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low border-t border-outline-variant/20 flex items-center justify-between">
+<button class="px-space-md py-2 rounded-xl bg-error-container text-error text-title-sm font-title-sm hover:bg-error/20" onclick="submitValidation('Perlu Perbaikan')">Tolak / Perlu Perbaikan</button>
+<button class="px-space-md py-2 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed text-title-sm font-title-sm hover:opacity-90" onclick="submitValidation('Valid')">Setujui &amp; Valid</button>
+</div>
+</div>
+</div>
+<!-- 4. EDIT METADATA MODAL -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center bg-primary/40 backdrop-blur-sm p-space-md" id="editModal">
+<div class="bg-surface-container-lowest w-full max-w-lg rounded-2xl shadow-2xl border border-outline-variant/30 overflow-hidden flex flex-col">
+<div class="p-space-md bg-surface-container-low border-b border-outline-variant/20 flex items-center justify-between">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Edit Metadata Dataset</h3>
+<button class="p-1 rounded-full hover:bg-surface-container text-on-surface-variant" onclick="closeEditModal()"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="p-space-lg space-y-space-md">
+<div>
+<label class="block text-label-sm font-label-sm text-on-surface-variant mb-1">Nama Dataset</label>
+<input class="w-full px-space-sm py-2 rounded-lg bg-surface border border-outline-variant/50 text-body-md text-on-surface" id="editNameInput" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div>
+<label class="block text-label-sm font-label-sm text-on-surface-variant mb-1">Kategori</label>
+<select class="w-full px-space-sm py-2 rounded-lg bg-surface border border-outline-variant/50 text-body-md text-on-surface">
+<option>Oseanografi</option>
+<option>Lingkungan</option>
+<option>Perikanan</option>
+<option>Spasial</option>
+<option>Pengukuran Lapangan</option>
+</select>
+</div>
+<div>
+<label class="block text-label-sm font-label-sm text-on-surface-variant mb-1">Status</label>
+<select class="w-full px-space-sm py-2 rounded-lg bg-surface border border-outline-variant/50 text-body-md text-on-surface">
+<option>Valid</option>
+<option>Menunggu Validasi</option>
+<option>Perlu Perbaikan</option>
+</select>
+</div>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low border-t border-outline-variant/20 flex items-center justify-end gap-space-sm">
+<button class="px-space-md py-2 rounded-xl border border-outline-variant text-on-surface text-title-sm font-title-sm" onclick="closeEditModal()">Batal</button>
+<button class="px-space-md py-2 rounded-xl bg-secondary text-on-secondary text-title-sm font-title-sm" onclick="saveEditDataset()">Simpan Perubahan</button>
+</div>
+</div>
+</div>
+<!-- 5. FORMAT GUIDE MODAL -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center bg-primary/40 backdrop-blur-sm p-space-md" id="formatGuideModal">
+<div class="bg-surface-container-lowest w-full max-w-xl rounded-2xl shadow-2xl border border-outline-variant/30 overflow-hidden flex flex-col">
+<div class="p-space-md bg-surface-container-low border-b border-outline-variant/20 flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary">description</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Panduan Format Data MARISEL</h3>
+</div>
+<button class="p-1 rounded-full hover:bg-surface-container text-on-surface-variant" onclick="closeFormatGuideModal()"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="p-space-lg space-y-space-md overflow-y-auto max-h-[614px]">
+<div class="space-y-space-xs">
+<h4 class="text-title-sm font-title-sm text-on-surface flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> NetCDF (.nc)
+          </h4>
+<p class="text-body-md text-on-surface-variant">Digunakan untuk data oseanografi dan meteorologi grid (SST, arus, gelombang). Wajib menyertakan variabel koordinat lat, lon, time, dan CF-convention standar.</p>
+</div>
+<div class="space-y-space-xs">
+<h4 class="text-title-sm font-title-sm text-on-surface flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Excel &amp; CSV (.xlsx, .csv)
+          </h4>
+<p class="text-body-md text-on-surface-variant">Digunakan untuk statistik perikanan, tangkapan nelayan, dan pembacaan sensor IoT. Baris pertama harus berisi header kolom tanpa spasi khusus.</p>
+</div>
+<div class="space-y-space-xs">
+<h4 class="text-title-sm font-title-sm text-on-surface flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> GeoJSON (.json)
+          </h4>
+<p class="text-body-md text-on-surface-variant">Digunakan untuk batas wilayah studi, zona tangkapan ikan terlarang/anjungan, dengan sistem proyeksi WGS 84 (EPSG:4326).</p>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low border-t border-outline-variant/20 flex items-center justify-end">
+<button class="px-space-md py-2 rounded-xl bg-secondary text-on-secondary text-title-sm font-title-sm" onclick="closeFormatGuideModal()">Mengerti</button>
+</div>
+</div>
+</div>
+<!-- TOAST NOTIFICATION CONTAINER -->
+<div class="fixed bottom-6 right-6 z-50 flex flex-col gap-2 pointer-events-none" id="toastContainer"></div>
+<!-- CLIENT-SIDE INTERACTION SCRIPT -->
+<script>
+    let uploadStep = 1;
+
+    // Toggle 3-dot dropdown menus in table rows
+    function toggleRowMenu(event, menuId) {
+      event.stopPropagation();
+      // Close all other open menus first
+      document.querySelectorAll('[id^="menu-"]').forEach(m => {
+        if (m.id !== menuId) m.classList.add('hidden');
+      });
+      const menu = document.getElementById(menuId);
+      if (menu) {
+        menu.classList.toggle('hidden');
+      }
+    }
+    // Close menus when clicking outside
+    window.addEventListener('click', () => {
+      document.querySelectorAll('[id^="menu-"]').forEach(m => m.classList.add('hidden'));
+    });
+
+    // Toast notification generator
+    function showToast(message) {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto bg-primary text-on-primary px-4 py-3 rounded-xl shadow-lg border border-surface/10 text-body-md font-medium flex items-center gap-3 transition-all transform translate-y-2 opacity-0';
+      toast.innerHTML = `<span class="material-symbols-outlined text-tertiary-fixed text-base">check_circle</span><span>${message}</span>`;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      }, 10);
+      setTimeout(() => {
+        toast.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => toast.remove(), 300);
+      }, 3000);
+    }
+
+    // Filter table rows based on search, status, format, time
+    function applyTableFilters() {
+      const search = document.getElementById('searchInput').value.toLowerCase();
+      const status = document.getElementById('statusFilter').value;
+      const format = document.getElementById('formatFilter').value;
+      const time = document.getElementById('timeFilter').value;
+      
+      const rows = document.querySelectorAll('#datasetTable tbody tr');
+      let visible = 0;
+
+      rows.forEach(row => {
+        const text = row.innerText.toLowerCase();
+        const rStatus = row.getAttribute('data-status');
+        const rFormat = row.getAttribute('data-format');
+        const rTime = row.getAttribute('data-time');
+
+        let matchSearch = text.includes(search);
+        let matchStatus = !status || rStatus === status;
+        let matchFormat = !format || rFormat === format;
+        let matchTime = !time || rTime === time;
+
+        if (matchSearch && matchStatus && matchFormat && matchTime) {
+          row.style.display = '';
+          visible++;
+        } else {
+          row.style.display = 'none';
+        }
+      });
+      document.getElementById('visibleCount').innerText = visible;
+    }
+
+    // Filter by KPI Card click
+    function filterTable(statusVal) {
+      document.getElementById('statusFilter').value = statusVal === 'all' ? '' : statusVal;
+      applyTableFilters();
+      showToast(statusVal === 'all' ? 'Menampilkan seluruh dataset' : `Memfilter status: ${statusVal}`);
+    }
+
+    // Filter by Category chip
+    function filterCategory(catName) {
+      document.querySelectorAll('[id^="cat-"]').forEach(btn => {
+        btn.className = 'px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface text-title-sm font-title-sm hover:bg-surface-variant transition-all whitespace-nowrap';
+      });
+      const activeBtn = document.getElementById(`cat-${catName}`);
+      if (activeBtn) {
+        activeBtn.className = 'px-space-md py-1.5 rounded-full bg-primary text-on-primary text-title-sm font-title-sm transition-all whitespace-nowrap shadow-sm';
+      }
+      
+      const rows = document.querySelectorAll('#datasetTable tbody tr');
+      let visible = 0;
+      rows.forEach(row => {
+        const rCat = row.getAttribute('data-category');
+        if (catName === 'Semua' || rCat.includes(catName)) {
+          row.style.display = '';
+          visible++;
+        } else {
+          row.style.display = 'none';
+        }
+      });
+      document.getElementById('visibleCount').innerText = visible;
+      showToast(`Kategori dipilih: ${catName}`);
+    }
+
+    function resetFilters() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('statusFilter').value = '';
+      document.getElementById('formatFilter').value = '';
+      document.getElementById('timeFilter').value = '';
+      filterCategory('Semua');
+      showToast('Filter direset');
+    }
+
+    function downloadList() {
+      showToast('Daftar dataset berhasil diunduh dalam format CSV');
+    }
+
+    // Modal Upload Controls
+    function openUploadModal() {
+      document.getElementById('uploadModal').classList.remove('hidden');
+      uploadStep = 1;
+      updateUploadStepUI();
+    }
+    function closeUploadModal() {
+      document.getElementById('uploadModal').classList.add('hidden');
+    }
+    function simulateFileSelect() {
+      document.getElementById('selectedFileName').classList.remove('hidden');
+      showToast('File sst_banda_sample_2026.nc terpilih');
+    }
+    function nextUploadStep() {
+      if (uploadStep < 3) {
+        uploadStep++;
+        updateUploadStepUI();
+      } else {
+        closeUploadModal();
+        showToast('Dataset berhasil diunggah dan masuk antrean validasi!');
+      }
+    }
+    function prevUploadStep() {
+      if (uploadStep > 1) {
+        uploadStep--;
+        updateUploadStepUI();
+      }
+    }
+    function updateUploadStepUI() {
+      document.getElementById('uploadStep1').classList.add('hidden');
+      document.getElementById('uploadStep2').classList.add('hidden');
+      document.getElementById('uploadStep3').classList.add('hidden');
+      document.getElementById(`uploadStep${uploadStep}`).classList.remove('hidden');
+
+      document.getElementById('dot-1').className = uploadStep >= 1 ? 'w-2.5 h-2.5 rounded-full bg-secondary' : 'w-2.5 h-2.5 rounded-full bg-outline-variant';
+      document.getElementById('dot-2').className = uploadStep >= 2 ? 'w-2.5 h-2.5 rounded-full bg-secondary' : 'w-2.5 h-2.5 rounded-full bg-outline-variant';
+      document.getElementById('dot-3').className = uploadStep >= 3 ? 'w-2.5 h-2.5 rounded-full bg-secondary' : 'w-2.5 h-2.5 rounded-full bg-outline-variant';
+
+      const titles = [
+        'Langkah 1 dari 3: Unggah Berkas',
+        'Langkah 2 dari 3: Isi Metadata',
+        'Langkah 3 dari 3: Konfirmasi & Selesai'
+      ];
+      document.getElementById('stepIndicatorTitle').innerText = titles[uploadStep - 1];
+      const nextBtn = document.getElementById('nextBtn');
+      const prevBtn = document.getElementById('prevBtn');
+      prevBtn.disabled = uploadStep === 1;
+      nextBtn.innerText = uploadStep === 3 ? 'Konfirmasi Unggah' : 'Lanjutkan';
+    }
+
+    // Detail Drawer Controls
+    function openDetailDrawer(title, format, cat) {
+      document.getElementById('drawerTitle').innerText = title;
+      document.getElementById('drawerCategory').innerText = `${cat} • ${format}`;
+      document.getElementById('detailDrawer').classList.remove('hidden');
+    }
+    function closeDetailDrawer() {
+      document.getElementById('detailDrawer').classList.add('hidden');
+    }
+
+    // Validation Modal
+    function openValidationModal(title) {
+      document.getElementById('valModalTitle').innerText = `Validasi: ${title}`;
+      document.getElementById('validationModal').classList.remove('hidden');
+    }
+    function closeValidationModal() {
+      document.getElementById('validationModal').classList.add('hidden');
+    }
+    function submitValidation(statusResult) {
+      closeValidationModal();
+      showToast(`Status dataset diperbarui menjadi: ${statusResult}`);
+    }
+
+    // Edit Modal
+    function openEditModal(title) {
+      document.getElementById('editNameInput').value = title;
+      document.getElementById('editModal').classList.remove('hidden');
+    }
+    function closeEditModal() {
+      document.getElementById('editModal').classList.add('hidden');
+    }
+    function saveEditDataset() {
+      closeEditModal();
+      showToast('Metadata dataset berhasil diperbarui');
+    }
+
+    // Format Guide Modal
+    function openFormatGuideModal() {
+      document.getElementById('formatGuideModal').classList.remove('hidden');
+    }
+    function closeFormatGuideModal() {
+      document.getElementById('formatGuideModal').classList.add('hidden');
+    }
+
+    function previewDataset(type) {
+      showToast(`Membuka pratinjau untuk format ${type}...`);
+    }
+    function confirmArchive(title) {
+      if (confirm(`Apakah Anda yakin ingin mengarsipkan dataset "${title}"?`)) {
+        showToast('Dataset berhasil diarsipkan');
+      }
+    }
+  </script>
+</div></main></div></body></html>

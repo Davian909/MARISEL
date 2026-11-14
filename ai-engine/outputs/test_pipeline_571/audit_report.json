@@ -1,0 +1,57 @@
+{
+  "readiness_status": "BLOCKED",
+  "file_path": "ai-engine/data/raw/semua tahun (2).xlsx",
+  "file_size_bytes": 9664,
+  "sha256": "4332f7861df46aae9ea4c968aa981333a6f0bcc355600317e003f9849e440dcb",
+  "total_rows": 0,
+  "headers_detected": [
+    "triwulan 1",
+    "tiwulan 2",
+    "triwulan 3",
+    "triwulan 4"
+  ],
+  "column_mapping_applied": {},
+  "severity_counts": {
+    "FATAL": 4,
+    "ERROR": 0,
+    "WARNING": 0,
+    "INFO": 0
+  },
+  "issues": [
+    {
+      "stage": "B",
+      "severity": "FATAL",
+      "code": "SCHEMA_MISSING_COLUMN",
+      "message": "Required column \"year\" not found in dataset.",
+      "column": "year",
+      "suggestion": "Add column \"year\" or use column mapping to remap an existing column."
+    },
+    {
+      "stage": "B",
+      "severity": "FATAL",
+      "code": "SCHEMA_MISSING_COLUMN",
+      "message": "Required column \"quarter\" not found in dataset.",
+      "column": "quarter",
+      "suggestion": "Add column \"quarter\" or use column mapping to remap an existing column."
+    },
+    {
+      "stage": "B",
+      "severity": "FATAL",
+      "code": "SCHEMA_MISSING_COLUMN",
+      "message": "Required column \"catch_kg\" not found in dataset.",
+      "column": "catch_kg",
+      "suggestion": "Add column \"catch_kg\" or use column mapping to remap an existing column."
+    },
+    {
+      "stage": "B",
+      "severity": "FATAL",
+      "code": "SCHEMA_MISSING_COLUMN",
+      "message": "Required column \"effort_trips\" not found in dataset.",
+      "column": "effort_trips",
+      "suggestion": "Add column \"effort_trips\" or use column mapping to remap an existing column."
+    }
+  ],
+  "chronological_matrix": [],
+  "missing_value_summary": {},
+  "audit_timestamp": "2026-11-09T19:46:27.257021Z"
+}

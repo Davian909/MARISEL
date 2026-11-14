@@ -1,0 +1,9 @@
+attribute,value,source_provenance,reconciliation_notes
+Target Quarter,2026-Q1 (Complete calendar quarter),DKP Kabupaten Serang / KKP,Source-reported zero catch confirmed by research team under data discrepancy.
+Authoritative Effort Cell,Sheet1!C7,semua tahun (2).xlsx,Header 'triwulan 1 - jumlah kapal'. Raw cell string: '721'.
+Annual 2026 Effort Cell,Sheet1!L7,semua tahun (2).xlsx,Header 'trip'. Raw cell value: '2403'.
+Quarterly Effort Derivation,721 trips,Annual Allocation Formula,"2,403 trips * 30% allocation = 720.9 -> rounded to 721 trips."
+Task 4.3 Processed Dataset Value,721 trips,scenario_A_quarterly_cpue.csv (row 17),"Catch = 0 kg, Trips = 721, Provisional CPUE = 0.0000 kg/trip."
+Task 5 Model Input CPUE,0.0000 kg/trip,chronological_evaluator.py,Actual CPUE target = 0 / 721 = 0.0000 kg/trip.
+Task 5.2.1 Narrative Report Prose,1 trip,task_5_2_1_audit_executive_summary.md,Discrepancy: narrative reporting error in markdown text (labeled as 'allocated minimum 1 trip').
+Resolved Authoritative Value,721 trips,Authoritative Source Sheet1!C7,Verified effort is 721 trips. CPUE is identically 0.0000 under either denominator (0/721 == 0/1 == 0).

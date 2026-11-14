@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "audit_task": "Task 5.2.1 Forensic Audit of CPUE Model Development & Evaluation",
+    "timestamp": "2026-11-09T02:15:00",
+    "authoritative_source": "ai-engine/data/raw/semua tahun (2).xlsx",
+    "source_sha256": "4332f7861df46aae9ea4c968aa981333a6f0bcc355600317e003f9849e440dcb"
+  },
+  "audit_classifications": {
+    "SOURCE_DATA_INTEGRITY_VERIFIED": true,
+    "VALIDATION_ORIGINS_VERIFIED": true,
+    "SCENARIO_ELIGIBILITY_VERIFIED": true,
+    "MODEL_IMPLEMENTATIONS_VERIFIED": true,
+    "METRICS_INDEPENDENTLY_REPRODUCED": true,
+    "MULTI_HORIZON_ALIGNMENT_VERIFIED": true,
+    "HUBER_OUTPERFORMANCE_ROBUST": false,
+    "HISTORICAL_MEDIAN_COMPETITIVE": true,
+    "FIVE_STEP_EVIDENCE_SUFFICIENT": false,
+    "OPERATIONAL_FORECAST_NOT_VALIDATED": true
+  },
+  "key_audit_findings": {
+    "huber_vs_median_head_to_head_h1": {
+      "total_origins": 11,
+      "huber_favored_origins": 6,
+      "median_favored_origins": 5,
+      "mean_mae_difference_kg_trip": -0.041,
+      "median_absolute_error_difference_kg_trip": -0.0101,
+      "sign_test_two_sided_p_value": 1.0,
+      "conclusion": "PRACTICALLY_COMPETITIVE_NO_STATISTICAL_SUPERIORITY"
+    },
+    "multi_horizon_cohort_fairness": {
+      "unbalanced_unweighted_average_mae": {
+        "huber": 3.5269,
+        "median": 3.6453,
+        "naive": 4.7701
+      },
+      "balanced_cohort_average_mae_7_origins": {
+        "naive": 3.9279,
+        "simple_exponential_smoothing": 3.9318,
+        "ar1_log1p": 3.9632,
+        "huber": 3.9729,
+        "median": 3.9993
+      },
+      "conclusion": "UNBALANCED_MULTI_HORIZON_AVERAGE_DISTORTS_SUPERIORITY"
+    },
+    "scenario_b_vs_b2_counts": {
+      "scenario_b_h1_eligible_evals": 10,
+      "scenario_b2_h1_eligible_evals": 9,
+      "explanation": "Scenario B2 excludes 2026-Q1 as both target (t=16) and lag origin (t=17), dropping count from 10 to 9."
+    },
+    "huber_parameter_mechanics": {
+      "estimated_slope_phi": -0.007,
+      "estimated_intercept_c": 1.5,
+      "explanation": "Huber AR(1) slope is damped to near-zero by 2022-Q1 leverage; model functionally behaves as robust location estimator."
+    }
+  }
+}

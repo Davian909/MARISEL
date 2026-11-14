@@ -1,0 +1,50 @@
+{
+  "model": "Damped_ETS_Trend",
+  "scenario": "A",
+  "forecast_year": 2027,
+  "fitted_params": {
+    "alpha": 0.41586204014332206,
+    "beta": 0.4157620401433221,
+    "phi": 0.9958975675106949
+  },
+  "in_sample_metrics": {
+    "rmse": 0.7859149722770444,
+    "mae": 0.5281232216531464,
+    "mape": 0.5099060580444973,
+    "n_obs": 15
+  },
+  "backtest_summary": {
+    "rmse": 1.046032944524192,
+    "mae": 0.8045360811249022,
+    "mape": 0.7682100125532226,
+    "n_folds": 7
+  },
+  "challenger_ok": true,
+  "forecasts": [
+    {
+      "quarter": "Q1",
+      "period_id": "2027Q1",
+      "cpue_forecast": 106.815016,
+      "is_valid": true
+    },
+    {
+      "quarter": "Q2",
+      "period_id": "2027Q2",
+      "cpue_forecast": 107.304069,
+      "is_valid": true
+    },
+    {
+      "quarter": "Q3",
+      "period_id": "2027Q3",
+      "cpue_forecast": 107.791114,
+      "is_valid": true
+    },
+    {
+      "quarter": "Q4",
+      "period_id": "2027Q4",
+      "cpue_forecast": 108.276162,
+      "is_valid": true
+    }
+  ],
+  "forecast_timestamp": "2026-11-09T18:47:49.951052Z"
+}

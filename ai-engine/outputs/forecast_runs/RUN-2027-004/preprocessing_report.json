@@ -1,0 +1,10 @@
+{
+  "source_file": "D:\\02_Programming\\Project Asik MARISEL\\ai-engine/data/raw/semua tahun (2).xlsx",
+  "output_file": "D:\\02_Programming\\Project Asik MARISEL\\ai-engine/outputs/forecast_runs/RUN-2027-004\\canonical_quarterly_cpue.csv",
+  "total_source_rows": 20,
+  "total_canonical_rows": 20,
+  "excluded_rows": 0,
+  "corrections_applied": 0,
+  "preprocessing_timestamp": "2026-11-09T20:04:32.201758Z",
+  "column_mapping": {}
+}

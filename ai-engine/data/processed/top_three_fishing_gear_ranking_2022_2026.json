@@ -1,0 +1,32 @@
+[
+  {
+    "rank": 1,
+    "gear_name": "Pancing Bejoran",
+    "source_metric_value": 1312,
+    "metric_unit": "UNKNOWN_OR_UNVERIFIED",
+    "ranking_period_start": 2022,
+    "ranking_period_end": 2026,
+    "selection_basis": "Top fishing production / catch acquisition ranking over overall 2022-2026 research period",
+    "source_reference": "Workbook Sheet1 Column F & G summary ranking (Row 3)"
+  },
+  {
+    "rank": 2,
+    "gear_name": "Jaring Insang Hanyut",
+    "source_metric_value": 1192,
+    "metric_unit": "UNKNOWN_OR_UNVERIFIED",
+    "ranking_period_start": 2022,
+    "ranking_period_end": 2026,
+    "selection_basis": "Top fishing production / catch acquisition ranking over overall 2022-2026 research period",
+    "source_reference": "Workbook Sheet1 Column F & G summary ranking (Row 5)"
+  },
+  {
+    "rank": 3,
+    "gear_name": "Pancing Ulur",
+    "source_metric_value": 672,
+    "metric_unit": "UNKNOWN_OR_UNVERIFIED",
+    "ranking_period_start": 2022,
+    "ranking_period_end": 2026,
+    "selection_basis": "Top fishing production / catch acquisition ranking over overall 2022-2026 research period",
+    "source_reference": "Workbook Sheet1 Column F & G summary ranking (Row 4)"
+  }
+]

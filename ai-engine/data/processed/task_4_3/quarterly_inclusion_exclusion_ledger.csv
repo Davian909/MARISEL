@@ -1,0 +1,21 @@
+time_index,year,quarter,period_id,catch_kg,derived_trips,period_completeness,cpue_calculable,provisional_cpue,scenario_a_target_eligible,scenario_b_target_eligible,exclusion_reason
+1,2022,Q1,2022-Q1,344533,2644,COMPLETE_CALENDAR_QUARTER,True,130.3075,True,True,None (eligible complete-quarter target)
+2,2022,Q2,2022-Q2,988,1762,COMPLETE_CALENDAR_QUARTER,True,0.5607,True,True,None (eligible complete-quarter target)
+3,2022,Q3,2022-Q3,1025,1322,COMPLETE_CALENDAR_QUARTER,True,0.7753,True,True,None (eligible complete-quarter target)
+4,2022,Q4,2022-Q4,10395,3084,COMPLETE_CALENDAR_QUARTER,True,3.3706,True,True,None (eligible complete-quarter target)
+5,2023,Q1,2023-Q1,271,1713,COMPLETE_CALENDAR_QUARTER,True,0.1582,True,True,None (eligible complete-quarter target)
+6,2023,Q2,2023-Q2,4927,1142,COMPLETE_CALENDAR_QUARTER,True,4.3144,True,True,None (eligible complete-quarter target)
+7,2023,Q3,2023-Q3,6703,857,COMPLETE_CALENDAR_QUARTER,True,7.8215,True,True,None (eligible complete-quarter target)
+8,2023,Q4,2023-Q4,1555,1999,COMPLETE_CALENDAR_QUARTER,True,0.7779,True,True,None (eligible complete-quarter target)
+9,2024,Q1,2024-Q1,1041,2036,COMPLETE_CALENDAR_QUARTER,True,0.5113,True,True,None (eligible complete-quarter target)
+10,2024,Q2,2024-Q2,1633,1357,COMPLETE_CALENDAR_QUARTER,True,1.2034,True,True,None (eligible complete-quarter target)
+11,2024,Q3,2024-Q3,476,1018,COMPLETE_CALENDAR_QUARTER,True,0.4676,True,True,None (eligible complete-quarter target)
+12,2024,Q4,2024-Q4,551,2376,COMPLETE_CALENDAR_QUARTER,True,0.2319,True,True,None (eligible complete-quarter target)
+13,2025,Q1,2025-Q1,876,1313,COMPLETE_CALENDAR_QUARTER,True,0.6672,True,True,None (eligible complete-quarter target)
+14,2025,Q2,2025-Q2,4921,876,COMPLETE_CALENDAR_QUARTER,True,5.6176,True,True,None (eligible complete-quarter target)
+15,2025,Q3,2025-Q3,11922,657,COMPLETE_CALENDAR_QUARTER,True,18.1461,True,True,None (eligible complete-quarter target)
+16,2025,Q4,2025-Q4,3990,1532,COMPLETE_CALENDAR_QUARTER,True,2.6044,True,True,None (eligible complete-quarter target)
+17,2026,Q1,2026-Q1,0,721,COMPLETE_CALENDAR_QUARTER,True,0.0,True,False,Scenario B exclusion: unverified source-reported zero catch; excluded to test model sensitivity.
+18,2026,Q2,2026-Q2,2022,480,COMPLETE_CALENDAR_QUARTER,True,4.2125,True,True,None (eligible complete-quarter target)
+19,2026,Q3,2026-Q3,922,360,COMPLETE_CALENDAR_QUARTER,True,2.5611,True,True,None (eligible complete-quarter target)
+20,2026,Q4,2026-Q4,938,842,PARTIAL_PERIOD_OCTOBER_ONLY,True,1.114,False,False,Excluded from training targets: partial period (October only; missing November-December).

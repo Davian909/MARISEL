@@ -1,0 +1,17 @@
+{
+  "analisis_hasil_prediksi": {
+    "card_title": "Analisis Hasil Prediksi",
+    "q1_to_q4_trajectory": "Proyeksi kuartalan CPUE Selar Kuning tahun 2027 pada model Robust_Damped_Trend mengindikasikan tingkat laju tangkapan stabil teredam di kisaran 1.09 hingga 1.07 kg/trip. Trajektori ini mencerminkan redaman multi-langkah terkendali yang mencegah ekstrapolasi linear berlebih.",
+    "model_comparison_synthesis": "Komparasi 5 model menunjukkan bahwa model Robust_Damped_Trend menghasilkan estimasi yang lebih konservatif dan tahan terhadap fluktuasi liar dibandingkan benchmark Naive Persistence (20.8% perbaikan MAE). Model ini juga menghindari kelemahan Huber AR(1) yang mengalami kolaps koefisien menjadi garis datar konstan.",
+    "reference_2025_comparison": "Dibandingkan tahun referensi 2025 yang mencatat anomali lonjakan pada Q3 (18.15 kg/trip), proyeksi 2027 menunjukkan normalisasi rasional pada pola tangkapan regional Serang.",
+    "scenario_sensitivity_summary": "Sensitivitas skenario mengonfirmasi bahwa penanganan data nol pada awal 2026 berdampak terukur: Skenario A dan B menghasilkan proyeksi ~1.07-1.09 kg/trip, sedangkan Skenario B2 menghasilkan ~2.12-2.20 kg/trip."
+  },
+  "interpretasi_hasil_prediksi": {
+    "card_title": "Interpretasi Ilmiah & Batasan",
+    "geographic_interpretation": "Dataset mencerminkan statistik pendaratan DKP Kabupaten Serang dan tidak boleh ditafsirkan sebagai kelimpahan stok lokal di sekitar Pulau Sangiang semata.",
+    "nominal_cpue_qualification": "Indikator yang digunakan adalah CPUE nominal pendaratan regional dengan derived effort (30%, 20%, 15%, 35%), bukan CPUE terstandarisasi kelimpahan biomassa.",
+    "absence_of_seasonality": "Deret waktu historis tidak memperlihatkan pola musiman deterministik kuartalan yang teratur.",
+    "uncertainty_withholding": "Rentang ketidakpastian dipreservasi secara ketat dan proyeksi disajikan dalam kerangka eksploratif tanpa interval prediksi parametrik buatan.",
+    "operational_status": "Hasil pemodelan ini berstatus eksploratori awal dan ditujukan sebagai alat bantu analitik penelitian terapan, bukan kuota tangkap operasional perikanan."
+  }
+}

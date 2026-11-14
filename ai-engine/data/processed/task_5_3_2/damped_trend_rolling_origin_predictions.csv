@@ -1,0 +1,1261 @@
+scenario,model,training_window_size,origin_index,origin_period,horizon,target_index,target_period,actual,predicted,error,abs_error,sq_error,pct_error,target_eligible,evaluation_eligible,exclusion_reason
+Scenario_A,Naive_Persistence,8,8,2023-Q4,1,9,2024-Q1,0.5113,0.7779,0.2666,0.2666,0.0711,52.14,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,8,2023-Q4,2,10,2024-Q2,1.2034,0.7779,-0.4255,0.4255,0.1811,35.36,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,8,2023-Q4,3,11,2024-Q3,0.4676,0.7779,0.3103,0.3103,0.0963,66.36,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,8,2023-Q4,4,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,8,2023-Q4,5,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,8,2023-Q4,1,9,2024-Q1,0.5113,2.0743,1.563,1.563,2.4428,305.68,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,8,2023-Q4,2,10,2024-Q2,1.2034,2.0743,0.8709,0.8709,0.7584,72.37,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,8,2023-Q4,3,11,2024-Q3,0.4676,2.0743,1.6067,1.6067,2.5813,343.59,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,8,2023-Q4,4,12,2024-Q4,0.2319,2.0743,1.8424,1.8424,3.3943,794.46,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,8,2023-Q4,5,13,2025-Q1,0.6672,2.0743,1.4071,1.4071,1.9798,210.89,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,8,2023-Q4,1,9,2024-Q1,0.5113,2.1513,1.64,1.64,2.6897,320.76,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,8,2023-Q4,2,10,2024-Q2,1.2034,2.1338,0.9304,0.9304,0.8656,77.31,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,8,2023-Q4,3,11,2024-Q3,0.4676,2.134,1.6664,1.6664,2.7769,356.37,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,8,2023-Q4,4,12,2024-Q4,0.2319,2.134,1.9021,1.9021,3.618,820.22,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,8,2023-Q4,5,13,2025-Q1,0.6672,2.134,1.4668,1.4668,2.1515,219.84,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,9,2024-Q1,1,10,2024-Q2,1.2034,0.5113,-0.6921,0.6921,0.479,57.51,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,9,2024-Q1,2,11,2024-Q3,0.4676,0.5113,0.0437,0.0437,0.0019,9.35,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,9,2024-Q1,3,12,2024-Q4,0.2319,0.5113,0.2794,0.2794,0.0781,120.48,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,9,2024-Q1,4,13,2025-Q1,0.6672,0.5113,-0.1559,0.1559,0.0243,23.37,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,9,2024-Q1,5,14,2025-Q2,5.6176,0.5113,-5.1063,5.1063,26.0743,90.9,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,9,2024-Q1,1,10,2024-Q2,1.2034,0.7779,-0.4255,0.4255,0.1811,35.36,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,9,2024-Q1,2,11,2024-Q3,0.4676,0.7779,0.3103,0.3103,0.0963,66.36,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,9,2024-Q1,3,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,9,2024-Q1,4,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,9,2024-Q1,5,14,2025-Q2,5.6176,0.7779,-4.8397,4.8397,23.4227,86.15,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,9,2024-Q1,1,10,2024-Q2,1.2034,1.6188,0.4154,0.4154,0.1726,34.52,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,9,2024-Q1,2,11,2024-Q3,0.4676,1.6095,1.1419,1.1419,1.3039,244.2,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,9,2024-Q1,3,12,2024-Q4,0.2319,1.6096,1.3777,1.3777,1.898,594.08,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,9,2024-Q1,4,13,2025-Q1,0.6672,1.6096,0.9424,0.9424,0.888,141.24,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,9,2024-Q1,5,14,2025-Q2,5.6176,1.6096,-4.008,4.008,16.0644,71.35,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,10,2024-Q2,1,11,2024-Q3,0.4676,1.2034,0.7358,0.7358,0.5414,157.36,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,10,2024-Q2,2,12,2024-Q4,0.2319,1.2034,0.9715,0.9715,0.9438,418.93,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,10,2024-Q2,3,13,2025-Q1,0.6672,1.2034,0.5362,0.5362,0.2875,80.37,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,10,2024-Q2,4,14,2025-Q2,5.6176,1.2034,-4.4142,4.4142,19.4852,78.58,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,10,2024-Q2,5,15,2025-Q3,18.1461,1.2034,-16.9427,16.9427,287.0551,93.37,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,10,2024-Q2,1,11,2024-Q3,0.4676,0.9907,0.5231,0.5231,0.2736,111.86,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,10,2024-Q2,2,12,2024-Q4,0.2319,0.9907,0.7588,0.7588,0.5757,327.19,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,10,2024-Q2,3,13,2025-Q1,0.6672,0.9907,0.3235,0.3235,0.1046,48.48,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,10,2024-Q2,4,14,2025-Q2,5.6176,0.9907,-4.627,4.627,21.4087,82.37,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,10,2024-Q2,5,15,2025-Q3,18.1461,0.9907,-17.1555,17.1555,294.3095,94.54,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,10,2024-Q2,1,11,2024-Q3,0.4676,1.5092,1.0416,1.0416,1.0849,222.76,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,10,2024-Q2,2,12,2024-Q4,0.2319,1.5069,1.275,1.275,1.6256,549.8,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,10,2024-Q2,3,13,2025-Q1,0.6672,1.5069,0.8397,0.8397,0.7051,125.85,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,10,2024-Q2,4,14,2025-Q2,5.6176,1.5069,-4.1107,4.1107,16.8978,73.18,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,10,2024-Q2,5,15,2025-Q3,18.1461,1.5069,-16.6392,16.6392,276.8628,91.7,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,11,2024-Q3,1,12,2024-Q4,0.2319,0.4676,0.2357,0.2357,0.0556,101.64,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,11,2024-Q3,2,13,2025-Q1,0.6672,0.4676,-0.1996,0.1996,0.0398,29.92,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,11,2024-Q3,3,14,2025-Q2,5.6176,0.4676,-5.15,5.15,26.5225,91.68,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,11,2024-Q3,4,15,2025-Q3,18.1461,0.4676,-17.6785,17.6785,312.5294,97.42,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,11,2024-Q3,5,16,2025-Q4,2.6044,0.4676,-2.1368,2.1368,4.5659,82.05,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,11,2024-Q3,1,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,11,2024-Q3,2,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,11,2024-Q3,3,14,2025-Q2,5.6176,0.7779,-4.8397,4.8397,23.4227,86.15,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,11,2024-Q3,4,15,2025-Q3,18.1461,0.7779,-17.3682,17.3682,301.6544,95.71,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,11,2024-Q3,5,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,11,2024-Q3,1,12,2024-Q4,0.2319,1.3369,1.105,1.105,1.2211,476.51,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,11,2024-Q3,2,13,2025-Q1,0.6672,1.3316,0.6644,0.6644,0.4414,99.58,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,11,2024-Q3,3,14,2025-Q2,5.6176,1.3316,-4.286,4.286,18.3696,76.3,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,11,2024-Q3,4,15,2025-Q3,18.1461,1.3316,-16.8145,16.8145,282.7267,92.66,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,11,2024-Q3,5,16,2025-Q4,2.6044,1.3316,-1.2728,1.2728,1.62,48.87,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,12,2024-Q4,1,13,2025-Q1,0.6672,0.2319,-0.4353,0.4353,0.1895,65.24,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,12,2024-Q4,2,14,2025-Q2,5.6176,0.2319,-5.3857,5.3857,29.0058,95.87,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,12,2024-Q4,3,15,2025-Q3,18.1461,0.2319,-17.9142,17.9142,320.9186,98.72,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,12,2024-Q4,4,16,2025-Q4,2.6044,0.2319,-2.3725,2.3725,5.6288,91.1,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,12,2024-Q4,5,17,2026-Q1,0.0,0.2319,0.2319,0.2319,0.0538,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,12,2024-Q4,1,13,2025-Q1,0.6672,0.7766,0.1094,0.1094,0.012,16.4,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,12,2024-Q4,2,14,2025-Q2,5.6176,0.7766,-4.841,4.841,23.4353,86.18,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,12,2024-Q4,3,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,12,2024-Q4,4,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,12,2024-Q4,5,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,12,2024-Q4,1,13,2025-Q1,0.6672,1.176,0.5088,0.5088,0.2589,76.27,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,12,2024-Q4,2,14,2025-Q2,5.6176,1.1715,-4.4461,4.4461,19.7676,79.15,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,12,2024-Q4,3,15,2025-Q3,18.1461,1.1715,-16.9746,16.9746,288.1357,93.54,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,12,2024-Q4,4,16,2025-Q4,2.6044,1.1715,-1.4329,1.4329,2.0531,55.02,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,12,2024-Q4,5,17,2026-Q1,0.0,1.1715,1.1715,1.1715,1.3725,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,13,2025-Q1,1,14,2025-Q2,5.6176,0.6672,-4.9504,4.9504,24.5065,88.12,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,13,2025-Q1,2,15,2025-Q3,18.1461,0.6672,-17.4789,17.4789,305.5119,96.32,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,13,2025-Q1,3,16,2025-Q4,2.6044,0.6672,-1.9372,1.9372,3.7527,74.38,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,13,2025-Q1,4,17,2026-Q1,0.0,0.6672,0.6672,0.6672,0.4452,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,13,2025-Q1,5,18,2026-Q2,4.2125,0.6672,-3.5453,3.5453,12.5692,84.16,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,13,2025-Q1,1,14,2025-Q2,5.6176,0.7753,-4.8423,4.8423,23.4479,86.2,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,13,2025-Q1,2,15,2025-Q3,18.1461,0.7753,-17.3708,17.3708,301.7447,95.73,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,13,2025-Q1,3,16,2025-Q4,2.6044,0.7753,-1.8291,1.8291,3.3456,70.23,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,13,2025-Q1,4,17,2026-Q1,0.0,0.7753,0.7753,0.7753,0.6011,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,13,2025-Q1,5,18,2026-Q2,4.2125,0.7753,-3.4372,3.4372,11.8143,81.6,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,13,2025-Q1,1,14,2025-Q2,5.6176,1.1089,-4.5087,4.5087,20.3283,80.26,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,13,2025-Q1,2,15,2025-Q3,18.1461,1.107,-17.0391,17.0391,290.3299,93.9,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,13,2025-Q1,3,16,2025-Q4,2.6044,1.107,-1.4974,1.4974,2.2421,57.49,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,13,2025-Q1,4,17,2026-Q1,0.0,1.107,1.107,1.107,1.2255,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,13,2025-Q1,5,18,2026-Q2,4.2125,1.107,-3.1055,3.1055,9.6439,73.72,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,14,2025-Q2,1,15,2025-Q3,18.1461,5.6176,-12.5285,12.5285,156.9633,69.04,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,14,2025-Q2,2,16,2025-Q4,2.6044,5.6176,3.0132,3.0132,9.0794,115.7,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,14,2025-Q2,3,17,2026-Q1,0.0,5.6176,5.6176,5.6176,31.5574,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,14,2025-Q2,4,18,2026-Q2,4.2125,5.6176,1.4051,1.4051,1.9743,33.36,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,14,2025-Q2,5,19,2026-Q3,2.5611,5.6176,3.0565,3.0565,9.3422,119.34,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,14,2025-Q2,1,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,14,2025-Q2,2,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,14,2025-Q2,3,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,14,2025-Q2,4,18,2026-Q2,4.2125,0.7766,-3.4359,3.4359,11.8054,81.56,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,14,2025-Q2,5,19,2026-Q3,2.5611,0.7766,-1.7845,1.7845,3.1844,69.68,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,14,2025-Q2,1,15,2025-Q3,18.1461,1.2522,-16.8939,16.8939,285.4038,93.1,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,14,2025-Q2,2,16,2025-Q4,2.6044,1.2769,-1.3275,1.3275,1.7622,50.97,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,14,2025-Q2,3,17,2026-Q1,0.0,1.2768,1.2768,1.2768,1.6302,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,14,2025-Q2,4,18,2026-Q2,4.2125,1.2768,-2.9357,2.9357,8.6184,69.69,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,14,2025-Q2,5,19,2026-Q3,2.5611,1.2768,-1.2843,1.2843,1.6495,50.15,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,15,2025-Q3,1,16,2025-Q4,2.6044,18.1461,15.5417,15.5417,241.5444,596.75,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,15,2025-Q3,2,17,2026-Q1,0.0,18.1461,18.1461,18.1461,329.2809,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,15,2025-Q3,3,18,2026-Q2,4.2125,18.1461,13.9336,13.9336,194.1452,330.77,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,15,2025-Q3,4,19,2026-Q3,2.5611,18.1461,15.585,15.585,242.8922,608.53,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,15,2025-Q3,1,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,15,2025-Q3,2,17,2026-Q1,0.0,0.7779,0.7779,0.7779,0.6051,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,15,2025-Q3,3,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,15,2025-Q3,4,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,15,2025-Q3,1,16,2025-Q4,2.6044,1.3288,-1.2756,1.2756,1.6273,48.98,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,15,2025-Q3,2,17,2026-Q1,0.0,1.4402,1.4402,1.4402,2.0741,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,15,2025-Q3,3,18,2026-Q2,4.2125,1.4394,-2.7731,2.7731,7.6898,65.83,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,15,2025-Q3,4,19,2026-Q3,2.5611,1.4395,-1.1216,1.1216,1.2581,43.8,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,16,2025-Q4,1,17,2026-Q1,0.0,2.6044,2.6044,2.6044,6.7829,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,16,2025-Q4,2,18,2026-Q2,4.2125,2.6044,-1.6081,1.6081,2.586,38.17,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,16,2025-Q4,3,19,2026-Q3,2.5611,2.6044,0.0433,0.0433,0.0019,1.69,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,16,2025-Q4,1,17,2026-Q1,0.0,0.9907,0.9907,0.9907,0.9814,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,16,2025-Q4,2,18,2026-Q2,4.2125,0.9907,-3.2219,3.2219,10.3803,76.48,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,16,2025-Q4,3,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,16,2025-Q4,1,17,2026-Q1,0.0,1.5634,1.5634,1.5634,2.4442,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,16,2025-Q4,2,18,2026-Q2,4.2125,1.5702,-2.6423,2.6423,6.9819,62.73,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,16,2025-Q4,3,19,2026-Q3,2.5611,1.5701,-0.991,0.991,0.982,38.69,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,17,2026-Q1,1,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,100.0,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,17,2026-Q1,2,19,2026-Q3,2.5611,0.0,-2.5611,2.5611,6.5592,100.0,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,17,2026-Q1,1,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,17,2026-Q1,2,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,17,2026-Q1,1,18,2026-Q2,4.2125,1.419,-2.7935,2.7935,7.8038,66.32,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,17,2026-Q1,2,19,2026-Q3,2.5611,1.4116,-1.1495,1.1495,1.3214,44.88,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,8,18,2026-Q2,1,19,2026-Q3,2.5611,4.2125,1.6514,1.6514,2.7271,64.48,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,8,18,2026-Q2,1,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,8,18,2026-Q2,1,19,2026-Q3,2.5611,1.5568,-1.0043,1.0043,1.0087,39.21,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,10,2024-Q2,1,11,2024-Q3,0.4676,1.2034,0.7358,0.7358,0.5414,157.36,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,10,2024-Q2,2,12,2024-Q4,0.2319,1.2034,0.9715,0.9715,0.9438,418.93,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,10,2024-Q2,3,13,2025-Q1,0.6672,1.2034,0.5362,0.5362,0.2875,80.37,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,10,2024-Q2,4,14,2025-Q2,5.6176,1.2034,-4.4142,4.4142,19.4852,78.58,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,10,2024-Q2,5,15,2025-Q3,18.1461,1.2034,-16.9427,16.9427,287.0551,93.37,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,10,2024-Q2,1,11,2024-Q3,0.4676,0.9907,0.5231,0.5231,0.2736,111.86,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,10,2024-Q2,2,12,2024-Q4,0.2319,0.9907,0.7588,0.7588,0.5757,327.19,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,10,2024-Q2,3,13,2025-Q1,0.6672,0.9907,0.3235,0.3235,0.1046,48.48,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,10,2024-Q2,4,14,2025-Q2,5.6176,0.9907,-4.627,4.627,21.4087,82.37,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,10,2024-Q2,5,15,2025-Q3,18.1461,0.9907,-17.1555,17.1555,294.3095,94.54,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,10,2024-Q2,1,11,2024-Q3,0.4676,1.5092,1.0416,1.0416,1.0849,222.76,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,10,2024-Q2,2,12,2024-Q4,0.2319,1.5069,1.275,1.275,1.6256,549.8,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,10,2024-Q2,3,13,2025-Q1,0.6672,1.5069,0.8397,0.8397,0.7051,125.85,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,10,2024-Q2,4,14,2025-Q2,5.6176,1.5069,-4.1107,4.1107,16.8978,73.18,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,10,2024-Q2,5,15,2025-Q3,18.1461,1.5069,-16.6392,16.6392,276.8628,91.7,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,11,2024-Q3,1,12,2024-Q4,0.2319,0.4676,0.2357,0.2357,0.0556,101.64,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,11,2024-Q3,2,13,2025-Q1,0.6672,0.4676,-0.1996,0.1996,0.0398,29.92,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,11,2024-Q3,3,14,2025-Q2,5.6176,0.4676,-5.15,5.15,26.5225,91.68,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,11,2024-Q3,4,15,2025-Q3,18.1461,0.4676,-17.6785,17.6785,312.5294,97.42,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,11,2024-Q3,5,16,2025-Q4,2.6044,0.4676,-2.1368,2.1368,4.5659,82.05,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,11,2024-Q3,1,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,11,2024-Q3,2,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,11,2024-Q3,3,14,2025-Q2,5.6176,0.7779,-4.8397,4.8397,23.4227,86.15,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,11,2024-Q3,4,15,2025-Q3,18.1461,0.7779,-17.3682,17.3682,301.6544,95.71,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,11,2024-Q3,5,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,11,2024-Q3,1,12,2024-Q4,0.2319,1.3369,1.105,1.105,1.2211,476.51,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,11,2024-Q3,2,13,2025-Q1,0.6672,1.3316,0.6644,0.6644,0.4414,99.58,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,11,2024-Q3,3,14,2025-Q2,5.6176,1.3316,-4.286,4.286,18.3696,76.3,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,11,2024-Q3,4,15,2025-Q3,18.1461,1.3316,-16.8145,16.8145,282.7267,92.66,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,11,2024-Q3,5,16,2025-Q4,2.6044,1.3316,-1.2728,1.2728,1.62,48.87,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,12,2024-Q4,1,13,2025-Q1,0.6672,0.2319,-0.4353,0.4353,0.1895,65.24,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,12,2024-Q4,2,14,2025-Q2,5.6176,0.2319,-5.3857,5.3857,29.0058,95.87,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,12,2024-Q4,3,15,2025-Q3,18.1461,0.2319,-17.9142,17.9142,320.9186,98.72,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,12,2024-Q4,4,16,2025-Q4,2.6044,0.2319,-2.3725,2.3725,5.6288,91.1,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,12,2024-Q4,5,17,2026-Q1,0.0,0.2319,0.2319,0.2319,0.0538,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,12,2024-Q4,1,13,2025-Q1,0.6672,0.7766,0.1094,0.1094,0.012,16.4,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,12,2024-Q4,2,14,2025-Q2,5.6176,0.7766,-4.841,4.841,23.4353,86.18,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,12,2024-Q4,3,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,12,2024-Q4,4,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,12,2024-Q4,5,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,12,2024-Q4,1,13,2025-Q1,0.6672,1.176,0.5088,0.5088,0.2589,76.27,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,12,2024-Q4,2,14,2025-Q2,5.6176,1.1715,-4.4461,4.4461,19.7676,79.15,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,12,2024-Q4,3,15,2025-Q3,18.1461,1.1715,-16.9746,16.9746,288.1357,93.54,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,12,2024-Q4,4,16,2025-Q4,2.6044,1.1715,-1.4329,1.4329,2.0531,55.02,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,12,2024-Q4,5,17,2026-Q1,0.0,1.1715,1.1715,1.1715,1.3725,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,13,2025-Q1,1,14,2025-Q2,5.6176,0.6672,-4.9504,4.9504,24.5065,88.12,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,13,2025-Q1,2,15,2025-Q3,18.1461,0.6672,-17.4789,17.4789,305.5119,96.32,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,13,2025-Q1,3,16,2025-Q4,2.6044,0.6672,-1.9372,1.9372,3.7527,74.38,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,13,2025-Q1,4,17,2026-Q1,0.0,0.6672,0.6672,0.6672,0.4452,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,13,2025-Q1,5,18,2026-Q2,4.2125,0.6672,-3.5453,3.5453,12.5692,84.16,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,13,2025-Q1,1,14,2025-Q2,5.6176,0.7753,-4.8423,4.8423,23.4479,86.2,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,13,2025-Q1,2,15,2025-Q3,18.1461,0.7753,-17.3708,17.3708,301.7447,95.73,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,13,2025-Q1,3,16,2025-Q4,2.6044,0.7753,-1.8291,1.8291,3.3456,70.23,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,13,2025-Q1,4,17,2026-Q1,0.0,0.7753,0.7753,0.7753,0.6011,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,13,2025-Q1,5,18,2026-Q2,4.2125,0.7753,-3.4372,3.4372,11.8143,81.6,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,13,2025-Q1,1,14,2025-Q2,5.6176,1.1089,-4.5087,4.5087,20.3283,80.26,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,13,2025-Q1,2,15,2025-Q3,18.1461,1.107,-17.0391,17.0391,290.3299,93.9,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,13,2025-Q1,3,16,2025-Q4,2.6044,1.107,-1.4974,1.4974,2.2421,57.49,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,13,2025-Q1,4,17,2026-Q1,0.0,1.107,1.107,1.107,1.2255,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,13,2025-Q1,5,18,2026-Q2,4.2125,1.107,-3.1055,3.1055,9.6439,73.72,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,14,2025-Q2,1,15,2025-Q3,18.1461,5.6176,-12.5285,12.5285,156.9633,69.04,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,14,2025-Q2,2,16,2025-Q4,2.6044,5.6176,3.0132,3.0132,9.0794,115.7,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,14,2025-Q2,3,17,2026-Q1,0.0,5.6176,5.6176,5.6176,31.5574,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,14,2025-Q2,4,18,2026-Q2,4.2125,5.6176,1.4051,1.4051,1.9743,33.36,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,14,2025-Q2,5,19,2026-Q3,2.5611,5.6176,3.0565,3.0565,9.3422,119.34,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,14,2025-Q2,1,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,14,2025-Q2,2,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,14,2025-Q2,3,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,14,2025-Q2,4,18,2026-Q2,4.2125,0.7766,-3.4359,3.4359,11.8054,81.56,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,14,2025-Q2,5,19,2026-Q3,2.5611,0.7766,-1.7845,1.7845,3.1844,69.68,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,14,2025-Q2,1,15,2025-Q3,18.1461,1.2522,-16.8939,16.8939,285.4038,93.1,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,14,2025-Q2,2,16,2025-Q4,2.6044,1.2769,-1.3275,1.3275,1.7622,50.97,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,14,2025-Q2,3,17,2026-Q1,0.0,1.2768,1.2768,1.2768,1.6302,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,14,2025-Q2,4,18,2026-Q2,4.2125,1.2768,-2.9357,2.9357,8.6184,69.69,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,14,2025-Q2,5,19,2026-Q3,2.5611,1.2768,-1.2843,1.2843,1.6495,50.15,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,15,2025-Q3,1,16,2025-Q4,2.6044,18.1461,15.5417,15.5417,241.5444,596.75,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,15,2025-Q3,2,17,2026-Q1,0.0,18.1461,18.1461,18.1461,329.2809,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,15,2025-Q3,3,18,2026-Q2,4.2125,18.1461,13.9336,13.9336,194.1452,330.77,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,15,2025-Q3,4,19,2026-Q3,2.5611,18.1461,15.585,15.585,242.8922,608.53,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,15,2025-Q3,1,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,15,2025-Q3,2,17,2026-Q1,0.0,0.7779,0.7779,0.7779,0.6051,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,15,2025-Q3,3,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,15,2025-Q3,4,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,15,2025-Q3,1,16,2025-Q4,2.6044,1.3288,-1.2756,1.2756,1.6273,48.98,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,15,2025-Q3,2,17,2026-Q1,0.0,1.4402,1.4402,1.4402,2.0741,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,15,2025-Q3,3,18,2026-Q2,4.2125,1.4394,-2.7731,2.7731,7.6898,65.83,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,15,2025-Q3,4,19,2026-Q3,2.5611,1.4395,-1.1216,1.1216,1.2581,43.8,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,16,2025-Q4,1,17,2026-Q1,0.0,2.6044,2.6044,2.6044,6.7829,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,16,2025-Q4,2,18,2026-Q2,4.2125,2.6044,-1.6081,1.6081,2.586,38.17,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,16,2025-Q4,3,19,2026-Q3,2.5611,2.6044,0.0433,0.0433,0.0019,1.69,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,16,2025-Q4,1,17,2026-Q1,0.0,0.9907,0.9907,0.9907,0.9814,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,16,2025-Q4,2,18,2026-Q2,4.2125,0.9907,-3.2219,3.2219,10.3803,76.48,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,16,2025-Q4,3,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,16,2025-Q4,1,17,2026-Q1,0.0,1.5634,1.5634,1.5634,2.4442,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,16,2025-Q4,2,18,2026-Q2,4.2125,1.5702,-2.6423,2.6423,6.9819,62.73,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,16,2025-Q4,3,19,2026-Q3,2.5611,1.5701,-0.991,0.991,0.982,38.69,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,17,2026-Q1,1,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,100.0,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,17,2026-Q1,2,19,2026-Q3,2.5611,0.0,-2.5611,2.5611,6.5592,100.0,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,17,2026-Q1,1,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,17,2026-Q1,2,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,17,2026-Q1,1,18,2026-Q2,4.2125,1.419,-2.7935,2.7935,7.8038,66.32,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,17,2026-Q1,2,19,2026-Q3,2.5611,1.4116,-1.1495,1.1495,1.3214,44.88,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,10,18,2026-Q2,1,19,2026-Q3,2.5611,4.2125,1.6514,1.6514,2.7271,64.48,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,10,18,2026-Q2,1,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,10,18,2026-Q2,1,19,2026-Q3,2.5611,1.5568,-1.0043,1.0043,1.0087,39.21,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,12,2024-Q4,1,13,2025-Q1,0.6672,0.2319,-0.4353,0.4353,0.1895,65.24,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,12,2024-Q4,2,14,2025-Q2,5.6176,0.2319,-5.3857,5.3857,29.0058,95.87,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,12,2024-Q4,3,15,2025-Q3,18.1461,0.2319,-17.9142,17.9142,320.9186,98.72,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,12,2024-Q4,4,16,2025-Q4,2.6044,0.2319,-2.3725,2.3725,5.6288,91.1,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,12,2024-Q4,5,17,2026-Q1,0.0,0.2319,0.2319,0.2319,0.0538,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,12,2024-Q4,1,13,2025-Q1,0.6672,0.7766,0.1094,0.1094,0.012,16.4,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,12,2024-Q4,2,14,2025-Q2,5.6176,0.7766,-4.841,4.841,23.4353,86.18,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,12,2024-Q4,3,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,12,2024-Q4,4,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,12,2024-Q4,5,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,12,2024-Q4,1,13,2025-Q1,0.6672,1.176,0.5088,0.5088,0.2589,76.27,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,12,2024-Q4,2,14,2025-Q2,5.6176,1.1715,-4.4461,4.4461,19.7676,79.15,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,12,2024-Q4,3,15,2025-Q3,18.1461,1.1715,-16.9746,16.9746,288.1357,93.54,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,12,2024-Q4,4,16,2025-Q4,2.6044,1.1715,-1.4329,1.4329,2.0531,55.02,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,12,2024-Q4,5,17,2026-Q1,0.0,1.1715,1.1715,1.1715,1.3725,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,13,2025-Q1,1,14,2025-Q2,5.6176,0.6672,-4.9504,4.9504,24.5065,88.12,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,13,2025-Q1,2,15,2025-Q3,18.1461,0.6672,-17.4789,17.4789,305.5119,96.32,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,13,2025-Q1,3,16,2025-Q4,2.6044,0.6672,-1.9372,1.9372,3.7527,74.38,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,13,2025-Q1,4,17,2026-Q1,0.0,0.6672,0.6672,0.6672,0.4452,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,13,2025-Q1,5,18,2026-Q2,4.2125,0.6672,-3.5453,3.5453,12.5692,84.16,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,13,2025-Q1,1,14,2025-Q2,5.6176,0.7753,-4.8423,4.8423,23.4479,86.2,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,13,2025-Q1,2,15,2025-Q3,18.1461,0.7753,-17.3708,17.3708,301.7447,95.73,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,13,2025-Q1,3,16,2025-Q4,2.6044,0.7753,-1.8291,1.8291,3.3456,70.23,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,13,2025-Q1,4,17,2026-Q1,0.0,0.7753,0.7753,0.7753,0.6011,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,13,2025-Q1,5,18,2026-Q2,4.2125,0.7753,-3.4372,3.4372,11.8143,81.6,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,13,2025-Q1,1,14,2025-Q2,5.6176,1.1089,-4.5087,4.5087,20.3283,80.26,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,13,2025-Q1,2,15,2025-Q3,18.1461,1.107,-17.0391,17.0391,290.3299,93.9,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,13,2025-Q1,3,16,2025-Q4,2.6044,1.107,-1.4974,1.4974,2.2421,57.49,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,13,2025-Q1,4,17,2026-Q1,0.0,1.107,1.107,1.107,1.2255,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,13,2025-Q1,5,18,2026-Q2,4.2125,1.107,-3.1055,3.1055,9.6439,73.72,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,14,2025-Q2,1,15,2025-Q3,18.1461,5.6176,-12.5285,12.5285,156.9633,69.04,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,14,2025-Q2,2,16,2025-Q4,2.6044,5.6176,3.0132,3.0132,9.0794,115.7,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,14,2025-Q2,3,17,2026-Q1,0.0,5.6176,5.6176,5.6176,31.5574,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,14,2025-Q2,4,18,2026-Q2,4.2125,5.6176,1.4051,1.4051,1.9743,33.36,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,14,2025-Q2,5,19,2026-Q3,2.5611,5.6176,3.0565,3.0565,9.3422,119.34,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,14,2025-Q2,1,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,14,2025-Q2,2,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,14,2025-Q2,3,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,14,2025-Q2,4,18,2026-Q2,4.2125,0.7766,-3.4359,3.4359,11.8054,81.56,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,14,2025-Q2,5,19,2026-Q3,2.5611,0.7766,-1.7845,1.7845,3.1844,69.68,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,14,2025-Q2,1,15,2025-Q3,18.1461,1.2522,-16.8939,16.8939,285.4038,93.1,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,14,2025-Q2,2,16,2025-Q4,2.6044,1.2769,-1.3275,1.3275,1.7622,50.97,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,14,2025-Q2,3,17,2026-Q1,0.0,1.2768,1.2768,1.2768,1.6302,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,14,2025-Q2,4,18,2026-Q2,4.2125,1.2768,-2.9357,2.9357,8.6184,69.69,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,14,2025-Q2,5,19,2026-Q3,2.5611,1.2768,-1.2843,1.2843,1.6495,50.15,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,15,2025-Q3,1,16,2025-Q4,2.6044,18.1461,15.5417,15.5417,241.5444,596.75,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,15,2025-Q3,2,17,2026-Q1,0.0,18.1461,18.1461,18.1461,329.2809,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,15,2025-Q3,3,18,2026-Q2,4.2125,18.1461,13.9336,13.9336,194.1452,330.77,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,15,2025-Q3,4,19,2026-Q3,2.5611,18.1461,15.585,15.585,242.8922,608.53,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,15,2025-Q3,1,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,15,2025-Q3,2,17,2026-Q1,0.0,0.7779,0.7779,0.7779,0.6051,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,15,2025-Q3,3,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,15,2025-Q3,4,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,15,2025-Q3,1,16,2025-Q4,2.6044,1.3288,-1.2756,1.2756,1.6273,48.98,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,15,2025-Q3,2,17,2026-Q1,0.0,1.4402,1.4402,1.4402,2.0741,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,15,2025-Q3,3,18,2026-Q2,4.2125,1.4394,-2.7731,2.7731,7.6898,65.83,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,15,2025-Q3,4,19,2026-Q3,2.5611,1.4395,-1.1216,1.1216,1.2581,43.8,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,16,2025-Q4,1,17,2026-Q1,0.0,2.6044,2.6044,2.6044,6.7829,,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,16,2025-Q4,2,18,2026-Q2,4.2125,2.6044,-1.6081,1.6081,2.586,38.17,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,16,2025-Q4,3,19,2026-Q3,2.5611,2.6044,0.0433,0.0433,0.0019,1.69,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,16,2025-Q4,1,17,2026-Q1,0.0,0.9907,0.9907,0.9907,0.9814,,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,16,2025-Q4,2,18,2026-Q2,4.2125,0.9907,-3.2219,3.2219,10.3803,76.48,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,16,2025-Q4,3,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,16,2025-Q4,1,17,2026-Q1,0.0,1.5634,1.5634,1.5634,2.4442,,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,16,2025-Q4,2,18,2026-Q2,4.2125,1.5702,-2.6423,2.6423,6.9819,62.73,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,16,2025-Q4,3,19,2026-Q3,2.5611,1.5701,-0.991,0.991,0.982,38.69,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,17,2026-Q1,1,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,100.0,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,17,2026-Q1,2,19,2026-Q3,2.5611,0.0,-2.5611,2.5611,6.5592,100.0,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,17,2026-Q1,1,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,17,2026-Q1,2,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,17,2026-Q1,1,18,2026-Q2,4.2125,1.419,-2.7935,2.7935,7.8038,66.32,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,17,2026-Q1,2,19,2026-Q3,2.5611,1.4116,-1.1495,1.1495,1.3214,44.88,True,True,None (eligible evaluation target)
+Scenario_A,Naive_Persistence,12,18,2026-Q2,1,19,2026-Q3,2.5611,4.2125,1.6514,1.6514,2.7271,64.48,True,True,None (eligible evaluation target)
+Scenario_A,Historical_Median,12,18,2026-Q2,1,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_A,Huber_Robust_AR1,12,18,2026-Q2,1,19,2026-Q3,2.5611,1.5568,-1.0043,1.0043,1.0087,39.21,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,8,2023-Q4,1,9,2024-Q1,0.5113,0.7779,0.2666,0.2666,0.0711,52.14,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,8,2023-Q4,2,10,2024-Q2,1.2034,0.7779,-0.4255,0.4255,0.1811,35.36,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,8,2023-Q4,3,11,2024-Q3,0.4676,0.7779,0.3103,0.3103,0.0963,66.36,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,8,2023-Q4,4,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,8,2023-Q4,5,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,8,2023-Q4,1,9,2024-Q1,0.5113,2.0743,1.563,1.563,2.4428,305.68,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,8,2023-Q4,2,10,2024-Q2,1.2034,2.0743,0.8709,0.8709,0.7584,72.37,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,8,2023-Q4,3,11,2024-Q3,0.4676,2.0743,1.6067,1.6067,2.5813,343.59,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,8,2023-Q4,4,12,2024-Q4,0.2319,2.0743,1.8424,1.8424,3.3943,794.46,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,8,2023-Q4,5,13,2025-Q1,0.6672,2.0743,1.4071,1.4071,1.9798,210.89,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,8,2023-Q4,1,9,2024-Q1,0.5113,2.1513,1.64,1.64,2.6897,320.76,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,8,2023-Q4,2,10,2024-Q2,1.2034,2.1338,0.9304,0.9304,0.8656,77.31,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,8,2023-Q4,3,11,2024-Q3,0.4676,2.134,1.6664,1.6664,2.7769,356.37,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,8,2023-Q4,4,12,2024-Q4,0.2319,2.134,1.9021,1.9021,3.618,820.22,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,8,2023-Q4,5,13,2025-Q1,0.6672,2.134,1.4668,1.4668,2.1515,219.84,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,9,2024-Q1,1,10,2024-Q2,1.2034,0.5113,-0.6921,0.6921,0.479,57.51,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,9,2024-Q1,2,11,2024-Q3,0.4676,0.5113,0.0437,0.0437,0.0019,9.35,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,9,2024-Q1,3,12,2024-Q4,0.2319,0.5113,0.2794,0.2794,0.0781,120.48,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,9,2024-Q1,4,13,2025-Q1,0.6672,0.5113,-0.1559,0.1559,0.0243,23.37,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,9,2024-Q1,5,14,2025-Q2,5.6176,0.5113,-5.1063,5.1063,26.0743,90.9,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,9,2024-Q1,1,10,2024-Q2,1.2034,0.7779,-0.4255,0.4255,0.1811,35.36,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,9,2024-Q1,2,11,2024-Q3,0.4676,0.7779,0.3103,0.3103,0.0963,66.36,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,9,2024-Q1,3,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,9,2024-Q1,4,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,9,2024-Q1,5,14,2025-Q2,5.6176,0.7779,-4.8397,4.8397,23.4227,86.15,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,9,2024-Q1,1,10,2024-Q2,1.2034,1.6188,0.4154,0.4154,0.1726,34.52,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,9,2024-Q1,2,11,2024-Q3,0.4676,1.6095,1.1419,1.1419,1.3039,244.2,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,9,2024-Q1,3,12,2024-Q4,0.2319,1.6096,1.3777,1.3777,1.898,594.08,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,9,2024-Q1,4,13,2025-Q1,0.6672,1.6096,0.9424,0.9424,0.888,141.24,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,9,2024-Q1,5,14,2025-Q2,5.6176,1.6096,-4.008,4.008,16.0644,71.35,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,10,2024-Q2,1,11,2024-Q3,0.4676,1.2034,0.7358,0.7358,0.5414,157.36,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,10,2024-Q2,2,12,2024-Q4,0.2319,1.2034,0.9715,0.9715,0.9438,418.93,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,10,2024-Q2,3,13,2025-Q1,0.6672,1.2034,0.5362,0.5362,0.2875,80.37,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,10,2024-Q2,4,14,2025-Q2,5.6176,1.2034,-4.4142,4.4142,19.4852,78.58,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,10,2024-Q2,5,15,2025-Q3,18.1461,1.2034,-16.9427,16.9427,287.0551,93.37,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,10,2024-Q2,1,11,2024-Q3,0.4676,0.9907,0.5231,0.5231,0.2736,111.86,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,10,2024-Q2,2,12,2024-Q4,0.2319,0.9907,0.7588,0.7588,0.5757,327.19,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,10,2024-Q2,3,13,2025-Q1,0.6672,0.9907,0.3235,0.3235,0.1046,48.48,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,10,2024-Q2,4,14,2025-Q2,5.6176,0.9907,-4.627,4.627,21.4087,82.37,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,10,2024-Q2,5,15,2025-Q3,18.1461,0.9907,-17.1555,17.1555,294.3095,94.54,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,10,2024-Q2,1,11,2024-Q3,0.4676,1.5092,1.0416,1.0416,1.0849,222.76,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,10,2024-Q2,2,12,2024-Q4,0.2319,1.5069,1.275,1.275,1.6256,549.8,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,10,2024-Q2,3,13,2025-Q1,0.6672,1.5069,0.8397,0.8397,0.7051,125.85,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,10,2024-Q2,4,14,2025-Q2,5.6176,1.5069,-4.1107,4.1107,16.8978,73.18,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,10,2024-Q2,5,15,2025-Q3,18.1461,1.5069,-16.6392,16.6392,276.8628,91.7,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,11,2024-Q3,1,12,2024-Q4,0.2319,0.4676,0.2357,0.2357,0.0556,101.64,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,11,2024-Q3,2,13,2025-Q1,0.6672,0.4676,-0.1996,0.1996,0.0398,29.92,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,11,2024-Q3,3,14,2025-Q2,5.6176,0.4676,-5.15,5.15,26.5225,91.68,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,11,2024-Q3,4,15,2025-Q3,18.1461,0.4676,-17.6785,17.6785,312.5294,97.42,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,11,2024-Q3,5,16,2025-Q4,2.6044,0.4676,-2.1368,2.1368,4.5659,82.05,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,11,2024-Q3,1,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,11,2024-Q3,2,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,11,2024-Q3,3,14,2025-Q2,5.6176,0.7779,-4.8397,4.8397,23.4227,86.15,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,11,2024-Q3,4,15,2025-Q3,18.1461,0.7779,-17.3682,17.3682,301.6544,95.71,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,11,2024-Q3,5,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,11,2024-Q3,1,12,2024-Q4,0.2319,1.3369,1.105,1.105,1.2211,476.51,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,11,2024-Q3,2,13,2025-Q1,0.6672,1.3316,0.6644,0.6644,0.4414,99.58,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,11,2024-Q3,3,14,2025-Q2,5.6176,1.3316,-4.286,4.286,18.3696,76.3,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,11,2024-Q3,4,15,2025-Q3,18.1461,1.3316,-16.8145,16.8145,282.7267,92.66,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,11,2024-Q3,5,16,2025-Q4,2.6044,1.3316,-1.2728,1.2728,1.62,48.87,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,12,2024-Q4,1,13,2025-Q1,0.6672,0.2319,-0.4353,0.4353,0.1895,65.24,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,12,2024-Q4,2,14,2025-Q2,5.6176,0.2319,-5.3857,5.3857,29.0058,95.87,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,12,2024-Q4,3,15,2025-Q3,18.1461,0.2319,-17.9142,17.9142,320.9186,98.72,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,12,2024-Q4,4,16,2025-Q4,2.6044,0.2319,-2.3725,2.3725,5.6288,91.1,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,12,2024-Q4,5,17,2026-Q1,0.0,0.2319,0.2319,0.2319,0.0538,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,8,12,2024-Q4,1,13,2025-Q1,0.6672,0.7766,0.1094,0.1094,0.012,16.4,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,12,2024-Q4,2,14,2025-Q2,5.6176,0.7766,-4.841,4.841,23.4353,86.18,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,12,2024-Q4,3,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,12,2024-Q4,4,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,12,2024-Q4,5,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,8,12,2024-Q4,1,13,2025-Q1,0.6672,1.176,0.5088,0.5088,0.2589,76.27,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,12,2024-Q4,2,14,2025-Q2,5.6176,1.1715,-4.4461,4.4461,19.7676,79.15,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,12,2024-Q4,3,15,2025-Q3,18.1461,1.1715,-16.9746,16.9746,288.1357,93.54,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,12,2024-Q4,4,16,2025-Q4,2.6044,1.1715,-1.4329,1.4329,2.0531,55.02,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,12,2024-Q4,5,17,2026-Q1,0.0,1.1715,1.1715,1.1715,1.3725,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,8,13,2025-Q1,1,14,2025-Q2,5.6176,0.6672,-4.9504,4.9504,24.5065,88.12,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,13,2025-Q1,2,15,2025-Q3,18.1461,0.6672,-17.4789,17.4789,305.5119,96.32,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,13,2025-Q1,3,16,2025-Q4,2.6044,0.6672,-1.9372,1.9372,3.7527,74.38,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,13,2025-Q1,4,17,2026-Q1,0.0,0.6672,0.6672,0.6672,0.4452,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,8,13,2025-Q1,5,18,2026-Q2,4.2125,0.6672,-3.5453,3.5453,12.5692,84.16,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,13,2025-Q1,1,14,2025-Q2,5.6176,0.7753,-4.8423,4.8423,23.4479,86.2,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,13,2025-Q1,2,15,2025-Q3,18.1461,0.7753,-17.3708,17.3708,301.7447,95.73,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,13,2025-Q1,3,16,2025-Q4,2.6044,0.7753,-1.8291,1.8291,3.3456,70.23,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,13,2025-Q1,4,17,2026-Q1,0.0,0.7753,0.7753,0.7753,0.6011,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,8,13,2025-Q1,5,18,2026-Q2,4.2125,0.7753,-3.4372,3.4372,11.8143,81.6,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,13,2025-Q1,1,14,2025-Q2,5.6176,1.1089,-4.5087,4.5087,20.3283,80.26,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,13,2025-Q1,2,15,2025-Q3,18.1461,1.107,-17.0391,17.0391,290.3299,93.9,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,13,2025-Q1,3,16,2025-Q4,2.6044,1.107,-1.4974,1.4974,2.2421,57.49,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,13,2025-Q1,4,17,2026-Q1,0.0,1.107,1.107,1.107,1.2255,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,8,13,2025-Q1,5,18,2026-Q2,4.2125,1.107,-3.1055,3.1055,9.6439,73.72,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,14,2025-Q2,1,15,2025-Q3,18.1461,5.6176,-12.5285,12.5285,156.9633,69.04,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,14,2025-Q2,2,16,2025-Q4,2.6044,5.6176,3.0132,3.0132,9.0794,115.7,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,14,2025-Q2,3,17,2026-Q1,0.0,5.6176,5.6176,5.6176,31.5574,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,8,14,2025-Q2,4,18,2026-Q2,4.2125,5.6176,1.4051,1.4051,1.9743,33.36,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,14,2025-Q2,5,19,2026-Q3,2.5611,5.6176,3.0565,3.0565,9.3422,119.34,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,14,2025-Q2,1,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,14,2025-Q2,2,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,14,2025-Q2,3,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,8,14,2025-Q2,4,18,2026-Q2,4.2125,0.7766,-3.4359,3.4359,11.8054,81.56,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,14,2025-Q2,5,19,2026-Q3,2.5611,0.7766,-1.7845,1.7845,3.1844,69.68,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,14,2025-Q2,1,15,2025-Q3,18.1461,1.2522,-16.8939,16.8939,285.4038,93.1,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,14,2025-Q2,2,16,2025-Q4,2.6044,1.2769,-1.3275,1.3275,1.7622,50.97,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,14,2025-Q2,3,17,2026-Q1,0.0,1.2768,1.2768,1.2768,1.6302,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,8,14,2025-Q2,4,18,2026-Q2,4.2125,1.2768,-2.9357,2.9357,8.6184,69.69,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,14,2025-Q2,5,19,2026-Q3,2.5611,1.2768,-1.2843,1.2843,1.6495,50.15,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,15,2025-Q3,1,16,2025-Q4,2.6044,18.1461,15.5417,15.5417,241.5444,596.75,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,15,2025-Q3,2,17,2026-Q1,0.0,18.1461,18.1461,18.1461,329.2809,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,8,15,2025-Q3,3,18,2026-Q2,4.2125,18.1461,13.9336,13.9336,194.1452,330.77,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,15,2025-Q3,4,19,2026-Q3,2.5611,18.1461,15.585,15.585,242.8922,608.53,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,15,2025-Q3,1,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,15,2025-Q3,2,17,2026-Q1,0.0,0.7779,0.7779,0.7779,0.6051,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,8,15,2025-Q3,3,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,15,2025-Q3,4,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,15,2025-Q3,1,16,2025-Q4,2.6044,1.3288,-1.2756,1.2756,1.6273,48.98,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,15,2025-Q3,2,17,2026-Q1,0.0,1.4402,1.4402,1.4402,2.0741,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,8,15,2025-Q3,3,18,2026-Q2,4.2125,1.4394,-2.7731,2.7731,7.6898,65.83,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,15,2025-Q3,4,19,2026-Q3,2.5611,1.4395,-1.1216,1.1216,1.2581,43.8,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,16,2025-Q4,1,17,2026-Q1,0.0,2.6044,2.6044,2.6044,6.7829,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,8,16,2025-Q4,2,18,2026-Q2,4.2125,2.6044,-1.6081,1.6081,2.586,38.17,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,16,2025-Q4,3,19,2026-Q3,2.5611,2.6044,0.0433,0.0433,0.0019,1.69,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,16,2025-Q4,1,17,2026-Q1,0.0,0.9907,0.9907,0.9907,0.9814,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,8,16,2025-Q4,2,18,2026-Q2,4.2125,0.9907,-3.2219,3.2219,10.3803,76.48,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,16,2025-Q4,3,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,16,2025-Q4,1,17,2026-Q1,0.0,1.5634,1.5634,1.5634,2.4442,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,8,16,2025-Q4,2,18,2026-Q2,4.2125,1.5702,-2.6423,2.6423,6.9819,62.73,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,16,2025-Q4,3,19,2026-Q3,2.5611,1.5701,-0.991,0.991,0.982,38.69,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,17,2026-Q1,1,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,100.0,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,17,2026-Q1,2,19,2026-Q3,2.5611,0.0,-2.5611,2.5611,6.5592,100.0,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,17,2026-Q1,1,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,17,2026-Q1,2,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,17,2026-Q1,1,18,2026-Q2,4.2125,1.419,-2.7935,2.7935,7.8038,66.32,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,17,2026-Q1,2,19,2026-Q3,2.5611,1.4116,-1.1495,1.1495,1.3214,44.88,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,8,18,2026-Q2,1,19,2026-Q3,2.5611,4.2125,1.6514,1.6514,2.7271,64.48,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,8,18,2026-Q2,1,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,8,18,2026-Q2,1,19,2026-Q3,2.5611,1.5568,-1.0043,1.0043,1.0087,39.21,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,10,2024-Q2,1,11,2024-Q3,0.4676,1.2034,0.7358,0.7358,0.5414,157.36,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,10,2024-Q2,2,12,2024-Q4,0.2319,1.2034,0.9715,0.9715,0.9438,418.93,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,10,2024-Q2,3,13,2025-Q1,0.6672,1.2034,0.5362,0.5362,0.2875,80.37,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,10,2024-Q2,4,14,2025-Q2,5.6176,1.2034,-4.4142,4.4142,19.4852,78.58,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,10,2024-Q2,5,15,2025-Q3,18.1461,1.2034,-16.9427,16.9427,287.0551,93.37,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,10,2024-Q2,1,11,2024-Q3,0.4676,0.9907,0.5231,0.5231,0.2736,111.86,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,10,2024-Q2,2,12,2024-Q4,0.2319,0.9907,0.7588,0.7588,0.5757,327.19,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,10,2024-Q2,3,13,2025-Q1,0.6672,0.9907,0.3235,0.3235,0.1046,48.48,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,10,2024-Q2,4,14,2025-Q2,5.6176,0.9907,-4.627,4.627,21.4087,82.37,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,10,2024-Q2,5,15,2025-Q3,18.1461,0.9907,-17.1555,17.1555,294.3095,94.54,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,10,2024-Q2,1,11,2024-Q3,0.4676,1.5092,1.0416,1.0416,1.0849,222.76,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,10,2024-Q2,2,12,2024-Q4,0.2319,1.5069,1.275,1.275,1.6256,549.8,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,10,2024-Q2,3,13,2025-Q1,0.6672,1.5069,0.8397,0.8397,0.7051,125.85,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,10,2024-Q2,4,14,2025-Q2,5.6176,1.5069,-4.1107,4.1107,16.8978,73.18,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,10,2024-Q2,5,15,2025-Q3,18.1461,1.5069,-16.6392,16.6392,276.8628,91.7,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,11,2024-Q3,1,12,2024-Q4,0.2319,0.4676,0.2357,0.2357,0.0556,101.64,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,11,2024-Q3,2,13,2025-Q1,0.6672,0.4676,-0.1996,0.1996,0.0398,29.92,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,11,2024-Q3,3,14,2025-Q2,5.6176,0.4676,-5.15,5.15,26.5225,91.68,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,11,2024-Q3,4,15,2025-Q3,18.1461,0.4676,-17.6785,17.6785,312.5294,97.42,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,11,2024-Q3,5,16,2025-Q4,2.6044,0.4676,-2.1368,2.1368,4.5659,82.05,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,11,2024-Q3,1,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,11,2024-Q3,2,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,11,2024-Q3,3,14,2025-Q2,5.6176,0.7779,-4.8397,4.8397,23.4227,86.15,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,11,2024-Q3,4,15,2025-Q3,18.1461,0.7779,-17.3682,17.3682,301.6544,95.71,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,11,2024-Q3,5,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,11,2024-Q3,1,12,2024-Q4,0.2319,1.3369,1.105,1.105,1.2211,476.51,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,11,2024-Q3,2,13,2025-Q1,0.6672,1.3316,0.6644,0.6644,0.4414,99.58,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,11,2024-Q3,3,14,2025-Q2,5.6176,1.3316,-4.286,4.286,18.3696,76.3,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,11,2024-Q3,4,15,2025-Q3,18.1461,1.3316,-16.8145,16.8145,282.7267,92.66,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,11,2024-Q3,5,16,2025-Q4,2.6044,1.3316,-1.2728,1.2728,1.62,48.87,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,12,2024-Q4,1,13,2025-Q1,0.6672,0.2319,-0.4353,0.4353,0.1895,65.24,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,12,2024-Q4,2,14,2025-Q2,5.6176,0.2319,-5.3857,5.3857,29.0058,95.87,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,12,2024-Q4,3,15,2025-Q3,18.1461,0.2319,-17.9142,17.9142,320.9186,98.72,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,12,2024-Q4,4,16,2025-Q4,2.6044,0.2319,-2.3725,2.3725,5.6288,91.1,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,12,2024-Q4,5,17,2026-Q1,0.0,0.2319,0.2319,0.2319,0.0538,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,10,12,2024-Q4,1,13,2025-Q1,0.6672,0.7766,0.1094,0.1094,0.012,16.4,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,12,2024-Q4,2,14,2025-Q2,5.6176,0.7766,-4.841,4.841,23.4353,86.18,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,12,2024-Q4,3,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,12,2024-Q4,4,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,12,2024-Q4,5,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,10,12,2024-Q4,1,13,2025-Q1,0.6672,1.176,0.5088,0.5088,0.2589,76.27,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,12,2024-Q4,2,14,2025-Q2,5.6176,1.1715,-4.4461,4.4461,19.7676,79.15,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,12,2024-Q4,3,15,2025-Q3,18.1461,1.1715,-16.9746,16.9746,288.1357,93.54,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,12,2024-Q4,4,16,2025-Q4,2.6044,1.1715,-1.4329,1.4329,2.0531,55.02,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,12,2024-Q4,5,17,2026-Q1,0.0,1.1715,1.1715,1.1715,1.3725,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,10,13,2025-Q1,1,14,2025-Q2,5.6176,0.6672,-4.9504,4.9504,24.5065,88.12,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,13,2025-Q1,2,15,2025-Q3,18.1461,0.6672,-17.4789,17.4789,305.5119,96.32,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,13,2025-Q1,3,16,2025-Q4,2.6044,0.6672,-1.9372,1.9372,3.7527,74.38,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,13,2025-Q1,4,17,2026-Q1,0.0,0.6672,0.6672,0.6672,0.4452,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,10,13,2025-Q1,5,18,2026-Q2,4.2125,0.6672,-3.5453,3.5453,12.5692,84.16,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,13,2025-Q1,1,14,2025-Q2,5.6176,0.7753,-4.8423,4.8423,23.4479,86.2,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,13,2025-Q1,2,15,2025-Q3,18.1461,0.7753,-17.3708,17.3708,301.7447,95.73,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,13,2025-Q1,3,16,2025-Q4,2.6044,0.7753,-1.8291,1.8291,3.3456,70.23,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,13,2025-Q1,4,17,2026-Q1,0.0,0.7753,0.7753,0.7753,0.6011,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,10,13,2025-Q1,5,18,2026-Q2,4.2125,0.7753,-3.4372,3.4372,11.8143,81.6,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,13,2025-Q1,1,14,2025-Q2,5.6176,1.1089,-4.5087,4.5087,20.3283,80.26,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,13,2025-Q1,2,15,2025-Q3,18.1461,1.107,-17.0391,17.0391,290.3299,93.9,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,13,2025-Q1,3,16,2025-Q4,2.6044,1.107,-1.4974,1.4974,2.2421,57.49,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,13,2025-Q1,4,17,2026-Q1,0.0,1.107,1.107,1.107,1.2255,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,10,13,2025-Q1,5,18,2026-Q2,4.2125,1.107,-3.1055,3.1055,9.6439,73.72,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,14,2025-Q2,1,15,2025-Q3,18.1461,5.6176,-12.5285,12.5285,156.9633,69.04,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,14,2025-Q2,2,16,2025-Q4,2.6044,5.6176,3.0132,3.0132,9.0794,115.7,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,14,2025-Q2,3,17,2026-Q1,0.0,5.6176,5.6176,5.6176,31.5574,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,10,14,2025-Q2,4,18,2026-Q2,4.2125,5.6176,1.4051,1.4051,1.9743,33.36,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,14,2025-Q2,5,19,2026-Q3,2.5611,5.6176,3.0565,3.0565,9.3422,119.34,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,14,2025-Q2,1,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,14,2025-Q2,2,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,14,2025-Q2,3,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,10,14,2025-Q2,4,18,2026-Q2,4.2125,0.7766,-3.4359,3.4359,11.8054,81.56,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,14,2025-Q2,5,19,2026-Q3,2.5611,0.7766,-1.7845,1.7845,3.1844,69.68,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,14,2025-Q2,1,15,2025-Q3,18.1461,1.2522,-16.8939,16.8939,285.4038,93.1,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,14,2025-Q2,2,16,2025-Q4,2.6044,1.2769,-1.3275,1.3275,1.7622,50.97,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,14,2025-Q2,3,17,2026-Q1,0.0,1.2768,1.2768,1.2768,1.6302,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,10,14,2025-Q2,4,18,2026-Q2,4.2125,1.2768,-2.9357,2.9357,8.6184,69.69,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,14,2025-Q2,5,19,2026-Q3,2.5611,1.2768,-1.2843,1.2843,1.6495,50.15,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,15,2025-Q3,1,16,2025-Q4,2.6044,18.1461,15.5417,15.5417,241.5444,596.75,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,15,2025-Q3,2,17,2026-Q1,0.0,18.1461,18.1461,18.1461,329.2809,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,10,15,2025-Q3,3,18,2026-Q2,4.2125,18.1461,13.9336,13.9336,194.1452,330.77,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,15,2025-Q3,4,19,2026-Q3,2.5611,18.1461,15.585,15.585,242.8922,608.53,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,15,2025-Q3,1,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,15,2025-Q3,2,17,2026-Q1,0.0,0.7779,0.7779,0.7779,0.6051,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,10,15,2025-Q3,3,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,15,2025-Q3,4,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,15,2025-Q3,1,16,2025-Q4,2.6044,1.3288,-1.2756,1.2756,1.6273,48.98,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,15,2025-Q3,2,17,2026-Q1,0.0,1.4402,1.4402,1.4402,2.0741,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,10,15,2025-Q3,3,18,2026-Q2,4.2125,1.4394,-2.7731,2.7731,7.6898,65.83,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,15,2025-Q3,4,19,2026-Q3,2.5611,1.4395,-1.1216,1.1216,1.2581,43.8,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,16,2025-Q4,1,17,2026-Q1,0.0,2.6044,2.6044,2.6044,6.7829,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,10,16,2025-Q4,2,18,2026-Q2,4.2125,2.6044,-1.6081,1.6081,2.586,38.17,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,16,2025-Q4,3,19,2026-Q3,2.5611,2.6044,0.0433,0.0433,0.0019,1.69,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,16,2025-Q4,1,17,2026-Q1,0.0,0.9907,0.9907,0.9907,0.9814,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,10,16,2025-Q4,2,18,2026-Q2,4.2125,0.9907,-3.2219,3.2219,10.3803,76.48,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,16,2025-Q4,3,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,16,2025-Q4,1,17,2026-Q1,0.0,1.5634,1.5634,1.5634,2.4442,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,10,16,2025-Q4,2,18,2026-Q2,4.2125,1.5702,-2.6423,2.6423,6.9819,62.73,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,16,2025-Q4,3,19,2026-Q3,2.5611,1.5701,-0.991,0.991,0.982,38.69,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,17,2026-Q1,1,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,100.0,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,17,2026-Q1,2,19,2026-Q3,2.5611,0.0,-2.5611,2.5611,6.5592,100.0,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,17,2026-Q1,1,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,17,2026-Q1,2,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,17,2026-Q1,1,18,2026-Q2,4.2125,1.419,-2.7935,2.7935,7.8038,66.32,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,17,2026-Q1,2,19,2026-Q3,2.5611,1.4116,-1.1495,1.1495,1.3214,44.88,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,10,18,2026-Q2,1,19,2026-Q3,2.5611,4.2125,1.6514,1.6514,2.7271,64.48,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,10,18,2026-Q2,1,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,10,18,2026-Q2,1,19,2026-Q3,2.5611,1.5568,-1.0043,1.0043,1.0087,39.21,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,12,2024-Q4,1,13,2025-Q1,0.6672,0.2319,-0.4353,0.4353,0.1895,65.24,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,12,2024-Q4,2,14,2025-Q2,5.6176,0.2319,-5.3857,5.3857,29.0058,95.87,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,12,2024-Q4,3,15,2025-Q3,18.1461,0.2319,-17.9142,17.9142,320.9186,98.72,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,12,2024-Q4,4,16,2025-Q4,2.6044,0.2319,-2.3725,2.3725,5.6288,91.1,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,12,2024-Q4,5,17,2026-Q1,0.0,0.2319,0.2319,0.2319,0.0538,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,12,12,2024-Q4,1,13,2025-Q1,0.6672,0.7766,0.1094,0.1094,0.012,16.4,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,12,2024-Q4,2,14,2025-Q2,5.6176,0.7766,-4.841,4.841,23.4353,86.18,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,12,2024-Q4,3,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,12,2024-Q4,4,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,12,2024-Q4,5,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,12,12,2024-Q4,1,13,2025-Q1,0.6672,1.176,0.5088,0.5088,0.2589,76.27,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,12,2024-Q4,2,14,2025-Q2,5.6176,1.1715,-4.4461,4.4461,19.7676,79.15,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,12,2024-Q4,3,15,2025-Q3,18.1461,1.1715,-16.9746,16.9746,288.1357,93.54,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,12,2024-Q4,4,16,2025-Q4,2.6044,1.1715,-1.4329,1.4329,2.0531,55.02,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,12,2024-Q4,5,17,2026-Q1,0.0,1.1715,1.1715,1.1715,1.3725,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,12,13,2025-Q1,1,14,2025-Q2,5.6176,0.6672,-4.9504,4.9504,24.5065,88.12,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,13,2025-Q1,2,15,2025-Q3,18.1461,0.6672,-17.4789,17.4789,305.5119,96.32,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,13,2025-Q1,3,16,2025-Q4,2.6044,0.6672,-1.9372,1.9372,3.7527,74.38,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,13,2025-Q1,4,17,2026-Q1,0.0,0.6672,0.6672,0.6672,0.4452,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,12,13,2025-Q1,5,18,2026-Q2,4.2125,0.6672,-3.5453,3.5453,12.5692,84.16,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,13,2025-Q1,1,14,2025-Q2,5.6176,0.7753,-4.8423,4.8423,23.4479,86.2,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,13,2025-Q1,2,15,2025-Q3,18.1461,0.7753,-17.3708,17.3708,301.7447,95.73,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,13,2025-Q1,3,16,2025-Q4,2.6044,0.7753,-1.8291,1.8291,3.3456,70.23,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,13,2025-Q1,4,17,2026-Q1,0.0,0.7753,0.7753,0.7753,0.6011,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,12,13,2025-Q1,5,18,2026-Q2,4.2125,0.7753,-3.4372,3.4372,11.8143,81.6,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,13,2025-Q1,1,14,2025-Q2,5.6176,1.1089,-4.5087,4.5087,20.3283,80.26,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,13,2025-Q1,2,15,2025-Q3,18.1461,1.107,-17.0391,17.0391,290.3299,93.9,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,13,2025-Q1,3,16,2025-Q4,2.6044,1.107,-1.4974,1.4974,2.2421,57.49,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,13,2025-Q1,4,17,2026-Q1,0.0,1.107,1.107,1.107,1.2255,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,12,13,2025-Q1,5,18,2026-Q2,4.2125,1.107,-3.1055,3.1055,9.6439,73.72,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,14,2025-Q2,1,15,2025-Q3,18.1461,5.6176,-12.5285,12.5285,156.9633,69.04,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,14,2025-Q2,2,16,2025-Q4,2.6044,5.6176,3.0132,3.0132,9.0794,115.7,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,14,2025-Q2,3,17,2026-Q1,0.0,5.6176,5.6176,5.6176,31.5574,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,12,14,2025-Q2,4,18,2026-Q2,4.2125,5.6176,1.4051,1.4051,1.9743,33.36,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,14,2025-Q2,5,19,2026-Q3,2.5611,5.6176,3.0565,3.0565,9.3422,119.34,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,14,2025-Q2,1,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,14,2025-Q2,2,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,14,2025-Q2,3,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,12,14,2025-Q2,4,18,2026-Q2,4.2125,0.7766,-3.4359,3.4359,11.8054,81.56,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,14,2025-Q2,5,19,2026-Q3,2.5611,0.7766,-1.7845,1.7845,3.1844,69.68,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,14,2025-Q2,1,15,2025-Q3,18.1461,1.2522,-16.8939,16.8939,285.4038,93.1,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,14,2025-Q2,2,16,2025-Q4,2.6044,1.2769,-1.3275,1.3275,1.7622,50.97,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,14,2025-Q2,3,17,2026-Q1,0.0,1.2768,1.2768,1.2768,1.6302,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,12,14,2025-Q2,4,18,2026-Q2,4.2125,1.2768,-2.9357,2.9357,8.6184,69.69,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,14,2025-Q2,5,19,2026-Q3,2.5611,1.2768,-1.2843,1.2843,1.6495,50.15,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,15,2025-Q3,1,16,2025-Q4,2.6044,18.1461,15.5417,15.5417,241.5444,596.75,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,15,2025-Q3,2,17,2026-Q1,0.0,18.1461,18.1461,18.1461,329.2809,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,12,15,2025-Q3,3,18,2026-Q2,4.2125,18.1461,13.9336,13.9336,194.1452,330.77,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,15,2025-Q3,4,19,2026-Q3,2.5611,18.1461,15.585,15.585,242.8922,608.53,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,15,2025-Q3,1,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,15,2025-Q3,2,17,2026-Q1,0.0,0.7779,0.7779,0.7779,0.6051,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,12,15,2025-Q3,3,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,15,2025-Q3,4,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,15,2025-Q3,1,16,2025-Q4,2.6044,1.3288,-1.2756,1.2756,1.6273,48.98,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,15,2025-Q3,2,17,2026-Q1,0.0,1.4402,1.4402,1.4402,2.0741,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,12,15,2025-Q3,3,18,2026-Q2,4.2125,1.4394,-2.7731,2.7731,7.6898,65.83,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,15,2025-Q3,4,19,2026-Q3,2.5611,1.4395,-1.1216,1.1216,1.2581,43.8,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,16,2025-Q4,1,17,2026-Q1,0.0,2.6044,2.6044,2.6044,6.7829,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Naive_Persistence,12,16,2025-Q4,2,18,2026-Q2,4.2125,2.6044,-1.6081,1.6081,2.586,38.17,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,16,2025-Q4,3,19,2026-Q3,2.5611,2.6044,0.0433,0.0433,0.0019,1.69,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,16,2025-Q4,1,17,2026-Q1,0.0,0.9907,0.9907,0.9907,0.9814,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Historical_Median,12,16,2025-Q4,2,18,2026-Q2,4.2125,0.9907,-3.2219,3.2219,10.3803,76.48,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,16,2025-Q4,3,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,16,2025-Q4,1,17,2026-Q1,0.0,1.5634,1.5634,1.5634,2.4442,,False,False,Scenario B: 2026-Q1 unverified zero excluded from evaluation target.
+Scenario_B,Huber_Robust_AR1,12,16,2025-Q4,2,18,2026-Q2,4.2125,1.5702,-2.6423,2.6423,6.9819,62.73,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,16,2025-Q4,3,19,2026-Q3,2.5611,1.5701,-0.991,0.991,0.982,38.69,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,17,2026-Q1,1,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,100.0,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,17,2026-Q1,2,19,2026-Q3,2.5611,0.0,-2.5611,2.5611,6.5592,100.0,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,17,2026-Q1,1,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,17,2026-Q1,2,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,17,2026-Q1,1,18,2026-Q2,4.2125,1.419,-2.7935,2.7935,7.8038,66.32,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,17,2026-Q1,2,19,2026-Q3,2.5611,1.4116,-1.1495,1.1495,1.3214,44.88,True,True,None (eligible evaluation target)
+Scenario_B,Naive_Persistence,12,18,2026-Q2,1,19,2026-Q3,2.5611,4.2125,1.6514,1.6514,2.7271,64.48,True,True,None (eligible evaluation target)
+Scenario_B,Historical_Median,12,18,2026-Q2,1,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B,Huber_Robust_AR1,12,18,2026-Q2,1,19,2026-Q3,2.5611,1.5568,-1.0043,1.0043,1.0087,39.21,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,8,2023-Q4,1,9,2024-Q1,0.5113,0.7779,0.2666,0.2666,0.0711,52.14,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,8,2023-Q4,2,10,2024-Q2,1.2034,0.7779,-0.4255,0.4255,0.1811,35.36,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,8,2023-Q4,3,11,2024-Q3,0.4676,0.7779,0.3103,0.3103,0.0963,66.36,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,8,2023-Q4,4,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,8,2023-Q4,5,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,8,2023-Q4,1,9,2024-Q1,0.5113,2.0743,1.563,1.563,2.4428,305.68,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,8,2023-Q4,2,10,2024-Q2,1.2034,2.0743,0.8709,0.8709,0.7584,72.37,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,8,2023-Q4,3,11,2024-Q3,0.4676,2.0743,1.6067,1.6067,2.5813,343.59,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,8,2023-Q4,4,12,2024-Q4,0.2319,2.0743,1.8424,1.8424,3.3943,794.46,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,8,2023-Q4,5,13,2025-Q1,0.6672,2.0743,1.4071,1.4071,1.9798,210.89,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,8,2023-Q4,1,9,2024-Q1,0.5113,2.1513,1.64,1.64,2.6897,320.76,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,8,2023-Q4,2,10,2024-Q2,1.2034,2.1338,0.9304,0.9304,0.8656,77.31,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,8,2023-Q4,3,11,2024-Q3,0.4676,2.134,1.6664,1.6664,2.7769,356.37,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,8,2023-Q4,4,12,2024-Q4,0.2319,2.134,1.9021,1.9021,3.618,820.22,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,8,2023-Q4,5,13,2025-Q1,0.6672,2.134,1.4668,1.4668,2.1515,219.84,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,9,2024-Q1,1,10,2024-Q2,1.2034,0.5113,-0.6921,0.6921,0.479,57.51,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,9,2024-Q1,2,11,2024-Q3,0.4676,0.5113,0.0437,0.0437,0.0019,9.35,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,9,2024-Q1,3,12,2024-Q4,0.2319,0.5113,0.2794,0.2794,0.0781,120.48,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,9,2024-Q1,4,13,2025-Q1,0.6672,0.5113,-0.1559,0.1559,0.0243,23.37,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,9,2024-Q1,5,14,2025-Q2,5.6176,0.5113,-5.1063,5.1063,26.0743,90.9,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,9,2024-Q1,1,10,2024-Q2,1.2034,0.7779,-0.4255,0.4255,0.1811,35.36,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,9,2024-Q1,2,11,2024-Q3,0.4676,0.7779,0.3103,0.3103,0.0963,66.36,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,9,2024-Q1,3,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,9,2024-Q1,4,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,9,2024-Q1,5,14,2025-Q2,5.6176,0.7779,-4.8397,4.8397,23.4227,86.15,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,9,2024-Q1,1,10,2024-Q2,1.2034,1.6188,0.4154,0.4154,0.1726,34.52,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,9,2024-Q1,2,11,2024-Q3,0.4676,1.6095,1.1419,1.1419,1.3039,244.2,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,9,2024-Q1,3,12,2024-Q4,0.2319,1.6096,1.3777,1.3777,1.898,594.08,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,9,2024-Q1,4,13,2025-Q1,0.6672,1.6096,0.9424,0.9424,0.888,141.24,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,9,2024-Q1,5,14,2025-Q2,5.6176,1.6096,-4.008,4.008,16.0644,71.35,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,10,2024-Q2,1,11,2024-Q3,0.4676,1.2034,0.7358,0.7358,0.5414,157.36,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,10,2024-Q2,2,12,2024-Q4,0.2319,1.2034,0.9715,0.9715,0.9438,418.93,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,10,2024-Q2,3,13,2025-Q1,0.6672,1.2034,0.5362,0.5362,0.2875,80.37,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,10,2024-Q2,4,14,2025-Q2,5.6176,1.2034,-4.4142,4.4142,19.4852,78.58,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,10,2024-Q2,5,15,2025-Q3,18.1461,1.2034,-16.9427,16.9427,287.0551,93.37,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,10,2024-Q2,1,11,2024-Q3,0.4676,0.9907,0.5231,0.5231,0.2736,111.86,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,10,2024-Q2,2,12,2024-Q4,0.2319,0.9907,0.7588,0.7588,0.5757,327.19,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,10,2024-Q2,3,13,2025-Q1,0.6672,0.9907,0.3235,0.3235,0.1046,48.48,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,10,2024-Q2,4,14,2025-Q2,5.6176,0.9907,-4.627,4.627,21.4087,82.37,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,10,2024-Q2,5,15,2025-Q3,18.1461,0.9907,-17.1555,17.1555,294.3095,94.54,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,10,2024-Q2,1,11,2024-Q3,0.4676,1.5092,1.0416,1.0416,1.0849,222.76,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,10,2024-Q2,2,12,2024-Q4,0.2319,1.5069,1.275,1.275,1.6256,549.8,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,10,2024-Q2,3,13,2025-Q1,0.6672,1.5069,0.8397,0.8397,0.7051,125.85,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,10,2024-Q2,4,14,2025-Q2,5.6176,1.5069,-4.1107,4.1107,16.8978,73.18,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,10,2024-Q2,5,15,2025-Q3,18.1461,1.5069,-16.6392,16.6392,276.8628,91.7,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,11,2024-Q3,1,12,2024-Q4,0.2319,0.4676,0.2357,0.2357,0.0556,101.64,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,11,2024-Q3,2,13,2025-Q1,0.6672,0.4676,-0.1996,0.1996,0.0398,29.92,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,11,2024-Q3,3,14,2025-Q2,5.6176,0.4676,-5.15,5.15,26.5225,91.68,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,11,2024-Q3,4,15,2025-Q3,18.1461,0.4676,-17.6785,17.6785,312.5294,97.42,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,11,2024-Q3,5,16,2025-Q4,2.6044,0.4676,-2.1368,2.1368,4.5659,82.05,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,11,2024-Q3,1,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,11,2024-Q3,2,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,11,2024-Q3,3,14,2025-Q2,5.6176,0.7779,-4.8397,4.8397,23.4227,86.15,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,11,2024-Q3,4,15,2025-Q3,18.1461,0.7779,-17.3682,17.3682,301.6544,95.71,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,11,2024-Q3,5,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,11,2024-Q3,1,12,2024-Q4,0.2319,1.3369,1.105,1.105,1.2211,476.51,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,11,2024-Q3,2,13,2025-Q1,0.6672,1.3316,0.6644,0.6644,0.4414,99.58,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,11,2024-Q3,3,14,2025-Q2,5.6176,1.3316,-4.286,4.286,18.3696,76.3,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,11,2024-Q3,4,15,2025-Q3,18.1461,1.3316,-16.8145,16.8145,282.7267,92.66,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,11,2024-Q3,5,16,2025-Q4,2.6044,1.3316,-1.2728,1.2728,1.62,48.87,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,12,2024-Q4,1,13,2025-Q1,0.6672,0.2319,-0.4353,0.4353,0.1895,65.24,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,12,2024-Q4,2,14,2025-Q2,5.6176,0.2319,-5.3857,5.3857,29.0058,95.87,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,12,2024-Q4,3,15,2025-Q3,18.1461,0.2319,-17.9142,17.9142,320.9186,98.72,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,12,2024-Q4,4,16,2025-Q4,2.6044,0.2319,-2.3725,2.3725,5.6288,91.1,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,12,2024-Q4,5,17,2026-Q1,0.0,0.2319,0.2319,0.2319,0.0538,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,8,12,2024-Q4,1,13,2025-Q1,0.6672,0.7766,0.1094,0.1094,0.012,16.4,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,12,2024-Q4,2,14,2025-Q2,5.6176,0.7766,-4.841,4.841,23.4353,86.18,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,12,2024-Q4,3,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,12,2024-Q4,4,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,12,2024-Q4,5,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,8,12,2024-Q4,1,13,2025-Q1,0.6672,1.176,0.5088,0.5088,0.2589,76.27,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,12,2024-Q4,2,14,2025-Q2,5.6176,1.1715,-4.4461,4.4461,19.7676,79.15,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,12,2024-Q4,3,15,2025-Q3,18.1461,1.1715,-16.9746,16.9746,288.1357,93.54,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,12,2024-Q4,4,16,2025-Q4,2.6044,1.1715,-1.4329,1.4329,2.0531,55.02,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,12,2024-Q4,5,17,2026-Q1,0.0,1.1715,1.1715,1.1715,1.3725,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,8,13,2025-Q1,1,14,2025-Q2,5.6176,0.6672,-4.9504,4.9504,24.5065,88.12,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,13,2025-Q1,2,15,2025-Q3,18.1461,0.6672,-17.4789,17.4789,305.5119,96.32,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,13,2025-Q1,3,16,2025-Q4,2.6044,0.6672,-1.9372,1.9372,3.7527,74.38,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,13,2025-Q1,4,17,2026-Q1,0.0,0.6672,0.6672,0.6672,0.4452,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,8,13,2025-Q1,5,18,2026-Q2,4.2125,0.6672,-3.5453,3.5453,12.5692,84.16,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,13,2025-Q1,1,14,2025-Q2,5.6176,0.7753,-4.8423,4.8423,23.4479,86.2,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,13,2025-Q1,2,15,2025-Q3,18.1461,0.7753,-17.3708,17.3708,301.7447,95.73,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,13,2025-Q1,3,16,2025-Q4,2.6044,0.7753,-1.8291,1.8291,3.3456,70.23,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,13,2025-Q1,4,17,2026-Q1,0.0,0.7753,0.7753,0.7753,0.6011,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,8,13,2025-Q1,5,18,2026-Q2,4.2125,0.7753,-3.4372,3.4372,11.8143,81.6,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,13,2025-Q1,1,14,2025-Q2,5.6176,1.1089,-4.5087,4.5087,20.3283,80.26,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,13,2025-Q1,2,15,2025-Q3,18.1461,1.107,-17.0391,17.0391,290.3299,93.9,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,13,2025-Q1,3,16,2025-Q4,2.6044,1.107,-1.4974,1.4974,2.2421,57.49,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,13,2025-Q1,4,17,2026-Q1,0.0,1.107,1.107,1.107,1.2255,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,8,13,2025-Q1,5,18,2026-Q2,4.2125,1.107,-3.1055,3.1055,9.6439,73.72,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,14,2025-Q2,1,15,2025-Q3,18.1461,5.6176,-12.5285,12.5285,156.9633,69.04,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,14,2025-Q2,2,16,2025-Q4,2.6044,5.6176,3.0132,3.0132,9.0794,115.7,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,14,2025-Q2,3,17,2026-Q1,0.0,5.6176,5.6176,5.6176,31.5574,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,8,14,2025-Q2,4,18,2026-Q2,4.2125,5.6176,1.4051,1.4051,1.9743,33.36,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,14,2025-Q2,5,19,2026-Q3,2.5611,5.6176,3.0565,3.0565,9.3422,119.34,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,14,2025-Q2,1,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,14,2025-Q2,2,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,14,2025-Q2,3,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,8,14,2025-Q2,4,18,2026-Q2,4.2125,0.7766,-3.4359,3.4359,11.8054,81.56,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,14,2025-Q2,5,19,2026-Q3,2.5611,0.7766,-1.7845,1.7845,3.1844,69.68,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,14,2025-Q2,1,15,2025-Q3,18.1461,1.2522,-16.8939,16.8939,285.4038,93.1,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,14,2025-Q2,2,16,2025-Q4,2.6044,1.2769,-1.3275,1.3275,1.7622,50.97,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,14,2025-Q2,3,17,2026-Q1,0.0,1.2768,1.2768,1.2768,1.6302,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,8,14,2025-Q2,4,18,2026-Q2,4.2125,1.2768,-2.9357,2.9357,8.6184,69.69,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,14,2025-Q2,5,19,2026-Q3,2.5611,1.2768,-1.2843,1.2843,1.6495,50.15,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,15,2025-Q3,1,16,2025-Q4,2.6044,18.1461,15.5417,15.5417,241.5444,596.75,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,15,2025-Q3,2,17,2026-Q1,0.0,18.1461,18.1461,18.1461,329.2809,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,8,15,2025-Q3,3,18,2026-Q2,4.2125,18.1461,13.9336,13.9336,194.1452,330.77,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,15,2025-Q3,4,19,2026-Q3,2.5611,18.1461,15.585,15.585,242.8922,608.53,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,15,2025-Q3,1,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,15,2025-Q3,2,17,2026-Q1,0.0,0.7779,0.7779,0.7779,0.6051,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,8,15,2025-Q3,3,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,15,2025-Q3,4,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,15,2025-Q3,1,16,2025-Q4,2.6044,1.3288,-1.2756,1.2756,1.6273,48.98,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,15,2025-Q3,2,17,2026-Q1,0.0,1.4402,1.4402,1.4402,2.0741,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,8,15,2025-Q3,3,18,2026-Q2,4.2125,1.4394,-2.7731,2.7731,7.6898,65.83,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,15,2025-Q3,4,19,2026-Q3,2.5611,1.4395,-1.1216,1.1216,1.2581,43.8,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,16,2025-Q4,1,17,2026-Q1,0.0,2.6044,2.6044,2.6044,6.7829,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,8,16,2025-Q4,2,18,2026-Q2,4.2125,2.6044,-1.6081,1.6081,2.586,38.17,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,16,2025-Q4,3,19,2026-Q3,2.5611,2.6044,0.0433,0.0433,0.0019,1.69,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,16,2025-Q4,1,17,2026-Q1,0.0,0.9907,0.9907,0.9907,0.9814,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,8,16,2025-Q4,2,18,2026-Q2,4.2125,0.9907,-3.2219,3.2219,10.3803,76.48,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,16,2025-Q4,3,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,16,2025-Q4,1,17,2026-Q1,0.0,1.5634,1.5634,1.5634,2.4442,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,8,16,2025-Q4,2,18,2026-Q2,4.2125,1.5702,-2.6423,2.6423,6.9819,62.73,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,16,2025-Q4,3,19,2026-Q3,2.5611,1.5701,-0.991,0.991,0.982,38.69,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,8,17,2026-Q1,1,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,100.0,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Naive_Persistence,8,17,2026-Q1,2,19,2026-Q3,2.5611,0.0,-2.5611,2.5611,6.5592,100.0,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Historical_Median,8,17,2026-Q1,1,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Historical_Median,8,17,2026-Q1,2,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Huber_Robust_AR1,8,17,2026-Q1,1,18,2026-Q2,4.2125,1.419,-2.7935,2.7935,7.8038,66.32,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Huber_Robust_AR1,8,17,2026-Q1,2,19,2026-Q3,2.5611,1.4116,-1.1495,1.1495,1.3214,44.88,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Naive_Persistence,8,18,2026-Q2,1,19,2026-Q3,2.5611,4.2125,1.6514,1.6514,2.7271,64.48,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,8,18,2026-Q2,1,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,8,18,2026-Q2,1,19,2026-Q3,2.5611,1.5568,-1.0043,1.0043,1.0087,39.21,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,10,2024-Q2,1,11,2024-Q3,0.4676,1.2034,0.7358,0.7358,0.5414,157.36,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,10,2024-Q2,2,12,2024-Q4,0.2319,1.2034,0.9715,0.9715,0.9438,418.93,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,10,2024-Q2,3,13,2025-Q1,0.6672,1.2034,0.5362,0.5362,0.2875,80.37,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,10,2024-Q2,4,14,2025-Q2,5.6176,1.2034,-4.4142,4.4142,19.4852,78.58,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,10,2024-Q2,5,15,2025-Q3,18.1461,1.2034,-16.9427,16.9427,287.0551,93.37,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,10,2024-Q2,1,11,2024-Q3,0.4676,0.9907,0.5231,0.5231,0.2736,111.86,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,10,2024-Q2,2,12,2024-Q4,0.2319,0.9907,0.7588,0.7588,0.5757,327.19,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,10,2024-Q2,3,13,2025-Q1,0.6672,0.9907,0.3235,0.3235,0.1046,48.48,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,10,2024-Q2,4,14,2025-Q2,5.6176,0.9907,-4.627,4.627,21.4087,82.37,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,10,2024-Q2,5,15,2025-Q3,18.1461,0.9907,-17.1555,17.1555,294.3095,94.54,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,10,2024-Q2,1,11,2024-Q3,0.4676,1.5092,1.0416,1.0416,1.0849,222.76,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,10,2024-Q2,2,12,2024-Q4,0.2319,1.5069,1.275,1.275,1.6256,549.8,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,10,2024-Q2,3,13,2025-Q1,0.6672,1.5069,0.8397,0.8397,0.7051,125.85,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,10,2024-Q2,4,14,2025-Q2,5.6176,1.5069,-4.1107,4.1107,16.8978,73.18,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,10,2024-Q2,5,15,2025-Q3,18.1461,1.5069,-16.6392,16.6392,276.8628,91.7,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,11,2024-Q3,1,12,2024-Q4,0.2319,0.4676,0.2357,0.2357,0.0556,101.64,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,11,2024-Q3,2,13,2025-Q1,0.6672,0.4676,-0.1996,0.1996,0.0398,29.92,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,11,2024-Q3,3,14,2025-Q2,5.6176,0.4676,-5.15,5.15,26.5225,91.68,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,11,2024-Q3,4,15,2025-Q3,18.1461,0.4676,-17.6785,17.6785,312.5294,97.42,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,11,2024-Q3,5,16,2025-Q4,2.6044,0.4676,-2.1368,2.1368,4.5659,82.05,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,11,2024-Q3,1,12,2024-Q4,0.2319,0.7779,0.546,0.546,0.2981,235.45,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,11,2024-Q3,2,13,2025-Q1,0.6672,0.7779,0.1107,0.1107,0.0123,16.59,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,11,2024-Q3,3,14,2025-Q2,5.6176,0.7779,-4.8397,4.8397,23.4227,86.15,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,11,2024-Q3,4,15,2025-Q3,18.1461,0.7779,-17.3682,17.3682,301.6544,95.71,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,11,2024-Q3,5,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,11,2024-Q3,1,12,2024-Q4,0.2319,1.3369,1.105,1.105,1.2211,476.51,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,11,2024-Q3,2,13,2025-Q1,0.6672,1.3316,0.6644,0.6644,0.4414,99.58,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,11,2024-Q3,3,14,2025-Q2,5.6176,1.3316,-4.286,4.286,18.3696,76.3,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,11,2024-Q3,4,15,2025-Q3,18.1461,1.3316,-16.8145,16.8145,282.7267,92.66,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,11,2024-Q3,5,16,2025-Q4,2.6044,1.3316,-1.2728,1.2728,1.62,48.87,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,12,2024-Q4,1,13,2025-Q1,0.6672,0.2319,-0.4353,0.4353,0.1895,65.24,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,12,2024-Q4,2,14,2025-Q2,5.6176,0.2319,-5.3857,5.3857,29.0058,95.87,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,12,2024-Q4,3,15,2025-Q3,18.1461,0.2319,-17.9142,17.9142,320.9186,98.72,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,12,2024-Q4,4,16,2025-Q4,2.6044,0.2319,-2.3725,2.3725,5.6288,91.1,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,12,2024-Q4,5,17,2026-Q1,0.0,0.2319,0.2319,0.2319,0.0538,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,10,12,2024-Q4,1,13,2025-Q1,0.6672,0.7766,0.1094,0.1094,0.012,16.4,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,12,2024-Q4,2,14,2025-Q2,5.6176,0.7766,-4.841,4.841,23.4353,86.18,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,12,2024-Q4,3,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,12,2024-Q4,4,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,12,2024-Q4,5,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,10,12,2024-Q4,1,13,2025-Q1,0.6672,1.176,0.5088,0.5088,0.2589,76.27,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,12,2024-Q4,2,14,2025-Q2,5.6176,1.1715,-4.4461,4.4461,19.7676,79.15,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,12,2024-Q4,3,15,2025-Q3,18.1461,1.1715,-16.9746,16.9746,288.1357,93.54,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,12,2024-Q4,4,16,2025-Q4,2.6044,1.1715,-1.4329,1.4329,2.0531,55.02,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,12,2024-Q4,5,17,2026-Q1,0.0,1.1715,1.1715,1.1715,1.3725,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,10,13,2025-Q1,1,14,2025-Q2,5.6176,0.6672,-4.9504,4.9504,24.5065,88.12,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,13,2025-Q1,2,15,2025-Q3,18.1461,0.6672,-17.4789,17.4789,305.5119,96.32,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,13,2025-Q1,3,16,2025-Q4,2.6044,0.6672,-1.9372,1.9372,3.7527,74.38,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,13,2025-Q1,4,17,2026-Q1,0.0,0.6672,0.6672,0.6672,0.4452,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,10,13,2025-Q1,5,18,2026-Q2,4.2125,0.6672,-3.5453,3.5453,12.5692,84.16,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,13,2025-Q1,1,14,2025-Q2,5.6176,0.7753,-4.8423,4.8423,23.4479,86.2,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,13,2025-Q1,2,15,2025-Q3,18.1461,0.7753,-17.3708,17.3708,301.7447,95.73,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,13,2025-Q1,3,16,2025-Q4,2.6044,0.7753,-1.8291,1.8291,3.3456,70.23,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,13,2025-Q1,4,17,2026-Q1,0.0,0.7753,0.7753,0.7753,0.6011,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,10,13,2025-Q1,5,18,2026-Q2,4.2125,0.7753,-3.4372,3.4372,11.8143,81.6,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,13,2025-Q1,1,14,2025-Q2,5.6176,1.1089,-4.5087,4.5087,20.3283,80.26,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,13,2025-Q1,2,15,2025-Q3,18.1461,1.107,-17.0391,17.0391,290.3299,93.9,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,13,2025-Q1,3,16,2025-Q4,2.6044,1.107,-1.4974,1.4974,2.2421,57.49,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,13,2025-Q1,4,17,2026-Q1,0.0,1.107,1.107,1.107,1.2255,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,10,13,2025-Q1,5,18,2026-Q2,4.2125,1.107,-3.1055,3.1055,9.6439,73.72,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,14,2025-Q2,1,15,2025-Q3,18.1461,5.6176,-12.5285,12.5285,156.9633,69.04,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,14,2025-Q2,2,16,2025-Q4,2.6044,5.6176,3.0132,3.0132,9.0794,115.7,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,14,2025-Q2,3,17,2026-Q1,0.0,5.6176,5.6176,5.6176,31.5574,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,10,14,2025-Q2,4,18,2026-Q2,4.2125,5.6176,1.4051,1.4051,1.9743,33.36,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,14,2025-Q2,5,19,2026-Q3,2.5611,5.6176,3.0565,3.0565,9.3422,119.34,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,14,2025-Q2,1,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,14,2025-Q2,2,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,14,2025-Q2,3,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,10,14,2025-Q2,4,18,2026-Q2,4.2125,0.7766,-3.4359,3.4359,11.8054,81.56,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,14,2025-Q2,5,19,2026-Q3,2.5611,0.7766,-1.7845,1.7845,3.1844,69.68,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,14,2025-Q2,1,15,2025-Q3,18.1461,1.2522,-16.8939,16.8939,285.4038,93.1,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,14,2025-Q2,2,16,2025-Q4,2.6044,1.2769,-1.3275,1.3275,1.7622,50.97,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,14,2025-Q2,3,17,2026-Q1,0.0,1.2768,1.2768,1.2768,1.6302,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,10,14,2025-Q2,4,18,2026-Q2,4.2125,1.2768,-2.9357,2.9357,8.6184,69.69,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,14,2025-Q2,5,19,2026-Q3,2.5611,1.2768,-1.2843,1.2843,1.6495,50.15,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,15,2025-Q3,1,16,2025-Q4,2.6044,18.1461,15.5417,15.5417,241.5444,596.75,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,15,2025-Q3,2,17,2026-Q1,0.0,18.1461,18.1461,18.1461,329.2809,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,10,15,2025-Q3,3,18,2026-Q2,4.2125,18.1461,13.9336,13.9336,194.1452,330.77,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,15,2025-Q3,4,19,2026-Q3,2.5611,18.1461,15.585,15.585,242.8922,608.53,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,15,2025-Q3,1,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,15,2025-Q3,2,17,2026-Q1,0.0,0.7779,0.7779,0.7779,0.6051,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,10,15,2025-Q3,3,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,15,2025-Q3,4,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,15,2025-Q3,1,16,2025-Q4,2.6044,1.3288,-1.2756,1.2756,1.6273,48.98,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,15,2025-Q3,2,17,2026-Q1,0.0,1.4402,1.4402,1.4402,2.0741,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,10,15,2025-Q3,3,18,2026-Q2,4.2125,1.4394,-2.7731,2.7731,7.6898,65.83,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,15,2025-Q3,4,19,2026-Q3,2.5611,1.4395,-1.1216,1.1216,1.2581,43.8,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,16,2025-Q4,1,17,2026-Q1,0.0,2.6044,2.6044,2.6044,6.7829,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,10,16,2025-Q4,2,18,2026-Q2,4.2125,2.6044,-1.6081,1.6081,2.586,38.17,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,16,2025-Q4,3,19,2026-Q3,2.5611,2.6044,0.0433,0.0433,0.0019,1.69,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,16,2025-Q4,1,17,2026-Q1,0.0,0.9907,0.9907,0.9907,0.9814,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,10,16,2025-Q4,2,18,2026-Q2,4.2125,0.9907,-3.2219,3.2219,10.3803,76.48,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,16,2025-Q4,3,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,16,2025-Q4,1,17,2026-Q1,0.0,1.5634,1.5634,1.5634,2.4442,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,10,16,2025-Q4,2,18,2026-Q2,4.2125,1.5702,-2.6423,2.6423,6.9819,62.73,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,16,2025-Q4,3,19,2026-Q3,2.5611,1.5701,-0.991,0.991,0.982,38.69,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,10,17,2026-Q1,1,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,100.0,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Naive_Persistence,10,17,2026-Q1,2,19,2026-Q3,2.5611,0.0,-2.5611,2.5611,6.5592,100.0,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Historical_Median,10,17,2026-Q1,1,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Historical_Median,10,17,2026-Q1,2,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Huber_Robust_AR1,10,17,2026-Q1,1,18,2026-Q2,4.2125,1.419,-2.7935,2.7935,7.8038,66.32,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Huber_Robust_AR1,10,17,2026-Q1,2,19,2026-Q3,2.5611,1.4116,-1.1495,1.1495,1.3214,44.88,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Naive_Persistence,10,18,2026-Q2,1,19,2026-Q3,2.5611,4.2125,1.6514,1.6514,2.7271,64.48,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,10,18,2026-Q2,1,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,10,18,2026-Q2,1,19,2026-Q3,2.5611,1.5568,-1.0043,1.0043,1.0087,39.21,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,12,2024-Q4,1,13,2025-Q1,0.6672,0.2319,-0.4353,0.4353,0.1895,65.24,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,12,2024-Q4,2,14,2025-Q2,5.6176,0.2319,-5.3857,5.3857,29.0058,95.87,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,12,2024-Q4,3,15,2025-Q3,18.1461,0.2319,-17.9142,17.9142,320.9186,98.72,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,12,2024-Q4,4,16,2025-Q4,2.6044,0.2319,-2.3725,2.3725,5.6288,91.1,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,12,2024-Q4,5,17,2026-Q1,0.0,0.2319,0.2319,0.2319,0.0538,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,12,12,2024-Q4,1,13,2025-Q1,0.6672,0.7766,0.1094,0.1094,0.012,16.4,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,12,2024-Q4,2,14,2025-Q2,5.6176,0.7766,-4.841,4.841,23.4353,86.18,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,12,2024-Q4,3,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,12,2024-Q4,4,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,12,2024-Q4,5,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,12,12,2024-Q4,1,13,2025-Q1,0.6672,1.176,0.5088,0.5088,0.2589,76.27,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,12,2024-Q4,2,14,2025-Q2,5.6176,1.1715,-4.4461,4.4461,19.7676,79.15,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,12,2024-Q4,3,15,2025-Q3,18.1461,1.1715,-16.9746,16.9746,288.1357,93.54,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,12,2024-Q4,4,16,2025-Q4,2.6044,1.1715,-1.4329,1.4329,2.0531,55.02,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,12,2024-Q4,5,17,2026-Q1,0.0,1.1715,1.1715,1.1715,1.3725,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,12,13,2025-Q1,1,14,2025-Q2,5.6176,0.6672,-4.9504,4.9504,24.5065,88.12,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,13,2025-Q1,2,15,2025-Q3,18.1461,0.6672,-17.4789,17.4789,305.5119,96.32,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,13,2025-Q1,3,16,2025-Q4,2.6044,0.6672,-1.9372,1.9372,3.7527,74.38,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,13,2025-Q1,4,17,2026-Q1,0.0,0.6672,0.6672,0.6672,0.4452,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,12,13,2025-Q1,5,18,2026-Q2,4.2125,0.6672,-3.5453,3.5453,12.5692,84.16,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,13,2025-Q1,1,14,2025-Q2,5.6176,0.7753,-4.8423,4.8423,23.4479,86.2,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,13,2025-Q1,2,15,2025-Q3,18.1461,0.7753,-17.3708,17.3708,301.7447,95.73,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,13,2025-Q1,3,16,2025-Q4,2.6044,0.7753,-1.8291,1.8291,3.3456,70.23,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,13,2025-Q1,4,17,2026-Q1,0.0,0.7753,0.7753,0.7753,0.6011,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,12,13,2025-Q1,5,18,2026-Q2,4.2125,0.7753,-3.4372,3.4372,11.8143,81.6,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,13,2025-Q1,1,14,2025-Q2,5.6176,1.1089,-4.5087,4.5087,20.3283,80.26,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,13,2025-Q1,2,15,2025-Q3,18.1461,1.107,-17.0391,17.0391,290.3299,93.9,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,13,2025-Q1,3,16,2025-Q4,2.6044,1.107,-1.4974,1.4974,2.2421,57.49,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,13,2025-Q1,4,17,2026-Q1,0.0,1.107,1.107,1.107,1.2255,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,12,13,2025-Q1,5,18,2026-Q2,4.2125,1.107,-3.1055,3.1055,9.6439,73.72,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,14,2025-Q2,1,15,2025-Q3,18.1461,5.6176,-12.5285,12.5285,156.9633,69.04,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,14,2025-Q2,2,16,2025-Q4,2.6044,5.6176,3.0132,3.0132,9.0794,115.7,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,14,2025-Q2,3,17,2026-Q1,0.0,5.6176,5.6176,5.6176,31.5574,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,12,14,2025-Q2,4,18,2026-Q2,4.2125,5.6176,1.4051,1.4051,1.9743,33.36,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,14,2025-Q2,5,19,2026-Q3,2.5611,5.6176,3.0565,3.0565,9.3422,119.34,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,14,2025-Q2,1,15,2025-Q3,18.1461,0.7766,-17.3695,17.3695,301.6995,95.72,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,14,2025-Q2,2,16,2025-Q4,2.6044,0.7766,-1.8278,1.8278,3.3409,70.18,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,14,2025-Q2,3,17,2026-Q1,0.0,0.7766,0.7766,0.7766,0.6031,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,12,14,2025-Q2,4,18,2026-Q2,4.2125,0.7766,-3.4359,3.4359,11.8054,81.56,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,14,2025-Q2,5,19,2026-Q3,2.5611,0.7766,-1.7845,1.7845,3.1844,69.68,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,14,2025-Q2,1,15,2025-Q3,18.1461,1.2522,-16.8939,16.8939,285.4038,93.1,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,14,2025-Q2,2,16,2025-Q4,2.6044,1.2769,-1.3275,1.3275,1.7622,50.97,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,14,2025-Q2,3,17,2026-Q1,0.0,1.2768,1.2768,1.2768,1.6302,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,12,14,2025-Q2,4,18,2026-Q2,4.2125,1.2768,-2.9357,2.9357,8.6184,69.69,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,14,2025-Q2,5,19,2026-Q3,2.5611,1.2768,-1.2843,1.2843,1.6495,50.15,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,15,2025-Q3,1,16,2025-Q4,2.6044,18.1461,15.5417,15.5417,241.5444,596.75,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,15,2025-Q3,2,17,2026-Q1,0.0,18.1461,18.1461,18.1461,329.2809,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,12,15,2025-Q3,3,18,2026-Q2,4.2125,18.1461,13.9336,13.9336,194.1452,330.77,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,15,2025-Q3,4,19,2026-Q3,2.5611,18.1461,15.585,15.585,242.8922,608.53,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,15,2025-Q3,1,16,2025-Q4,2.6044,0.7779,-1.8265,1.8265,3.3361,70.13,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,15,2025-Q3,2,17,2026-Q1,0.0,0.7779,0.7779,0.7779,0.6051,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,12,15,2025-Q3,3,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,15,2025-Q3,4,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,15,2025-Q3,1,16,2025-Q4,2.6044,1.3288,-1.2756,1.2756,1.6273,48.98,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,15,2025-Q3,2,17,2026-Q1,0.0,1.4402,1.4402,1.4402,2.0741,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,12,15,2025-Q3,3,18,2026-Q2,4.2125,1.4394,-2.7731,2.7731,7.6898,65.83,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,15,2025-Q3,4,19,2026-Q3,2.5611,1.4395,-1.1216,1.1216,1.2581,43.8,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,16,2025-Q4,1,17,2026-Q1,0.0,2.6044,2.6044,2.6044,6.7829,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Naive_Persistence,12,16,2025-Q4,2,18,2026-Q2,4.2125,2.6044,-1.6081,1.6081,2.586,38.17,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,16,2025-Q4,3,19,2026-Q3,2.5611,2.6044,0.0433,0.0433,0.0019,1.69,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,16,2025-Q4,1,17,2026-Q1,0.0,0.9907,0.9907,0.9907,0.9814,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Historical_Median,12,16,2025-Q4,2,18,2026-Q2,4.2125,0.9907,-3.2219,3.2219,10.3803,76.48,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,16,2025-Q4,3,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,16,2025-Q4,1,17,2026-Q1,0.0,1.5634,1.5634,1.5634,2.4442,,False,False,Scenario B2: 2026-Q1 zero excluded from evaluation target.
+Scenario_B2,Huber_Robust_AR1,12,16,2025-Q4,2,18,2026-Q2,4.2125,1.5702,-2.6423,2.6423,6.9819,62.73,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,16,2025-Q4,3,19,2026-Q3,2.5611,1.5701,-0.991,0.991,0.982,38.69,True,True,None (eligible evaluation target)
+Scenario_B2,Naive_Persistence,12,17,2026-Q1,1,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,100.0,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Naive_Persistence,12,17,2026-Q1,2,19,2026-Q3,2.5611,0.0,-2.5611,2.5611,6.5592,100.0,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Historical_Median,12,17,2026-Q1,1,18,2026-Q2,4.2125,0.7779,-3.4346,3.4346,11.7965,81.53,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Historical_Median,12,17,2026-Q1,2,19,2026-Q3,2.5611,0.7779,-1.7832,1.7832,3.1798,69.63,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Huber_Robust_AR1,12,17,2026-Q1,1,18,2026-Q2,4.2125,1.419,-2.7935,2.7935,7.8038,66.32,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Huber_Robust_AR1,12,17,2026-Q1,2,19,2026-Q3,2.5611,1.4116,-1.1495,1.1495,1.3214,44.88,True,False,Scenario B2: 2026-Q1 excluded from serving as lag origin.
+Scenario_B2,Naive_Persistence,12,18,2026-Q2,1,19,2026-Q3,2.5611,4.2125,1.6514,1.6514,2.7271,64.48,True,True,None (eligible evaluation target)
+Scenario_B2,Historical_Median,12,18,2026-Q2,1,19,2026-Q3,2.5611,0.9907,-1.5705,1.5705,2.4663,61.32,True,True,None (eligible evaluation target)
+Scenario_B2,Huber_Robust_AR1,12,18,2026-Q2,1,19,2026-Q3,2.5611,1.5568,-1.0043,1.0043,1.0087,39.21,True,True,None (eligible evaluation target)
+Scenario_A,Robust_Damped_Trend,8,8,2023-Q4,1,9,2024-Q1,0.5113,2.1721,1.6608,1.6608,2.7583,324.8191,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,8,2023-Q4,2,10,2024-Q2,1.2034,2.187,0.9836,0.9836,0.9675,81.7351,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,8,2023-Q4,3,11,2024-Q3,0.4676,2.2004,1.7328,1.7328,3.0026,370.5731,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,8,2023-Q4,4,12,2024-Q4,0.2319,2.2124,1.9805,1.9805,3.9224,854.0319,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,8,2023-Q4,5,13,2025-Q1,0.6672,2.2232,1.556,1.556,2.4211,233.2134,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,9,2024-Q1,1,10,2024-Q2,1.2034,0.6086,-0.5948,0.5948,0.3538,-49.4266,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,9,2024-Q1,2,11,2024-Q3,0.4676,0.5365,0.0689,0.0689,0.0047,14.7348,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,9,2024-Q1,3,12,2024-Q4,0.2319,0.4715,0.2396,0.2396,0.0574,103.3204,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,9,2024-Q1,4,13,2025-Q1,0.6672,0.4131,-0.2541,0.2541,0.0646,-38.0845,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,9,2024-Q1,5,14,2025-Q2,5.6176,0.3605,-5.2571,5.2571,27.6371,-93.5827,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,10,2024-Q2,1,11,2024-Q3,0.4676,0.9071,0.4395,0.4395,0.1932,93.9906,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,10,2024-Q2,2,12,2024-Q4,0.2319,0.8714,0.6395,0.6395,0.409,275.7654,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,10,2024-Q2,3,13,2025-Q1,0.6672,0.8393,0.1721,0.1721,0.0296,25.7944,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,10,2024-Q2,4,14,2025-Q2,5.6176,0.8105,-4.8071,4.8071,23.1082,-85.5721,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,10,2024-Q2,5,15,2025-Q3,18.1461,0.7845,-17.3616,17.3616,301.4252,-95.6768,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,11,2024-Q3,1,12,2024-Q4,0.2319,0.3745,0.1426,0.1426,0.0203,61.492,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,11,2024-Q3,2,13,2025-Q1,0.6672,0.2907,-0.3765,0.3765,0.1418,-56.4299,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,11,2024-Q3,3,14,2025-Q2,5.6176,0.2153,-5.4023,5.4023,29.1848,-96.1674,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,11,2024-Q3,4,15,2025-Q3,18.1461,0.1475,-17.9986,17.9986,323.9496,-99.1872,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,11,2024-Q3,5,16,2025-Q4,2.6044,0.0864,-2.518,2.518,6.3403,-96.6825,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,12,2024-Q4,1,13,2025-Q1,0.6672,0.1626,-0.5046,0.5046,0.2546,-75.6295,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,12,2024-Q4,2,14,2025-Q2,5.6176,0.053,-5.5646,5.5646,30.9648,-99.0565,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,12,2024-Q4,3,15,2025-Q3,18.1461,0.0,-18.1461,18.1461,329.2809,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,12,2024-Q4,4,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,12,2024-Q4,5,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,13,2025-Q1,1,14,2025-Q2,5.6176,0.1231,-5.4945,5.4945,30.1895,-97.8087,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,13,2025-Q1,2,15,2025-Q3,18.1461,0.0269,-18.1192,18.1192,328.3054,-99.8518,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,13,2025-Q1,3,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,13,2025-Q1,4,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,13,2025-Q1,5,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,14,2025-Q2,1,15,2025-Q3,18.1461,0.5533,-17.5928,17.5928,309.5066,-96.9509,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,14,2025-Q2,2,16,2025-Q4,2.6044,0.5222,-2.0822,2.0822,4.3356,-79.9493,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,14,2025-Q2,3,17,2026-Q1,0.0,0.4941,0.4941,0.4941,0.2441,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,14,2025-Q2,4,18,2026-Q2,4.2125,0.4689,-3.7436,3.7436,14.0145,-88.8688,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,14,2025-Q2,5,19,2026-Q3,2.5611,0.4462,-2.1149,2.1149,4.4728,-82.5778,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,15,2025-Q3,1,16,2025-Q4,2.6044,0.7221,-1.8823,1.8823,3.5431,-72.2738,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,15,2025-Q3,2,17,2026-Q1,0.0,0.7164,0.7164,0.7164,0.5132,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,15,2025-Q3,3,18,2026-Q2,4.2125,0.7113,-3.5012,3.5012,12.2584,-83.1145,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,15,2025-Q3,4,19,2026-Q3,2.5611,0.7067,-1.8544,1.8544,3.4388,-72.4064,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,16,2025-Q4,1,17,2026-Q1,0.0,1.0424,1.0424,1.0424,1.0866,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,16,2025-Q4,2,18,2026-Q2,4.2125,1.0465,-3.166,3.166,10.0236,-75.1573,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,16,2025-Q4,3,19,2026-Q3,2.5611,1.0502,-1.5109,1.5109,2.2828,-58.9942,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,17,2026-Q1,1,18,2026-Q2,4.2125,0.4951,-3.7174,3.7174,13.8191,-88.2469,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,17,2026-Q1,2,19,2026-Q3,2.5611,0.4666,-2.0945,2.0945,4.3869,-81.7813,True,True,NONE
+Scenario_A,Robust_Damped_Trend,8,18,2026-Q2,1,19,2026-Q3,2.5611,0.8836,-1.6775,1.6775,2.814,-65.4992,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,10,2024-Q2,1,11,2024-Q3,0.4676,0.9071,0.4395,0.4395,0.1932,93.9906,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,10,2024-Q2,2,12,2024-Q4,0.2319,0.8714,0.6395,0.6395,0.409,275.7654,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,10,2024-Q2,3,13,2025-Q1,0.6672,0.8393,0.1721,0.1721,0.0296,25.7944,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,10,2024-Q2,4,14,2025-Q2,5.6176,0.8105,-4.8071,4.8071,23.1082,-85.5721,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,10,2024-Q2,5,15,2025-Q3,18.1461,0.7845,-17.3616,17.3616,301.4252,-95.6768,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,11,2024-Q3,1,12,2024-Q4,0.2319,0.3745,0.1426,0.1426,0.0203,61.492,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,11,2024-Q3,2,13,2025-Q1,0.6672,0.2907,-0.3765,0.3765,0.1418,-56.4299,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,11,2024-Q3,3,14,2025-Q2,5.6176,0.2153,-5.4023,5.4023,29.1848,-96.1674,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,11,2024-Q3,4,15,2025-Q3,18.1461,0.1475,-17.9986,17.9986,323.9496,-99.1872,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,11,2024-Q3,5,16,2025-Q4,2.6044,0.0864,-2.518,2.518,6.3403,-96.6825,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,12,2024-Q4,1,13,2025-Q1,0.6672,0.1626,-0.5046,0.5046,0.2546,-75.6295,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,12,2024-Q4,2,14,2025-Q2,5.6176,0.053,-5.5646,5.5646,30.9648,-99.0565,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,12,2024-Q4,3,15,2025-Q3,18.1461,0.0,-18.1461,18.1461,329.2809,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,12,2024-Q4,4,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,12,2024-Q4,5,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,13,2025-Q1,1,14,2025-Q2,5.6176,0.1231,-5.4945,5.4945,30.1895,-97.8087,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,13,2025-Q1,2,15,2025-Q3,18.1461,0.0269,-18.1192,18.1192,328.3054,-99.8518,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,13,2025-Q1,3,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,13,2025-Q1,4,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,13,2025-Q1,5,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,14,2025-Q2,1,15,2025-Q3,18.1461,0.5533,-17.5928,17.5928,309.5066,-96.9509,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,14,2025-Q2,2,16,2025-Q4,2.6044,0.5222,-2.0822,2.0822,4.3356,-79.9493,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,14,2025-Q2,3,17,2026-Q1,0.0,0.4941,0.4941,0.4941,0.2441,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,14,2025-Q2,4,18,2026-Q2,4.2125,0.4689,-3.7436,3.7436,14.0145,-88.8688,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,14,2025-Q2,5,19,2026-Q3,2.5611,0.4462,-2.1149,2.1149,4.4728,-82.5778,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,15,2025-Q3,1,16,2025-Q4,2.6044,0.7221,-1.8823,1.8823,3.5431,-72.2738,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,15,2025-Q3,2,17,2026-Q1,0.0,0.7164,0.7164,0.7164,0.5132,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,15,2025-Q3,3,18,2026-Q2,4.2125,0.7113,-3.5012,3.5012,12.2584,-83.1145,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,15,2025-Q3,4,19,2026-Q3,2.5611,0.7067,-1.8544,1.8544,3.4388,-72.4064,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,16,2025-Q4,1,17,2026-Q1,0.0,1.0424,1.0424,1.0424,1.0866,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,16,2025-Q4,2,18,2026-Q2,4.2125,1.0465,-3.166,3.166,10.0236,-75.1573,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,16,2025-Q4,3,19,2026-Q3,2.5611,1.0502,-1.5109,1.5109,2.2828,-58.9942,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,17,2026-Q1,1,18,2026-Q2,4.2125,0.4951,-3.7174,3.7174,13.8191,-88.2469,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,17,2026-Q1,2,19,2026-Q3,2.5611,0.4666,-2.0945,2.0945,4.3869,-81.7813,True,True,NONE
+Scenario_A,Robust_Damped_Trend,10,18,2026-Q2,1,19,2026-Q3,2.5611,0.8836,-1.6775,1.6775,2.814,-65.4992,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,12,2024-Q4,1,13,2025-Q1,0.6672,0.1626,-0.5046,0.5046,0.2546,-75.6295,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,12,2024-Q4,2,14,2025-Q2,5.6176,0.053,-5.5646,5.5646,30.9648,-99.0565,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,12,2024-Q4,3,15,2025-Q3,18.1461,0.0,-18.1461,18.1461,329.2809,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,12,2024-Q4,4,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,12,2024-Q4,5,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,13,2025-Q1,1,14,2025-Q2,5.6176,0.1231,-5.4945,5.4945,30.1895,-97.8087,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,13,2025-Q1,2,15,2025-Q3,18.1461,0.0269,-18.1192,18.1192,328.3054,-99.8518,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,13,2025-Q1,3,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,13,2025-Q1,4,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,13,2025-Q1,5,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,-100.0,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,14,2025-Q2,1,15,2025-Q3,18.1461,0.5533,-17.5928,17.5928,309.5066,-96.9509,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,14,2025-Q2,2,16,2025-Q4,2.6044,0.5222,-2.0822,2.0822,4.3356,-79.9493,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,14,2025-Q2,3,17,2026-Q1,0.0,0.4941,0.4941,0.4941,0.2441,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,14,2025-Q2,4,18,2026-Q2,4.2125,0.4689,-3.7436,3.7436,14.0145,-88.8688,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,14,2025-Q2,5,19,2026-Q3,2.5611,0.4462,-2.1149,2.1149,4.4728,-82.5778,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,15,2025-Q3,1,16,2025-Q4,2.6044,0.7221,-1.8823,1.8823,3.5431,-72.2738,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,15,2025-Q3,2,17,2026-Q1,0.0,0.7164,0.7164,0.7164,0.5132,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,15,2025-Q3,3,18,2026-Q2,4.2125,0.7113,-3.5012,3.5012,12.2584,-83.1145,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,15,2025-Q3,4,19,2026-Q3,2.5611,0.7067,-1.8544,1.8544,3.4388,-72.4064,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,16,2025-Q4,1,17,2026-Q1,0.0,1.0424,1.0424,1.0424,1.0866,,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,16,2025-Q4,2,18,2026-Q2,4.2125,1.0465,-3.166,3.166,10.0236,-75.1573,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,16,2025-Q4,3,19,2026-Q3,2.5611,1.0502,-1.5109,1.5109,2.2828,-58.9942,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,17,2026-Q1,1,18,2026-Q2,4.2125,0.4951,-3.7174,3.7174,13.8191,-88.2469,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,17,2026-Q1,2,19,2026-Q3,2.5611,0.4666,-2.0945,2.0945,4.3869,-81.7813,True,True,NONE
+Scenario_A,Robust_Damped_Trend,12,18,2026-Q2,1,19,2026-Q3,2.5611,0.8836,-1.6775,1.6775,2.814,-65.4992,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,8,2023-Q4,1,9,2024-Q1,0.5113,2.1721,1.6608,1.6608,2.7583,324.8191,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,8,2023-Q4,2,10,2024-Q2,1.2034,2.187,0.9836,0.9836,0.9675,81.7351,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,8,2023-Q4,3,11,2024-Q3,0.4676,2.2004,1.7328,1.7328,3.0026,370.5731,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,8,2023-Q4,4,12,2024-Q4,0.2319,2.2124,1.9805,1.9805,3.9224,854.0319,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,8,2023-Q4,5,13,2025-Q1,0.6672,2.2232,1.556,1.556,2.4211,233.2134,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,9,2024-Q1,1,10,2024-Q2,1.2034,0.6086,-0.5948,0.5948,0.3538,-49.4266,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,9,2024-Q1,2,11,2024-Q3,0.4676,0.5365,0.0689,0.0689,0.0047,14.7348,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,9,2024-Q1,3,12,2024-Q4,0.2319,0.4715,0.2396,0.2396,0.0574,103.3204,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,9,2024-Q1,4,13,2025-Q1,0.6672,0.4131,-0.2541,0.2541,0.0646,-38.0845,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,9,2024-Q1,5,14,2025-Q2,5.6176,0.3605,-5.2571,5.2571,27.6371,-93.5827,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,10,2024-Q2,1,11,2024-Q3,0.4676,0.9071,0.4395,0.4395,0.1932,93.9906,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,10,2024-Q2,2,12,2024-Q4,0.2319,0.8714,0.6395,0.6395,0.409,275.7654,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,10,2024-Q2,3,13,2025-Q1,0.6672,0.8393,0.1721,0.1721,0.0296,25.7944,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,10,2024-Q2,4,14,2025-Q2,5.6176,0.8105,-4.8071,4.8071,23.1082,-85.5721,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,10,2024-Q2,5,15,2025-Q3,18.1461,0.7845,-17.3616,17.3616,301.4252,-95.6768,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,11,2024-Q3,1,12,2024-Q4,0.2319,0.3745,0.1426,0.1426,0.0203,61.492,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,11,2024-Q3,2,13,2025-Q1,0.6672,0.2907,-0.3765,0.3765,0.1418,-56.4299,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,11,2024-Q3,3,14,2025-Q2,5.6176,0.2153,-5.4023,5.4023,29.1848,-96.1674,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,11,2024-Q3,4,15,2025-Q3,18.1461,0.1475,-17.9986,17.9986,323.9496,-99.1872,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,11,2024-Q3,5,16,2025-Q4,2.6044,0.0864,-2.518,2.518,6.3403,-96.6825,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,12,2024-Q4,1,13,2025-Q1,0.6672,0.1626,-0.5046,0.5046,0.2546,-75.6295,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,12,2024-Q4,2,14,2025-Q2,5.6176,0.053,-5.5646,5.5646,30.9648,-99.0565,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,12,2024-Q4,3,15,2025-Q3,18.1461,0.0,-18.1461,18.1461,329.2809,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,12,2024-Q4,4,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,12,2024-Q4,5,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,8,13,2025-Q1,1,14,2025-Q2,5.6176,0.1231,-5.4945,5.4945,30.1895,-97.8087,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,13,2025-Q1,2,15,2025-Q3,18.1461,0.0269,-18.1192,18.1192,328.3054,-99.8518,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,13,2025-Q1,3,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,13,2025-Q1,4,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,8,13,2025-Q1,5,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,14,2025-Q2,1,15,2025-Q3,18.1461,0.5533,-17.5928,17.5928,309.5066,-96.9509,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,14,2025-Q2,2,16,2025-Q4,2.6044,0.5222,-2.0822,2.0822,4.3356,-79.9493,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,14,2025-Q2,3,17,2026-Q1,0.0,0.4941,0.4941,0.4941,0.2441,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,8,14,2025-Q2,4,18,2026-Q2,4.2125,0.4689,-3.7436,3.7436,14.0145,-88.8688,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,14,2025-Q2,5,19,2026-Q3,2.5611,0.4462,-2.1149,2.1149,4.4728,-82.5778,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,15,2025-Q3,1,16,2025-Q4,2.6044,0.7221,-1.8823,1.8823,3.5431,-72.2738,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,15,2025-Q3,2,17,2026-Q1,0.0,0.7164,0.7164,0.7164,0.5132,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,8,15,2025-Q3,3,18,2026-Q2,4.2125,0.7113,-3.5012,3.5012,12.2584,-83.1145,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,15,2025-Q3,4,19,2026-Q3,2.5611,0.7067,-1.8544,1.8544,3.4388,-72.4064,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,16,2025-Q4,1,17,2026-Q1,0.0,1.0424,1.0424,1.0424,1.0866,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,8,16,2025-Q4,2,18,2026-Q2,4.2125,1.0465,-3.166,3.166,10.0236,-75.1573,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,16,2025-Q4,3,19,2026-Q3,2.5611,1.0502,-1.5109,1.5109,2.2828,-58.9942,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,17,2026-Q1,1,18,2026-Q2,4.2125,0.4951,-3.7174,3.7174,13.8191,-88.2469,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,17,2026-Q1,2,19,2026-Q3,2.5611,0.4666,-2.0945,2.0945,4.3869,-81.7813,True,True,NONE
+Scenario_B,Robust_Damped_Trend,8,18,2026-Q2,1,19,2026-Q3,2.5611,0.8836,-1.6775,1.6775,2.814,-65.4992,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,10,2024-Q2,1,11,2024-Q3,0.4676,0.9071,0.4395,0.4395,0.1932,93.9906,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,10,2024-Q2,2,12,2024-Q4,0.2319,0.8714,0.6395,0.6395,0.409,275.7654,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,10,2024-Q2,3,13,2025-Q1,0.6672,0.8393,0.1721,0.1721,0.0296,25.7944,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,10,2024-Q2,4,14,2025-Q2,5.6176,0.8105,-4.8071,4.8071,23.1082,-85.5721,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,10,2024-Q2,5,15,2025-Q3,18.1461,0.7845,-17.3616,17.3616,301.4252,-95.6768,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,11,2024-Q3,1,12,2024-Q4,0.2319,0.3745,0.1426,0.1426,0.0203,61.492,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,11,2024-Q3,2,13,2025-Q1,0.6672,0.2907,-0.3765,0.3765,0.1418,-56.4299,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,11,2024-Q3,3,14,2025-Q2,5.6176,0.2153,-5.4023,5.4023,29.1848,-96.1674,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,11,2024-Q3,4,15,2025-Q3,18.1461,0.1475,-17.9986,17.9986,323.9496,-99.1872,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,11,2024-Q3,5,16,2025-Q4,2.6044,0.0864,-2.518,2.518,6.3403,-96.6825,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,12,2024-Q4,1,13,2025-Q1,0.6672,0.1626,-0.5046,0.5046,0.2546,-75.6295,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,12,2024-Q4,2,14,2025-Q2,5.6176,0.053,-5.5646,5.5646,30.9648,-99.0565,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,12,2024-Q4,3,15,2025-Q3,18.1461,0.0,-18.1461,18.1461,329.2809,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,12,2024-Q4,4,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,12,2024-Q4,5,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,10,13,2025-Q1,1,14,2025-Q2,5.6176,0.1231,-5.4945,5.4945,30.1895,-97.8087,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,13,2025-Q1,2,15,2025-Q3,18.1461,0.0269,-18.1192,18.1192,328.3054,-99.8518,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,13,2025-Q1,3,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,13,2025-Q1,4,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,10,13,2025-Q1,5,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,14,2025-Q2,1,15,2025-Q3,18.1461,0.5533,-17.5928,17.5928,309.5066,-96.9509,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,14,2025-Q2,2,16,2025-Q4,2.6044,0.5222,-2.0822,2.0822,4.3356,-79.9493,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,14,2025-Q2,3,17,2026-Q1,0.0,0.4941,0.4941,0.4941,0.2441,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,10,14,2025-Q2,4,18,2026-Q2,4.2125,0.4689,-3.7436,3.7436,14.0145,-88.8688,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,14,2025-Q2,5,19,2026-Q3,2.5611,0.4462,-2.1149,2.1149,4.4728,-82.5778,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,15,2025-Q3,1,16,2025-Q4,2.6044,0.7221,-1.8823,1.8823,3.5431,-72.2738,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,15,2025-Q3,2,17,2026-Q1,0.0,0.7164,0.7164,0.7164,0.5132,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,10,15,2025-Q3,3,18,2026-Q2,4.2125,0.7113,-3.5012,3.5012,12.2584,-83.1145,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,15,2025-Q3,4,19,2026-Q3,2.5611,0.7067,-1.8544,1.8544,3.4388,-72.4064,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,16,2025-Q4,1,17,2026-Q1,0.0,1.0424,1.0424,1.0424,1.0866,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,10,16,2025-Q4,2,18,2026-Q2,4.2125,1.0465,-3.166,3.166,10.0236,-75.1573,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,16,2025-Q4,3,19,2026-Q3,2.5611,1.0502,-1.5109,1.5109,2.2828,-58.9942,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,17,2026-Q1,1,18,2026-Q2,4.2125,0.4951,-3.7174,3.7174,13.8191,-88.2469,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,17,2026-Q1,2,19,2026-Q3,2.5611,0.4666,-2.0945,2.0945,4.3869,-81.7813,True,True,NONE
+Scenario_B,Robust_Damped_Trend,10,18,2026-Q2,1,19,2026-Q3,2.5611,0.8836,-1.6775,1.6775,2.814,-65.4992,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,12,2024-Q4,1,13,2025-Q1,0.6672,0.1626,-0.5046,0.5046,0.2546,-75.6295,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,12,2024-Q4,2,14,2025-Q2,5.6176,0.053,-5.5646,5.5646,30.9648,-99.0565,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,12,2024-Q4,3,15,2025-Q3,18.1461,0.0,-18.1461,18.1461,329.2809,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,12,2024-Q4,4,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,12,2024-Q4,5,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,12,13,2025-Q1,1,14,2025-Q2,5.6176,0.1231,-5.4945,5.4945,30.1895,-97.8087,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,13,2025-Q1,2,15,2025-Q3,18.1461,0.0269,-18.1192,18.1192,328.3054,-99.8518,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,13,2025-Q1,3,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,13,2025-Q1,4,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,12,13,2025-Q1,5,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,-100.0,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,14,2025-Q2,1,15,2025-Q3,18.1461,0.5533,-17.5928,17.5928,309.5066,-96.9509,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,14,2025-Q2,2,16,2025-Q4,2.6044,0.5222,-2.0822,2.0822,4.3356,-79.9493,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,14,2025-Q2,3,17,2026-Q1,0.0,0.4941,0.4941,0.4941,0.2441,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,12,14,2025-Q2,4,18,2026-Q2,4.2125,0.4689,-3.7436,3.7436,14.0145,-88.8688,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,14,2025-Q2,5,19,2026-Q3,2.5611,0.4462,-2.1149,2.1149,4.4728,-82.5778,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,15,2025-Q3,1,16,2025-Q4,2.6044,0.7221,-1.8823,1.8823,3.5431,-72.2738,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,15,2025-Q3,2,17,2026-Q1,0.0,0.7164,0.7164,0.7164,0.5132,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,12,15,2025-Q3,3,18,2026-Q2,4.2125,0.7113,-3.5012,3.5012,12.2584,-83.1145,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,15,2025-Q3,4,19,2026-Q3,2.5611,0.7067,-1.8544,1.8544,3.4388,-72.4064,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,16,2025-Q4,1,17,2026-Q1,0.0,1.0424,1.0424,1.0424,1.0866,,False,False,SCENARIO_B_Q1_2026_TARGET_EXCLUDED
+Scenario_B,Robust_Damped_Trend,12,16,2025-Q4,2,18,2026-Q2,4.2125,1.0465,-3.166,3.166,10.0236,-75.1573,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,16,2025-Q4,3,19,2026-Q3,2.5611,1.0502,-1.5109,1.5109,2.2828,-58.9942,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,17,2026-Q1,1,18,2026-Q2,4.2125,0.4951,-3.7174,3.7174,13.8191,-88.2469,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,17,2026-Q1,2,19,2026-Q3,2.5611,0.4666,-2.0945,2.0945,4.3869,-81.7813,True,True,NONE
+Scenario_B,Robust_Damped_Trend,12,18,2026-Q2,1,19,2026-Q3,2.5611,0.8836,-1.6775,1.6775,2.814,-65.4992,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,8,2023-Q4,1,9,2024-Q1,0.5113,2.1721,1.6608,1.6608,2.7583,324.8191,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,8,2023-Q4,2,10,2024-Q2,1.2034,2.187,0.9836,0.9836,0.9675,81.7351,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,8,2023-Q4,3,11,2024-Q3,0.4676,2.2004,1.7328,1.7328,3.0026,370.5731,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,8,2023-Q4,4,12,2024-Q4,0.2319,2.2124,1.9805,1.9805,3.9224,854.0319,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,8,2023-Q4,5,13,2025-Q1,0.6672,2.2232,1.556,1.556,2.4211,233.2134,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,9,2024-Q1,1,10,2024-Q2,1.2034,0.6086,-0.5948,0.5948,0.3538,-49.4266,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,9,2024-Q1,2,11,2024-Q3,0.4676,0.5365,0.0689,0.0689,0.0047,14.7348,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,9,2024-Q1,3,12,2024-Q4,0.2319,0.4715,0.2396,0.2396,0.0574,103.3204,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,9,2024-Q1,4,13,2025-Q1,0.6672,0.4131,-0.2541,0.2541,0.0646,-38.0845,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,9,2024-Q1,5,14,2025-Q2,5.6176,0.3605,-5.2571,5.2571,27.6371,-93.5827,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,10,2024-Q2,1,11,2024-Q3,0.4676,0.9071,0.4395,0.4395,0.1932,93.9906,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,10,2024-Q2,2,12,2024-Q4,0.2319,0.8714,0.6395,0.6395,0.409,275.7654,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,10,2024-Q2,3,13,2025-Q1,0.6672,0.8393,0.1721,0.1721,0.0296,25.7944,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,10,2024-Q2,4,14,2025-Q2,5.6176,0.8105,-4.8071,4.8071,23.1082,-85.5721,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,10,2024-Q2,5,15,2025-Q3,18.1461,0.7845,-17.3616,17.3616,301.4252,-95.6768,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,11,2024-Q3,1,12,2024-Q4,0.2319,0.3745,0.1426,0.1426,0.0203,61.492,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,11,2024-Q3,2,13,2025-Q1,0.6672,0.2907,-0.3765,0.3765,0.1418,-56.4299,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,11,2024-Q3,3,14,2025-Q2,5.6176,0.2153,-5.4023,5.4023,29.1848,-96.1674,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,11,2024-Q3,4,15,2025-Q3,18.1461,0.1475,-17.9986,17.9986,323.9496,-99.1872,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,11,2024-Q3,5,16,2025-Q4,2.6044,0.0864,-2.518,2.518,6.3403,-96.6825,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,12,2024-Q4,1,13,2025-Q1,0.6672,0.1626,-0.5046,0.5046,0.2546,-75.6295,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,12,2024-Q4,2,14,2025-Q2,5.6176,0.053,-5.5646,5.5646,30.9648,-99.0565,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,12,2024-Q4,3,15,2025-Q3,18.1461,0.0,-18.1461,18.1461,329.2809,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,12,2024-Q4,4,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,12,2024-Q4,5,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,8,13,2025-Q1,1,14,2025-Q2,5.6176,0.1231,-5.4945,5.4945,30.1895,-97.8087,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,13,2025-Q1,2,15,2025-Q3,18.1461,0.0269,-18.1192,18.1192,328.3054,-99.8518,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,13,2025-Q1,3,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,13,2025-Q1,4,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,8,13,2025-Q1,5,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,14,2025-Q2,1,15,2025-Q3,18.1461,0.5533,-17.5928,17.5928,309.5066,-96.9509,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,14,2025-Q2,2,16,2025-Q4,2.6044,0.5222,-2.0822,2.0822,4.3356,-79.9493,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,14,2025-Q2,3,17,2026-Q1,0.0,0.4941,0.4941,0.4941,0.2441,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,8,14,2025-Q2,4,18,2026-Q2,4.2125,0.4689,-3.7436,3.7436,14.0145,-88.8688,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,14,2025-Q2,5,19,2026-Q3,2.5611,0.4462,-2.1149,2.1149,4.4728,-82.5778,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,15,2025-Q3,1,16,2025-Q4,2.6044,0.7221,-1.8823,1.8823,3.5431,-72.2738,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,15,2025-Q3,2,17,2026-Q1,0.0,0.7164,0.7164,0.7164,0.5132,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,8,15,2025-Q3,3,18,2026-Q2,4.2125,0.7113,-3.5012,3.5012,12.2584,-83.1145,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,15,2025-Q3,4,19,2026-Q3,2.5611,0.7067,-1.8544,1.8544,3.4388,-72.4064,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,16,2025-Q4,1,17,2026-Q1,0.0,1.0424,1.0424,1.0424,1.0866,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,8,16,2025-Q4,2,18,2026-Q2,4.2125,1.0465,-3.166,3.166,10.0236,-75.1573,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,16,2025-Q4,3,19,2026-Q3,2.5611,1.0502,-1.5109,1.5109,2.2828,-58.9942,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,8,17,2026-Q1,1,18,2026-Q2,4.2125,1.0475,-3.165,3.165,10.0172,-75.1335,True,False,SCENARIO_B2_Q1_2026_LAG_ORIGIN_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,8,17,2026-Q1,2,19,2026-Q3,2.5611,1.0516,-1.5095,1.5095,2.2786,-58.9395,True,False,SCENARIO_B2_Q1_2026_LAG_ORIGIN_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,8,18,2026-Q2,1,19,2026-Q3,2.5611,1.5379,-1.0232,1.0232,1.0469,-39.9516,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,10,2024-Q2,1,11,2024-Q3,0.4676,0.9071,0.4395,0.4395,0.1932,93.9906,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,10,2024-Q2,2,12,2024-Q4,0.2319,0.8714,0.6395,0.6395,0.409,275.7654,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,10,2024-Q2,3,13,2025-Q1,0.6672,0.8393,0.1721,0.1721,0.0296,25.7944,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,10,2024-Q2,4,14,2025-Q2,5.6176,0.8105,-4.8071,4.8071,23.1082,-85.5721,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,10,2024-Q2,5,15,2025-Q3,18.1461,0.7845,-17.3616,17.3616,301.4252,-95.6768,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,11,2024-Q3,1,12,2024-Q4,0.2319,0.3745,0.1426,0.1426,0.0203,61.492,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,11,2024-Q3,2,13,2025-Q1,0.6672,0.2907,-0.3765,0.3765,0.1418,-56.4299,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,11,2024-Q3,3,14,2025-Q2,5.6176,0.2153,-5.4023,5.4023,29.1848,-96.1674,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,11,2024-Q3,4,15,2025-Q3,18.1461,0.1475,-17.9986,17.9986,323.9496,-99.1872,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,11,2024-Q3,5,16,2025-Q4,2.6044,0.0864,-2.518,2.518,6.3403,-96.6825,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,12,2024-Q4,1,13,2025-Q1,0.6672,0.1626,-0.5046,0.5046,0.2546,-75.6295,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,12,2024-Q4,2,14,2025-Q2,5.6176,0.053,-5.5646,5.5646,30.9648,-99.0565,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,12,2024-Q4,3,15,2025-Q3,18.1461,0.0,-18.1461,18.1461,329.2809,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,12,2024-Q4,4,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,12,2024-Q4,5,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,10,13,2025-Q1,1,14,2025-Q2,5.6176,0.1231,-5.4945,5.4945,30.1895,-97.8087,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,13,2025-Q1,2,15,2025-Q3,18.1461,0.0269,-18.1192,18.1192,328.3054,-99.8518,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,13,2025-Q1,3,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,13,2025-Q1,4,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,10,13,2025-Q1,5,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,14,2025-Q2,1,15,2025-Q3,18.1461,0.5533,-17.5928,17.5928,309.5066,-96.9509,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,14,2025-Q2,2,16,2025-Q4,2.6044,0.5222,-2.0822,2.0822,4.3356,-79.9493,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,14,2025-Q2,3,17,2026-Q1,0.0,0.4941,0.4941,0.4941,0.2441,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,10,14,2025-Q2,4,18,2026-Q2,4.2125,0.4689,-3.7436,3.7436,14.0145,-88.8688,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,14,2025-Q2,5,19,2026-Q3,2.5611,0.4462,-2.1149,2.1149,4.4728,-82.5778,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,15,2025-Q3,1,16,2025-Q4,2.6044,0.7221,-1.8823,1.8823,3.5431,-72.2738,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,15,2025-Q3,2,17,2026-Q1,0.0,0.7164,0.7164,0.7164,0.5132,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,10,15,2025-Q3,3,18,2026-Q2,4.2125,0.7113,-3.5012,3.5012,12.2584,-83.1145,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,15,2025-Q3,4,19,2026-Q3,2.5611,0.7067,-1.8544,1.8544,3.4388,-72.4064,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,16,2025-Q4,1,17,2026-Q1,0.0,1.0424,1.0424,1.0424,1.0866,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,10,16,2025-Q4,2,18,2026-Q2,4.2125,1.0465,-3.166,3.166,10.0236,-75.1573,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,16,2025-Q4,3,19,2026-Q3,2.5611,1.0502,-1.5109,1.5109,2.2828,-58.9942,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,10,17,2026-Q1,1,18,2026-Q2,4.2125,1.0475,-3.165,3.165,10.0172,-75.1335,True,False,SCENARIO_B2_Q1_2026_LAG_ORIGIN_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,10,17,2026-Q1,2,19,2026-Q3,2.5611,1.0516,-1.5095,1.5095,2.2786,-58.9395,True,False,SCENARIO_B2_Q1_2026_LAG_ORIGIN_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,10,18,2026-Q2,1,19,2026-Q3,2.5611,1.5379,-1.0232,1.0232,1.0469,-39.9516,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,12,2024-Q4,1,13,2025-Q1,0.6672,0.1626,-0.5046,0.5046,0.2546,-75.6295,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,12,2024-Q4,2,14,2025-Q2,5.6176,0.053,-5.5646,5.5646,30.9648,-99.0565,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,12,2024-Q4,3,15,2025-Q3,18.1461,0.0,-18.1461,18.1461,329.2809,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,12,2024-Q4,4,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,12,2024-Q4,5,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,12,13,2025-Q1,1,14,2025-Q2,5.6176,0.1231,-5.4945,5.4945,30.1895,-97.8087,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,13,2025-Q1,2,15,2025-Q3,18.1461,0.0269,-18.1192,18.1192,328.3054,-99.8518,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,13,2025-Q1,3,16,2025-Q4,2.6044,0.0,-2.6044,2.6044,6.7829,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,13,2025-Q1,4,17,2026-Q1,0.0,0.0,0.0,0.0,0.0,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,12,13,2025-Q1,5,18,2026-Q2,4.2125,0.0,-4.2125,4.2125,17.7452,-100.0,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,14,2025-Q2,1,15,2025-Q3,18.1461,0.5533,-17.5928,17.5928,309.5066,-96.9509,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,14,2025-Q2,2,16,2025-Q4,2.6044,0.5222,-2.0822,2.0822,4.3356,-79.9493,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,14,2025-Q2,3,17,2026-Q1,0.0,0.4941,0.4941,0.4941,0.2441,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,12,14,2025-Q2,4,18,2026-Q2,4.2125,0.4689,-3.7436,3.7436,14.0145,-88.8688,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,14,2025-Q2,5,19,2026-Q3,2.5611,0.4462,-2.1149,2.1149,4.4728,-82.5778,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,15,2025-Q3,1,16,2025-Q4,2.6044,0.7221,-1.8823,1.8823,3.5431,-72.2738,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,15,2025-Q3,2,17,2026-Q1,0.0,0.7164,0.7164,0.7164,0.5132,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,12,15,2025-Q3,3,18,2026-Q2,4.2125,0.7113,-3.5012,3.5012,12.2584,-83.1145,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,15,2025-Q3,4,19,2026-Q3,2.5611,0.7067,-1.8544,1.8544,3.4388,-72.4064,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,16,2025-Q4,1,17,2026-Q1,0.0,1.0424,1.0424,1.0424,1.0866,,False,False,SCENARIO_B2_Q1_2026_TARGET_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,12,16,2025-Q4,2,18,2026-Q2,4.2125,1.0465,-3.166,3.166,10.0236,-75.1573,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,16,2025-Q4,3,19,2026-Q3,2.5611,1.0502,-1.5109,1.5109,2.2828,-58.9942,True,True,NONE
+Scenario_B2,Robust_Damped_Trend,12,17,2026-Q1,1,18,2026-Q2,4.2125,1.0475,-3.165,3.165,10.0172,-75.1335,True,False,SCENARIO_B2_Q1_2026_LAG_ORIGIN_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,12,17,2026-Q1,2,19,2026-Q3,2.5611,1.0516,-1.5095,1.5095,2.2786,-58.9395,True,False,SCENARIO_B2_Q1_2026_LAG_ORIGIN_EXCLUDED
+Scenario_B2,Robust_Damped_Trend,12,18,2026-Q2,1,19,2026-Q3,2.5611,1.5379,-1.0232,1.0232,1.0469,-39.9516,True,True,NONE

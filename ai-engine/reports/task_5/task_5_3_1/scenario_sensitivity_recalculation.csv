@@ -1,0 +1,13 @@
+model_name,forecast_period,horizon,scenario_A_cpue,scenario_B_cpue,scenario_B2_cpue,max_cpue,min_cpue,absolute_spread,is_maximum_horizon_spread,quarterly_sensitivity_rank,interpretation
+Historical_Median,2027-Q1,2,1.2034,1.2034,1.8822,1.8822,1.2034,0.6788,True,1,Moderate sensitivity driven by Q1 2026 zero exclusion in Scenario B2 (spread = 0.6788 kg/trip)
+Historical_Median,2027-Q2,3,1.2034,1.2034,1.8822,1.8822,1.2034,0.6788,True,2,Moderate sensitivity driven by Q1 2026 zero exclusion in Scenario B2 (spread = 0.6788 kg/trip)
+Historical_Median,2027-Q3,4,1.2034,1.2034,1.8822,1.8822,1.2034,0.6788,True,3,Moderate sensitivity driven by Q1 2026 zero exclusion in Scenario B2 (spread = 0.6788 kg/trip)
+Historical_Median,2027-Q4,5,1.2034,1.2034,1.8822,1.8822,1.2034,0.6788,True,4,Moderate sensitivity driven by Q1 2026 zero exclusion in Scenario B2 (spread = 0.6788 kg/trip)
+Huber_Robust_AR1,2027-Q1,2,1.7015,1.8899,1.6975,1.8899,1.6975,0.1924,True,1,Low sensitivity across scenarios (spread = 0.1924 kg/trip; peak sensitivity in Q1)
+Huber_Robust_AR1,2027-Q2,3,1.7014,1.8898,1.6975,1.8898,1.6975,0.1923,False,2,Low sensitivity across scenarios (spread = 0.1923 kg/trip; peak sensitivity in Q1)
+Huber_Robust_AR1,2027-Q3,4,1.7014,1.8898,1.6975,1.8898,1.6975,0.1923,False,3,Low sensitivity across scenarios (spread = 0.1923 kg/trip; peak sensitivity in Q1)
+Huber_Robust_AR1,2027-Q4,5,1.7014,1.8898,1.6975,1.8898,1.6975,0.1923,False,4,Low sensitivity across scenarios (spread = 0.1923 kg/trip; peak sensitivity in Q1)
+Naive_Persistence,2027-Q1,2,2.5611,2.5611,2.5611,2.5611,2.5611,0.0,True,1,Completely invariant across all scenarios (spread = 0.0000 kg/trip)
+Naive_Persistence,2027-Q2,3,2.5611,2.5611,2.5611,2.5611,2.5611,0.0,True,2,Completely invariant across all scenarios (spread = 0.0000 kg/trip)
+Naive_Persistence,2027-Q3,4,2.5611,2.5611,2.5611,2.5611,2.5611,0.0,True,3,Completely invariant across all scenarios (spread = 0.0000 kg/trip)
+Naive_Persistence,2027-Q4,5,2.5611,2.5611,2.5611,2.5611,2.5611,0.0,True,4,Completely invariant across all scenarios (spread = 0.0000 kg/trip)

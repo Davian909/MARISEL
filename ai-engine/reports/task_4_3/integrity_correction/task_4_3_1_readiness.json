@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "task": "Task 4.3.1 Data Output Integrity Audit & Methodological Correction",
+    "timestamp": "2026-11-09T01:31:00.000000",
+    "authoritative_workbook": "ai-engine/data/raw/semua tahun (2).xlsx",
+    "workbook_sha256": "4332f7861df46aae9ea4c968aa981333a6f0bcc355600317e003f9849e440dcb",
+    "workbook_size_bytes": 9664
+  },
+  "reconciled_scenario_c": {
+    "years": [2022, 2023, 2024, 2025, 2026],
+    "catch_kg": [356941, 13456, 3701, 23583, 3342],
+    "trips": [8812, 5711, 6787, 4378, 2403],
+    "recalculated_cpue": [40.5062, 2.3562, 0.5453, 5.3867, 1.3908],
+    "source_reported_cpue_text": ["40,51 kg/trip.", "2.36 kg/trip.", "0.85 kg/trip", "1.39 kg/trip", "3.48 kg/trip"],
+    "source_reported_cpue_numeric": [40.51, 2.36, 0.85, 1.39, 3.48],
+    "quarterly_reconciliation_gaps_kg": {
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": -1874,
+      "2026": 540
+    }
+  },
+  "reconciled_catch_aggregations": {
+    "total_available_20_rows_kg": 399689,
+    "total_complete_19_quarters_kg": 398751,
+    "q1_2022_catch_kg": 344533,
+    "q1_2022_pct_of_20_rows": 86.20,
+    "q1_2022_pct_of_19_complete": 86.40,
+    "previously_reported_confabulated_catch_kg": 402646,
+    "confabulation_root_cause": "Isolated manual chat drafting text hallucination summing confabulated annual figures (357k + 20.5k + 5.6k + 17k + 2.5k = 402,646 kg)"
+  },
+  "observation_reconciliation": {
+    "total_rows_in_workbook": 20,
+    "calculable_cpue_rows": 20,
+    "calendar_complete_quarters": 19,
+    "calendar_partial_quarters": 1,
+    "partial_quarter_identity": "2026-Q4",
+    "scenario_a_standalone_complete_observations": 19,
+    "scenario_a_supervised_target_transitions": 18,
+    "scenario_b_standalone_eligible_observations": 18,
+    "scenario_b_supervised_target_transitions": 17,
+    "scenario_b2_supervised_target_transitions": 16,
+    "seasonal_naive_lag4_transitions_scenario_a": 15,
+    "seasonal_naive_lag4_transitions_scenario_b": 14,
+    "seasonal_naive_lag4_transitions_scenario_b2": 14
+  },
+  "benchmarking_champions": {
+    "model": "Naive Persistence (y_t)",
+    "scenario_a_mae": 10.7961,
+    "scenario_a_rmse": 31.0753,
+    "scenario_a_wape_pct": 359.86,
+    "scenario_b_mae": 11.2780,
+    "scenario_b_rmse": 31.9700,
+    "scenario_b_wape_pct": 355.04,
+    "scenario_b2_mae": 11.7196,
+    "scenario_b2_rmse": 32.9371,
+    "scenario_b2_wape_pct": 376.61
+  },
+  "status_classifications": {
+    "DATASET_AUDITED_AND_RECONCILED": true,
+    "SCENARIO_C_SOURCE_VERIFIED": true,
+    "AGGREGATE_CATCH_VERIFIED": true,
+    "METHODOLOGICAL_CLAIMS_CALIBRATED": true,
+    "TASK_5_EXPLORATORY_MODELING_UNBLOCKED": true,
+    "OPERATIONAL_FORECAST_STRICTLY_BLOCKED": true
+  }
+}

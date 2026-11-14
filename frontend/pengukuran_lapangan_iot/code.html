@@ -1,0 +1,882 @@
+﻿<!DOCTYPE html>
+
+<html lang="id" class="notranslate" translate="no"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-error": "#ffffff",
+          "tertiary-fixed-dim": "#4edad2",
+          "surface-container-lowest": "#ffffff",
+          "surface-variant": "#d1e5fc",
+          "on-tertiary-container": "#00a29b",
+          "surface": "#f7f9ff",
+          "on-secondary-container": "#005979",
+          "on-background": "#081d2e",
+          "tertiary-container": "#00302d",
+          "primary-fixed": "#d3e4ff",
+          "primary-container": "#082b4c",
+          "on-secondary": "#ffffff",
+          "on-tertiary-fixed-variant": "#00504c",
+          "on-secondary-fixed-variant": "#004c69",
+          "on-tertiary-fixed": "#00201e",
+          "surface-container-highest": "#d1e5fc",
+          "on-primary-fixed": "#001c38",
+          "on-surface": "#081d2e",
+          "secondary-container": "#7bd0ff",
+          "on-error-container": "#93000a",
+          "surface-dim": "#c8dcf4",
+          "primary-fixed-dim": "#acc9f2",
+          "tertiary": "#001918",
+          "on-secondary-fixed": "#001e2c",
+          "on-tertiary": "#ffffff",
+          "primary": "#00162e",
+          "on-primary-container": "#7793ba",
+          "on-primary-fixed-variant": "#2b486b",
+          "outline-variant": "#c3c6cf",
+          "on-surface-variant": "#43474e",
+          "background": "#f7f9ff",
+          "on-primary": "#ffffff",
+          "surface-bright": "#f7f9ff",
+          "error": "#ba1a1a",
+          "secondary": "#00668a",
+          "outline": "#73777f",
+          "secondary-fixed-dim": "#7bd0ff",
+          "inverse-primary": "#acc9f2",
+          "secondary-fixed": "#c4e7ff",
+          "surface-tint": "#446084",
+          "surface-container-high": "#d9eaff",
+          "inverse-surface": "#1f3244",
+          "surface-container-low": "#edf4ff",
+          "surface-container": "#e3efff",
+          "error-container": "#ffdad6",
+          "tertiary-fixed": "#70f7ee",
+          "inverse-on-surface": "#e8f2ff"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "space-xl": "2.5rem",
+          "space-xs": "0.25rem",
+          "margin": "2rem",
+          "space-lg": "1.5rem",
+          "gutter": "1.5rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem"
+        },
+        "fontFamily": {
+          "display-xl": [
+            "Inter"
+          ],
+          "title-sm": [
+            "Inter"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "title-md": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Inter"
+          ],
+          "headline-lg-mobile": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "headline-lg": [
+            "Inter"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "headline-sm": [
+            "Inter"
+          ],
+          "display-xl-mobile": [
+            "Inter"
+          ],
+          "label-md": [
+            "Inter"
+          ]
+        },
+        "fontSize": {
+          "display-xl": [
+            "48px",
+            {
+              "lineHeight": "56px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "title-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "500"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-sm": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "title-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg-mobile": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-sm": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "600"
+            }
+          ],
+          "display-xl-mobile": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "700"
+            }
+          ],
+          "label-md": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-[#F5FAFC] font-body text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-primary-container z-50 flex flex-col pt-space-lg pb-space-lg"><div class="px-space-lg mb-space-lg flex items-center gap-space-sm"><span class="material-symbols-outlined text-tertiary-fixed text-headline-md">water</span><span class="text-headline-sm font-headline font-bold tracking-tight text-on-primary">MARISEL</span></div><nav class="flex-1 px-space-md space-y-space-xs" data-active-classes="bg-surface/10 text-on-primary font-bold rounded-lg"><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">dashboard</span>Dashboard</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="manajemen-pengguna" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">group</span>Manajemen Pengguna</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="manajemen-dataset" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">database</span>Manajemen Dataset</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="pengukuran-lapangan-iot" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">sensors</span>Pengukuran &amp; IoT</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="pengelolaan-analisis" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">analytics</span>Pengelolaan Analisis</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-primary-container hover:bg-surface/5 hover:text-on-primary transition-all" data-path="publikasi-data" href="#"><span class="material-symbols-outlined mr-space-md text-secondary-fixed">public</span>Publikasi Data</a></nav><div class="px-space-lg pt-space-md border-t border-surface/10 flex items-center gap-space-md"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XRnR3dviM1eSAoMDGDPYjEb1ZtLr6IuO43wfTUuWToFMPQ-bwuN1Zxw1VnXoW1cqa_7P79JuOI_FRb-o3TovLbo_LCUZJ25CZcX_69eWDZKOJ4YDMU2Up1r-qbHt1OxkQlSAWmZIEsTbYBe3jKKiJw0CQX5rybC6GaKZy2kycsoLZWvh4WLdgh7vYJurihsdw5AYHnnhEukeGeKovidUfnhvzBhuPMAMyFcTcsbk2kKQj8U2EdkqFT0Q"/><div class="flex flex-col"><span class="text-title-sm text-on-primary font-medium">Admin MARISEL</span><span class="text-body-sm text-on-primary-container">System Operator</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-[#F5FAFC]/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs text-title-sm text-on-surface-variant"><span class="hover:text-on-surface cursor-pointer">Home</span><span class="material-symbols-outlined text-xs">chevron_right</span><span class="text-on-surface font-medium">Dashboard</span></div><div class="h-4 w-[1px] bg-outline-variant/40"></div><div class="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-high rounded-full text-label-sm text-on-surface"><span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span><span>Study Area: Banda Sea Sector</span></div><div class="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-high rounded-full text-label-sm text-on-surface"><span class="material-symbols-outlined text-xs text-tertiary-container">check_circle</span><span>System Optimal</span></div></div><div class="flex items-center gap-space-md"><button class="relative p-space-xs rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><div class="flex items-center gap-space-sm cursor-pointer"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XRnR3dviM1eSAoMDGDPYjEb1ZtLr6IuO43wfTUuWToFMPQ-bwuN1Zxw1VnXoW1cqa_7P79JuOI_FRb-o3TovLbo_LCUZJ25CZcX_69eWDZKOJ4YDMU2Up1r-qbHt1OxkQlSAWmZIEsTbYBe3jKKiJw0CQX5rybC6GaKZy2kycsoLZWvh4WLdgh7vYJurihsdw5AYHnnhEukeGeKovidUfnhvzBhuPMAMyFcTcsbk2kKQj8U2EdkqFT0Q"/><span class="material-symbols-outlined text-on-surface-variant text-sm">expand_more</span></div></div></header><main class="relative pt-16 bg-[#F5FAFC] min-h-screen"><div class="flex flex-col w-full p-space-lg">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md mb-space-lg">
+<div>
+<div class="flex items-center gap-space-xs text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">
+<span class="material-symbols-outlined text-xs">sensors</span>
+<span>Environmental Observation &amp; Device Monitoring</span>
+</div>
+<h1 class="text-headline-lg font-headline text-on-surface">Pengukuran Lapangan &amp; IoT</h1>
+<p class="text-body-md text-on-surface-variant mt-1">Pantau perangkat, amati kondisi sensor, dan kelola data pengukuran lingkungan perairan sekitar Pulau Sangiang.</p>
+</div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="flex items-center gap-space-xs px-space-md py-space-sm bg-surface-container-high hover:bg-surface-container-highest text-on-surface rounded-lg text-title-sm font-medium transition-all shadow-sm" onclick="openModal('manualModal')">
+<span class="material-symbols-outlined text-sm">add</span>
+<span>Input Pengukuran Manual</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-space-sm bg-primary text-on-primary hover:bg-primary-container rounded-lg text-title-sm font-medium transition-all shadow-sm" onclick="openModal('deviceModal')">
+<span class="material-symbols-outlined text-sm">add_circle</span>
+<span>Tambah Perangkat</span>
+</button>
+</div>
+</div>
+<!-- Tabs Navigation -->
+<div class="flex items-center gap-space-sm border-b border-surface-variant mb-space-lg overflow-x-auto">
+<button class="flex items-center gap-space-sm px-space-md py-space-sm border-b-2 border-primary text-primary font-medium text-title-sm transition-all whitespace-nowrap" id="tab-overview" onclick="switchTab('overview')">
+<span class="material-symbols-outlined text-sm">dashboard</span>
+<span>Overview Perangkat</span>
+<span class="px-2 py-0.5 bg-primary-fixed text-on-primary-fixed rounded-full text-label-sm">4</span>
+</button>
+<button class="flex items-center gap-space-sm px-space-md py-space-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-medium text-title-sm transition-all whitespace-nowrap" id="tab-monitoring" onclick="switchTab('monitoring')">
+<span class="material-symbols-outlined text-sm">drive_file_rename_outline</span>
+<span>Monitoring Sensor</span>
+</button>
+<button class="flex items-center gap-space-sm px-space-md py-space-sm border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-medium text-title-sm transition-all whitespace-nowrap" id="tab-history" onclick="switchTab('history')">
+<span class="material-symbols-outlined text-sm">history</span>
+<span>Riwayat Pengukuran</span>
+</button>
+</div>
+<!-- TAB 1: OVERVIEW PERANGKAT -->
+<div class="space-y-space-lg" id="content-overview">
+<!-- Summary Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div>
+<span class="text-label-sm text-on-surface-variant">Total Perangkat</span>
+<h3 class="text-headline-md text-on-surface font-bold mt-1">4</h3>
+<span class="inline-block mt-2 px-2 py-0.5 bg-surface-container-high text-on-surface-variant rounded text-label-sm">Data Demo</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">sensors</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div>
+<span class="text-label-sm text-on-surface-variant">Online</span>
+<h3 class="text-headline-md text-tertiary-container font-bold mt-1">2</h3>
+<span class="inline-block mt-2 px-2 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed rounded text-label-sm">Aktif Realtime</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed/20 flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined">wifi</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div>
+<span class="text-label-sm text-on-surface-variant">Offline</span>
+<h3 class="text-headline-md text-error font-bold mt-1">1</h3>
+<span class="inline-block mt-2 px-2 py-0.5 bg-error-container text-on-error-container rounded text-label-sm">Perlu Cek</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-error-container/40 flex items-center justify-center text-error">
+<span class="material-symbols-outlined">wifi_off</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div>
+<span class="text-label-sm text-on-surface-variant">Belum Terhubung</span>
+<h3 class="text-headline-md text-on-surface-variant font-bold mt-1">1</h3>
+<span class="inline-block mt-2 px-2 py-0.5 bg-surface-container-high text-on-surface-variant rounded text-label-sm">Simulasi / Draft</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">pending</span>
+</div>
+</div>
+</div>
+<!-- Device Table -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="p-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="relative w-full sm:w-80">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-sm">search</span>
+</span>
+<input class="w-full pl-9 pr-4 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none focus:ring-1 focus:ring-tertiary-fixed-dim" placeholder="Cari perangkat atau lokasi..." type="text"/>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto">
+<select class="px-space-md py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none">
+<option>Semua Status</option>
+<option>Online</option>
+<option>Offline</option>
+<option>Simulasi</option>
+</select>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-label-sm text-on-surface-variant uppercase tracking-wider">
+<th class="p-space-md font-medium">Device ID &amp; Nama</th>
+<th class="p-space-md font-medium">Lokasi</th>
+<th class="p-space-md font-medium">Jenis / Controller</th>
+<th class="p-space-md font-medium">Status</th>
+<th class="p-space-md font-medium">Sensor Terpasang</th>
+<th class="p-space-md font-medium">Terakhir Hubung</th>
+<th class="p-space-md font-medium text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-variant text-body-md text-on-surface">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-medium">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>
+<div>
+<div>IOT-SGI-001</div>
+<div class="text-body-sm text-on-surface-variant">Buoy Sangiang Utara</div>
+</div>
+</div>
+</td>
+<td class="p-space-md text-on-surface-variant">Pulau Sangiang Utara (5.95° S, 105.85° E)</td>
+<td class="p-space-md">IoT Fisik / ESP32-S3</td>
+<td class="p-space-md"><span class="px-2 py-0.5 bg-tertiary-container text-on-tertiary-container rounded-full text-label-sm">Online</span></td>
+<td class="p-space-md"><div class="flex gap-1"><span class="px-1.5 py-0.5 bg-surface-container-high rounded text-body-sm">SST</span><span class="px-1.5 py-0.5 bg-surface-container-high rounded text-body-sm">Salinity</span><span class="px-1.5 py-0.5 bg-surface-container-high rounded text-body-sm">pH</span><span class="px-1.5 py-0.5 bg-surface-container-high rounded text-body-sm">DO</span></div></td>
+<td class="p-space-md text-on-surface-variant">2 menit lalu</td>
+<td class="p-space-md text-right">
+<button class="p-1 hover:bg-surface-container-high rounded text-on-surface-variant hover:text-on-surface transition-colors" onclick="openDrawer('IOT-SGI-001')">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-medium">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>
+<div>
+<div>IOT-SGI-002</div>
+<div class="text-body-sm text-on-surface-variant">Stasiun Pesisir Teluk</div>
+</div>
+</div>
+</td>
+<td class="p-space-md text-on-surface-variant">Pantai Barat Sangiang (5.97° S, 105.83° E)</td>
+<td class="p-space-md">IoT Fisik / Raspberry Pi 4</td>
+<td class="p-space-md"><span class="px-2 py-0.5 bg-tertiary-container text-on-tertiary-container rounded-full text-label-sm">Online</span></td>
+<td class="p-space-md"><div class="flex gap-1"><span class="px-1.5 py-0.5 bg-surface-container-high rounded text-body-sm">SST</span><span class="px-1.5 py-0.5 bg-surface-container-high rounded text-body-sm">pH</span><span class="px-1.5 py-0.5 bg-surface-container-high rounded text-body-sm">Turbidity</span></div></td>
+<td class="p-space-md text-on-surface-variant">5 menit lalu</td>
+<td class="p-space-md text-right">
+<button class="p-1 hover:bg-surface-container-high rounded text-on-surface-variant hover:text-on-surface transition-colors" onclick="openDrawer('IOT-SGI-002')">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-medium">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<div>
+<div>IOT-SGI-003</div>
+<div class="text-body-sm text-on-surface-variant">Buoy Karang Buaya</div>
+</div>
+</div>
+</td>
+<td class="p-space-md text-on-surface-variant">Perairan Karang (5.94° S, 105.87° E)</td>
+<td class="p-space-md">IoT Fisik / ESP32</td>
+<td class="p-space-md"><span class="px-2 py-0.5 bg-error-container text-on-error-container rounded-full text-label-sm">Offline</span></td>
+<td class="p-space-md"><div class="flex gap-1"><span class="px-1.5 py-0.5 bg-surface-container-high rounded text-body-sm">SST</span><span class="px-1.5 py-0.5 bg-surface-container-high rounded text-body-sm">Salinity</span></div></td>
+<td class="p-space-md text-on-surface-variant">4 jam lalu</td>
+<td class="p-space-md text-right">
+<button class="p-1 hover:bg-surface-container-high rounded text-on-surface-variant hover:text-on-surface transition-colors" onclick="openDrawer('IOT-SGI-003')">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-medium">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-outline"></span>
+<div>
+<div>IOT-SGI-004</div>
+<div class="text-body-sm text-on-surface-variant">Simulasi Arus Selar</div>
+</div>
+</div>
+</td>
+<td class="p-space-md text-on-surface-variant">Model Digital (Selat Sunda)</td>
+<td class="p-space-md">Simulasi Komputasi</td>
+<td class="p-space-md"><span class="px-2 py-0.5 bg-surface-container-high text-on-surface rounded-full text-label-sm">Simulasi</span></td>
+<td class="p-space-md"><div class="flex gap-1"><span class="px-1.5 py-0.5 bg-surface-container-high rounded text-body-sm">Currents</span><span class="px-1.5 py-0.5 bg-surface-container-high rounded text-body-sm">SST</span></div></td>
+<td class="p-space-md text-on-surface-variant">Realtime Model</td>
+<td class="p-space-md text-right">
+<button class="p-1 hover:bg-surface-container-high rounded text-on-surface-variant hover:text-on-surface transition-colors" onclick="openDrawer('IOT-SGI-004')">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- TAB 2: MONITORING SENSOR -->
+<div class="space-y-space-lg hidden" id="content-monitoring">
+<!-- Filters Bar -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md flex-wrap">
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Perangkat</label>
+<select class="px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none">
+<option>Semua Perangkat</option>
+<option>IOT-SGI-001 (Buoy Sangiang Utara)</option>
+<option>IOT-SGI-002 (Stasiun Pesisir)</option>
+<option>IOT-SGI-003 (Buoy Karang)</option>
+</select>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Sumber Data</label>
+<select class="px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none">
+<option>Semua Sumber</option>
+<option>IoT Fisik</option>
+<option>Simulasi</option>
+<option>Input Manual</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Rentang Waktu</label>
+<div class="flex items-center bg-surface-container-low rounded-lg p-1">
+<button class="px-3 py-1 bg-surface-container-lowest text-on-surface rounded text-label-sm font-medium shadow-sm">1 Jam</button>
+<button class="px-3 py-1 text-on-surface-variant rounded text-label-sm">6 Jam</button>
+<button class="px-3 py-1 text-on-surface-variant rounded text-label-sm">24 Jam</button>
+<button class="px-3 py-1 text-on-surface-variant rounded text-label-sm">7 Hari</button>
+</div>
+</div>
+</div>
+<!-- Main Sensor Metric Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm relative overflow-hidden">
+<div class="flex justify-between items-start">
+<span class="text-label-sm text-on-surface-variant">Suhu Air (SST)</span>
+<span class="px-2 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed rounded text-label-sm">Optimal</span>
+</div>
+<div class="mt-2 flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-bold text-on-surface">29.1</span>
+<span class="text-title-sm text-on-surface-variant">°C</span>
+</div>
+<div class="mt-4 flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>Min: 28.5°C | Max: 29.8°C</span>
+<span class="text-tertiary-container font-medium">+0.2°C</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm relative overflow-hidden">
+<div class="flex justify-between items-start">
+<span class="text-label-sm text-on-surface-variant">Salinitas</span>
+<span class="px-2 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed rounded text-label-sm">Normal</span>
+</div>
+<div class="mt-2 flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-bold text-on-surface">30.5</span>
+<span class="text-title-sm text-on-surface-variant">PSU</span>
+</div>
+<div class="mt-4 flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>Min: 30.1 | Max: 31.0</span>
+<span class="text-on-surface-variant">-0.1 PSU</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm relative overflow-hidden">
+<div class="flex justify-between items-start">
+<span class="text-label-sm text-on-surface-variant">Derajat Keasaman (pH)</span>
+<span class="px-2 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed rounded text-label-sm">Stabil</span>
+</div>
+<div class="mt-2 flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-bold text-on-surface">8.1</span>
+<span class="text-title-sm text-on-surface-variant">pH</span>
+</div>
+<div class="mt-4 flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>Min: 7.9 | Max: 8.3</span>
+<span class="text-tertiary-container font-medium">0.0</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm relative overflow-hidden">
+<div class="flex justify-between items-start">
+<span class="text-label-sm text-on-surface-variant">Oksigen Terlarut (DO)</span>
+<span class="px-2 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed rounded text-label-sm">Baik</span>
+</div>
+<div class="mt-2 flex items-baseline gap-space-xs">
+<span class="text-headline-lg font-bold text-on-surface">6.4</span>
+<span class="text-title-sm text-on-surface-variant">mg/L</span>
+</div>
+<div class="mt-4 flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>Min: 6.0 | Max: 6.8</span>
+<span class="text-tertiary-container font-medium">+0.3 mg/L</span>
+</div>
+</div>
+</div>
+<!-- Chart Section -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md mb-space-lg">
+<div>
+<h3 class="text-headline-sm font-headline text-on-surface">Tren Pengukuran Sensor</h3>
+<p class="text-body-md text-on-surface-variant">Grafik real-time parameter fisika-kimia perairan Pulau Sangiang</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<select class="px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none">
+<option>Suhu Air (°C)</option>
+<option>Salinitas (PSU)</option>
+<option>Derajat Keasaman (pH)</option>
+<option>Oksigen Terlarut (DO)</option>
+</select>
+</div>
+</div>
+<div class="h-72 w-full bg-surface-container-low rounded-lg flex items-center justify-center relative overflow-hidden">
+<!-- SVG Sparkline Chart Mock -->
+<svg class="absolute inset-0 w-full h-full p-4" preserveaspectratio="none" viewbox="0 0 500 200">
+<path d="M 0,150 Q 80,120 160,140 T 320,100 T 500,80 L 500,200 L 0,200 Z" fill="rgba(0,162,155,0.1)"></path>
+<path d="M 0,150 Q 80,120 160,140 T 320,100 T 500,80" fill="none" stroke="#00a29b" stroke-width="3"></path>
+</svg>
+<div class="absolute bottom-4 left-4 flex items-center gap-space-sm text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-tertiary-container"></span> Realtime Stream</span>
+<span>•</span>
+<span>Update setiap 30 detik</span>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 3: RIWAYAT PENGUKURAN -->
+<div class="space-y-space-lg hidden" id="content-history">
+<!-- Summary Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<span class="text-label-sm text-on-surface-variant">Total Pengukuran</span>
+<h3 class="text-headline-md text-on-surface font-bold mt-1">1,482</h3>
+<span class="text-body-sm text-tertiary-container mt-1 inline-block">Semua Sensor &amp; Manual</span>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<span class="text-label-sm text-on-surface-variant">Pengukuran IoT</span>
+<h3 class="text-headline-md text-on-surface font-bold mt-1">1,240</h3>
+<span class="text-body-sm text-on-surface-variant mt-1 inline-block">Otomatis Terkirim</span>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<span class="text-label-sm text-on-surface-variant">Pengukuran Manual</span>
+<h3 class="text-headline-md text-on-surface font-bold mt-1">142</h3>
+<span class="text-body-sm text-on-surface-variant mt-1 inline-block">Input Lapangan</span>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<span class="text-label-sm text-on-surface-variant">Pengukuran Simulasi</span>
+<h3 class="text-headline-md text-on-surface font-bold mt-1">100</h3>
+<span class="text-body-sm text-on-surface-variant mt-1 inline-block">Model Komputasi</span>
+</div>
+</div>
+<!-- Interactive Toolbar & Table -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="p-space-md grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-space-sm">
+<div class="relative">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-sm">search</span>
+</span>
+<input class="w-full pl-9 pr-4 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="Cari ID/Lokasi..." type="text"/>
+</div>
+<select class="px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none">
+<option>Semua Perangkat</option>
+<option>IOT-SGI-001</option>
+<option>IOT-SGI-002</option>
+<option>IOT-SGI-003</option>
+</select>
+<select class="px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none">
+<option>Semua Sumber</option>
+<option>IoT Fisik</option>
+<option>Manual</option>
+<option>Simulasi</option>
+</select>
+<select class="px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none">
+<option>Status: Semua</option>
+<option>Valid</option>
+<option>Perlu Pemeriksaan</option>
+<option>Tidak Valid</option>
+</select>
+<input class="px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" type="date"/>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-label-sm text-on-surface-variant uppercase tracking-wider">
+<th class="p-space-md font-medium">Waktu</th>
+<th class="p-space-md font-medium">Device / Sumber</th>
+<th class="p-space-md font-medium">Lokasi</th>
+<th class="p-space-md font-medium">Kedalaman</th>
+<th class="p-space-md font-medium">SST (°C)</th>
+<th class="p-space-md font-medium">Salinitas</th>
+<th class="p-space-md font-medium">pH</th>
+<th class="p-space-md font-medium">DO</th>
+<th class="p-space-md font-medium">Status Kualitas</th>
+<th class="p-space-md font-medium text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-variant text-body-md text-on-surface">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-md text-on-surface-variant">24 Okt 2023, 14:30</td>
+<td class="p-space-md font-medium">IOT-SGI-001<div class="text-body-sm text-on-surface-variant">IoT Fisik</div></td>
+<td class="p-space-md text-on-surface-variant">Pulau Sangiang Utara</td>
+<td class="p-space-md">5.0 m</td>
+<td class="p-space-md font-medium">29.1</td>
+<td class="p-space-md">30.5</td>
+<td class="p-space-md">8.1</td>
+<td class="p-space-md">6.4</td>
+<td class="p-space-md"><span class="px-2 py-0.5 bg-tertiary-container text-on-tertiary-container rounded-full text-label-sm">Valid</span></td>
+<td class="p-space-md text-right">
+<button class="p-1 hover:bg-surface-container-high rounded text-on-surface-variant hover:text-on-surface transition-colors" onclick="openReviewModal('IOT-SGI-001')">
+<span class="material-symbols-outlined text-sm">rate_review</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-md text-on-surface-variant">24 Okt 2023, 14:00</td>
+<td class="p-space-md font-medium">MANUAL-04<div class="text-body-sm text-on-surface-variant">Input Manual</div></td>
+<td class="p-space-md text-on-surface-variant">Pantai Barat Sangiang</td>
+<td class="p-space-md">2.0 m</td>
+<td class="p-space-md font-medium">29.4</td>
+<td class="p-space-md">30.2</td>
+<td class="p-space-md">8.0</td>
+<td class="p-space-md">6.2</td>
+<td class="p-space-md"><span class="px-2 py-0.5 bg-surface-container-high text-on-surface-variant rounded-full text-label-sm">Perlu Cek</span></td>
+<td class="p-space-md text-right">
+<button class="p-1 hover:bg-surface-container-high rounded text-on-surface-variant hover:text-on-surface transition-colors" onclick="openReviewModal('MANUAL-04')">
+<span class="material-symbols-outlined text-sm">rate_review</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-md text-on-surface-variant">24 Okt 2023, 13:30</td>
+<td class="p-space-md font-medium">IOT-SGI-002<div class="text-body-sm text-on-surface-variant">IoT Fisik</div></td>
+<td class="p-space-md text-on-surface-variant">Stasiun Pesisir Teluk</td>
+<td class="p-space-md">1.5 m</td>
+<td class="p-space-md font-medium">29.0</td>
+<td class="p-space-md">30.7</td>
+<td class="p-space-md">8.2</td>
+<td class="p-space-md">6.5</td>
+<td class="p-space-md"><span class="px-2 py-0.5 bg-tertiary-container text-on-tertiary-container rounded-full text-label-sm">Valid</span></td>
+<td class="p-space-md text-right">
+<button class="p-1 hover:bg-surface-container-high rounded text-on-surface-variant hover:text-on-surface transition-colors" onclick="openReviewModal('IOT-SGI-002')">
+<span class="material-symbols-outlined text-sm">rate_review</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- MODAL: Tambah Perangkat -->
+<div class="fixed inset-0 bg-primary/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-space-md" id="deviceModal">
+<div class="bg-surface-container-lowest w-full max-w-2xl rounded-xl shadow-xl overflow-hidden flex flex-col max-h-[921px]">
+<div class="p-space-md bg-surface-container-low flex items-center justify-between">
+<h3 class="text-headline-sm font-headline text-on-surface">Tambah Perangkat IoT</h3>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="closeModal('deviceModal')">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-space-lg overflow-y-auto space-y-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Device ID</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="Contoh: IOT-SGI-005" type="text"/>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Nama Perangkat</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="Contoh: Buoy Sangiang Selatan" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Lokasi</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" type="text" value="Perairan sekitar Pulau Sangiang, Banten"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Koordinat (Latitude, Longitude)</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="5.98° S, 105.82° E" type="text"/>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Jenis Sumber Data</label>
+<select class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none">
+<option>IoT Fisik</option>
+<option>Simulasi Komputasi</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Controller / Hardware</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="ESP32-S3 / Raspberry Pi" type="text"/>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Kedalaman Pengukuran (m)</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="5.0" type="number"/>
+</div>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Sensor Terpasang</label>
+<div class="flex gap-space-md mt-2 flex-wrap">
+<label class="flex items-center gap-space-xs"><input checked="" class="rounded text-primary" type="checkbox"/> Temperature (SST)</label>
+<label class="flex items-center gap-space-xs"><input checked="" class="rounded text-primary" type="checkbox"/> Salinity</label>
+<label class="flex items-center gap-space-xs"><input checked="" class="rounded text-primary" type="checkbox"/> pH</label>
+<label class="flex items-center gap-space-xs"><input checked="" class="rounded text-primary" type="checkbox"/> Dissolved Oxygen</label>
+</div>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Deskripsi &amp; Catatan</label>
+<textarea class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="Keterangan operasional perangkat..." rows="3"></textarea>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low flex items-center justify-end gap-space-sm">
+<button class="px-space-md py-2 bg-surface-container-high text-on-surface rounded-lg text-title-sm" onclick="closeModal('deviceModal')">Batal</button>
+<button class="px-space-md py-2 bg-primary text-on-primary rounded-lg text-title-sm" onclick="closeModal('deviceModal')">Simpan Perangkat</button>
+</div>
+</div>
+</div>
+<!-- MODAL: Input Pengukuran Manual -->
+<div class="fixed inset-0 bg-primary/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-space-md" id="manualModal">
+<div class="bg-surface-container-lowest w-full max-w-2xl rounded-xl shadow-xl overflow-hidden flex flex-col max-h-[921px]">
+<div class="p-space-md bg-surface-container-low flex items-center justify-between">
+<h3 class="text-headline-sm font-headline text-on-surface">Input Pengukuran Manual</h3>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="closeModal('manualModal')">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-space-lg overflow-y-auto space-y-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Lokasi Pengukuran</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" type="text" value="Pulau Sangiang Utara"/>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Nama Observer</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="Tim Riset MARISEL" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Tanggal</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" type="date"/>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Waktu</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" type="time"/>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Kedalaman (m)</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" step="0.1" type="number" value="5.0"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-4 gap-space-md">
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Suhu (°C)</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="29.1" step="0.1" type="number"/>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Salinitas (PSU)</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="30.5" step="0.1" type="number"/>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">pH</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="8.1" step="0.1" type="number"/>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">DO (mg/L)</label>
+<input class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="6.4" step="0.1" type="number"/>
+</div>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-1">Catatan Lapangan</label>
+<textarea class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-body-md text-on-surface focus:outline-none" placeholder="Kondisi cuaca, gelombang, atau catatan penangkapan ikan..." rows="3"></textarea>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low flex items-center justify-end gap-space-sm">
+<button class="px-space-md py-2 bg-surface-container-high text-on-surface rounded-lg text-title-sm" onclick="closeModal('manualModal')">Batal</button>
+<button class="px-space-md py-2 bg-primary text-on-primary rounded-lg text-title-sm" onclick="closeModal('manualModal')">Simpan Pengukuran</button>
+</div>
+</div>
+</div>
+<!-- DRAWER: Detail Perangkat -->
+<div class="fixed inset-y-0 right-0 w-full max-w-md bg-surface-container-lowest shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col" id="deviceDrawer">
+<div class="p-space-md bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary">sensors</span>
+<h3 class="text-headline-sm font-headline text-on-surface" id="drawerTitle">Detail Perangkat</h3>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="closeDrawer()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-space-lg overflow-y-auto space-y-space-md flex-1">
+<div class="p-space-md bg-surface-container-low rounded-xl">
+<span class="text-label-sm text-on-surface-variant">Status Koneksi</span>
+<div class="flex items-center gap-space-sm mt-1">
+<span class="w-3 h-3 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>
+<span class="text-title-md font-medium text-on-surface">Online &amp; Mentransmisi Data</span>
+</div>
+</div>
+<div class="space-y-space-sm">
+<div class="flex justify-between py-2 border-b border-surface-variant">
+<span class="text-on-surface-variant">Lokasi</span>
+<span class="font-medium text-on-surface">Pulau Sangiang Utara</span>
+</div>
+<div class="flex justify-between py-2 border-b border-surface-variant">
+<span class="text-on-surface-variant">Koordinat</span>
+<span class="font-medium text-on-surface">5.95° S, 105.85° E</span>
+</div>
+<div class="flex justify-between py-2 border-b border-surface-variant">
+<span class="text-on-surface-variant">Hardware</span>
+<span class="font-medium text-on-surface">ESP32-S3 Module</span>
+</div>
+<div class="flex justify-between py-2 border-b border-surface-variant">
+<span class="text-on-surface-variant">Baterai / Daya</span>
+<span class="font-medium text-tertiary-container">94% (Solar Charged)</span>
+</div>
+</div>
+<div>
+<h4 class="text-title-sm font-medium text-on-surface mb-2">Kalibrasi Sensor Terakhir</h4>
+<div class="p-space-md bg-surface-container-low rounded-xl text-body-sm text-on-surface-variant space-y-1">
+<div>• Sensor SST: 10 Okt 2023 (Valid)</div>
+<div>• Sensor Salinitas: 10 Okt 2023 (Valid)</div>
+<div>• Sensor pH: 15 Sep 2023 (Perlu Cek)</div>
+</div>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low flex items-center justify-between">
+<button class="px-space-md py-2 bg-error-container text-on-error-container rounded-lg text-title-sm">Reset Perangkat</button>
+<button class="px-space-md py-2 bg-primary text-on-primary rounded-lg text-title-sm">Konfigurasi</button>
+</div>
+</div>
+<!-- SCRIPT FOR INTERACTIVITY -->
+<script>
+    function switchTab(tabName) {
+      ['overview', 'monitoring', 'history'].forEach(t => {
+        document.getElementById('content-' + t).classList.add('hidden');
+        document.getElementById('tab-' + t).classList.remove('border-primary', 'text-primary');
+        document.getElementById('tab-' + t).classList.add('border-transparent', 'text-on-surface-variant');
+      });
+      document.getElementById('content-' + tabName).classList.remove('hidden');
+      document.getElementById('tab-' + tabName).classList.remove('border-transparent', 'text-on-surface-variant');
+      document.getElementById('tab-' + tabName).classList.add('border-primary', 'text-primary');
+    }
+
+    function openModal(modalId) {
+      document.getElementById(modalId).classList.remove('hidden');
+    }
+
+    function closeModal(modalId) {
+      document.getElementById(modalId).classList.add('hidden');
+    }
+
+    function openDrawer(deviceId) {
+      document.getElementById('drawerTitle').innerText = 'Detail Perangkat: ' + deviceId;
+      document.getElementById('deviceDrawer').classList.remove('translate-x-full');
+    }
+
+    function closeDrawer() {
+      document.getElementById('deviceDrawer').classList.add('translate-x-full');
+    }
+
+    function openReviewModal(id) {
+      alert('Review Kualitas Data untuk ' + id + ': Status disetujui sebagai Valid.');
+    }
+  </script>
+</div></main></div></body></html>

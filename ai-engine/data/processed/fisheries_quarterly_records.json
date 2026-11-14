@@ -1,0 +1,182 @@
+[
+  {
+    "year": 2022,
+    "quarter": 1,
+    "quarter_label": "Triwulan 1 (Jan-Mar)",
+    "vessel_count": 2644,
+    "catch_kg": 344533.0,
+    "cpue_proxy_kg_per_vessel": 130.31,
+    "notes": "Musim puncak penangkapan Selar Kuning awal tahun"
+  },
+  {
+    "year": 2022,
+    "quarter": 2,
+    "quarter_label": "Triwulan 2 (Apr-Jun)",
+    "vessel_count": 1762,
+    "catch_kg": 988.0,
+    "cpue_proxy_kg_per_vessel": 0.56,
+    "notes": "Peralihan musim barat ke timur"
+  },
+  {
+    "year": 2022,
+    "quarter": 3,
+    "quarter_label": "Triwulan 3 (Jul-Sep)",
+    "vessel_count": 1322,
+    "catch_kg": 1025.0,
+    "cpue_proxy_kg_per_vessel": 0.78,
+    "notes": "Musim timur / upwelling Selat Sunda"
+  },
+  {
+    "year": 2022,
+    "quarter": 4,
+    "quarter_label": "Triwulan 4 (Okt-Des)",
+    "vessel_count": 3084,
+    "catch_kg": 10395.0,
+    "cpue_proxy_kg_per_vessel": 3.37,
+    "notes": "Peralihan musim barat"
+  },
+  {
+    "year": 2023,
+    "quarter": 1,
+    "quarter_label": "Triwulan 1 (Jan-Mar)",
+    "vessel_count": 1713,
+    "catch_kg": 271.0,
+    "cpue_proxy_kg_per_vessel": 0.16,
+    "notes": "Penurunan drastis hasil tangkapan"
+  },
+  {
+    "year": 2023,
+    "quarter": 2,
+    "quarter_label": "Triwulan 2 (Apr-Jun)",
+    "vessel_count": 1142,
+    "catch_kg": 4927.0,
+    "cpue_proxy_kg_per_vessel": 4.31,
+    "notes": "Awal perkembangan El Nino"
+  },
+  {
+    "year": 2023,
+    "quarter": 3,
+    "quarter_label": "Triwulan 3 (Jul-Sep)",
+    "vessel_count": 857,
+    "catch_kg": 6703.0,
+    "cpue_proxy_kg_per_vessel": 7.82,
+    "notes": "Puncak tangkapan tahun 2023"
+  },
+  {
+    "year": 2023,
+    "quarter": 4,
+    "quarter_label": "Triwulan 4 (Okt-Des)",
+    "vessel_count": 1999,
+    "catch_kg": 1555.0,
+    "cpue_proxy_kg_per_vessel": 0.78,
+    "notes": "Super El Nino intensif"
+  },
+  {
+    "year": 2024,
+    "quarter": 1,
+    "quarter_label": "Triwulan 1 (Jan-Mar)",
+    "vessel_count": 2036,
+    "catch_kg": 1041.0,
+    "cpue_proxy_kg_per_vessel": 0.51,
+    "notes": "Akhir fase El Nino kuat"
+  },
+  {
+    "year": 2024,
+    "quarter": 2,
+    "quarter_label": "Triwulan 2 (Apr-Jun)",
+    "vessel_count": 1357,
+    "catch_kg": 1633.0,
+    "cpue_proxy_kg_per_vessel": 1.2,
+    "notes": "Transisi fase netral"
+  },
+  {
+    "year": 2024,
+    "quarter": 3,
+    "quarter_label": "Triwulan 3 (Jul-Sep)",
+    "vessel_count": 1018,
+    "catch_kg": 476.0,
+    "cpue_proxy_kg_per_vessel": 0.47,
+    "notes": "Upwelling musim timur"
+  },
+  {
+    "year": 2024,
+    "quarter": 4,
+    "quarter_label": "Triwulan 4 (Okt-Des)",
+    "vessel_count": 2376,
+    "catch_kg": 551.0,
+    "cpue_proxy_kg_per_vessel": 0.23,
+    "notes": "Fase netral berkelanjutan"
+  },
+  {
+    "year": 2025,
+    "quarter": 1,
+    "quarter_label": "Triwulan 1 (Jan-Mar)",
+    "vessel_count": 1313,
+    "catch_kg": 876.0,
+    "cpue_proxy_kg_per_vessel": 0.67,
+    "notes": "Kondisi penangkapan tenang"
+  },
+  {
+    "year": 2025,
+    "quarter": 2,
+    "quarter_label": "Triwulan 2 (Apr-Jun)",
+    "vessel_count": 876,
+    "catch_kg": 4921.0,
+    "cpue_proxy_kg_per_vessel": 5.62,
+    "notes": "Peningkatan hasil tangkapan"
+  },
+  {
+    "year": 2025,
+    "quarter": 3,
+    "quarter_label": "Triwulan 3 (Jul-Sep)",
+    "vessel_count": 657,
+    "catch_kg": 11922.0,
+    "cpue_proxy_kg_per_vessel": 18.15,
+    "notes": "Puncak produksi tahun 2025"
+  },
+  {
+    "year": 2025,
+    "quarter": 4,
+    "quarter_label": "Triwulan 4 (Okt-Des)",
+    "vessel_count": 1532,
+    "catch_kg": 3990.0,
+    "cpue_proxy_kg_per_vessel": 2.6,
+    "notes": "Penurunan pasca musim timur"
+  },
+  {
+    "year": 2026,
+    "quarter": 1,
+    "quarter_label": "Triwulan 1 (Jan-Mar)",
+    "vessel_count": 721,
+    "catch_kg": 0.0,
+    "cpue_proxy_kg_per_vessel": 0.0,
+    "notes": "Nol tangkapan tercatat pada Triwulan 1 2026"
+  },
+  {
+    "year": 2026,
+    "quarter": 2,
+    "quarter_label": "Triwulan 2 (Apr-Jun)",
+    "vessel_count": 480,
+    "catch_kg": 2022.0,
+    "cpue_proxy_kg_per_vessel": 4.21,
+    "notes": "Produksi kembali terdata"
+  },
+  {
+    "year": 2026,
+    "quarter": 3,
+    "quarter_label": "Triwulan 3 (Jul-Sep)",
+    "vessel_count": 360,
+    "catch_kg": 922.0,
+    "cpue_proxy_kg_per_vessel": 2.56,
+    "notes": "Musim timur 2026"
+  },
+  {
+    "year": 2026,
+    "quarter": 4,
+    "quarter_label": "Triwulan 4 (Okt-Des)",
+    "vessel_count": 842,
+    "catch_kg": 938.0,
+    "cpue_proxy_kg_per_vessel": 1.11,
+    "notes": "Triwulan 4 2026"
+  }
+]
