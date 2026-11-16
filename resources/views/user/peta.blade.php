@@ -169,21 +169,21 @@
                 </div>
 
                 {{-- Temporal Selectors --}}
-                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-2 shrink-0">
-                    <div class="flex items-center bg-surface-container rounded-2xl p-1 border border-outline-variant/20 shadow-sm text-xs">
-                        <span class="px-2.5 text-on-surface-variant font-bold text-[10px] uppercase tracking-wider">Tahun:</span>
+                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-2 shrink-0 max-w-full">
+                    <div class="flex items-center bg-surface-container rounded-2xl p-1 border border-outline-variant/20 shadow-sm text-xs overflow-x-auto max-w-full">
+                        <span class="px-2.5 text-on-surface-variant font-bold text-[10px] uppercase tracking-wider shrink-0">Tahun:</span>
                         @foreach ($availableYears as $yr)
                             <a href="{{ route('user.peta', ['year' => $yr, 'quarter' => $selectedQuarter]) }}"
-                               class="px-2.5 py-1 rounded-xl font-bold transition-all {{ $selectedYear === $yr ? ($yr === 2027 ? 'bg-amber-500 text-white shadow-sm' : 'bg-primary text-on-primary shadow-sm') : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high' }}">
+                               class="px-2.5 py-1 rounded-xl font-bold transition-all shrink-0 {{ $selectedYear === $yr ? ($yr === 2027 ? 'bg-amber-500 text-white shadow-sm' : 'bg-primary text-on-primary shadow-sm') : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high' }}">
                                 {{ $yr }}
                             </a>
                         @endforeach
                     </div>
-                    <div class="flex items-center bg-surface-container rounded-2xl p-1 border border-outline-variant/20 shadow-sm text-xs">
-                        <span class="px-2.5 text-on-surface-variant font-bold text-[10px] uppercase tracking-wider">Periode:</span>
+                    <div class="flex items-center bg-surface-container rounded-2xl p-1 border border-outline-variant/20 shadow-sm text-xs overflow-x-auto max-w-full">
+                        <span class="px-2.5 text-on-surface-variant font-bold text-[10px] uppercase tracking-wider shrink-0">Periode:</span>
                         @foreach ($availableQuarters as $q)
                             <a href="{{ route('user.peta', ['year' => $selectedYear, 'quarter' => $q]) }}"
-                               class="px-2.5 py-1 rounded-xl font-bold transition-all {{ $selectedQuarter === $q ? 'bg-secondary text-on-secondary shadow-sm' : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high' }}">
+                               class="px-2.5 py-1 rounded-xl font-bold transition-all shrink-0 {{ $selectedQuarter === $q ? 'bg-secondary text-on-secondary shadow-sm' : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high' }}">
                                 {{ $q === 'annual' ? 'Tahunan' : $q }}
                             </a>
                         @endforeach
@@ -343,7 +343,7 @@
                 <div class="marisel-peta-col-map space-y-4">
                     <div class="relative bg-surface-container-lowest rounded-2xl border border-outline-variant/20 shadow-md" style="overflow: visible;">
                         {{-- Leaflet Map Canvas — overflow-hidden on canvas only for rounded corners --}}
-                        <div id="marisel-map" class="w-full z-10 rounded-t-2xl" style="height: 580px; min-height: 580px; width: 100%; overflow: hidden;"></div>
+                        <div id="marisel-map" class="w-full z-10 rounded-t-2xl" style="height: clamp(380px, 60vh, 580px); min-height: 380px; width: 100%; overflow: hidden;"></div>
 
                         {{-- Top-Left: Active Layer Indicator --}}
                         <div class="absolute top-3 left-3 z-20 flex flex-col gap-1.5 pointer-events-none">
@@ -407,7 +407,7 @@
 
                     {{-- ── ENVIRONMENTAL ANNUAL STATS CARDS (below map) ── --}}
                     @if(!$isPredictionMode)
-                        <div class="grid grid-cols-3 gap-3">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                             @php
                                 $envCards = [
                                     ['key' => 'spl', 'label' => 'SPL', 'fullName' => 'Suhu Muka Laut', 'icon' => 'thermostat', 'stat' => $splStat, 'color' => 'text-red-600 bg-red-50 border-red-100'],

@@ -9,7 +9,7 @@
     $deletedDatasets = $deletedDatasets ?? collect();
 @endphp
 
-    <div class="px-6 py-6 flex flex-col gap-6" x-data="{
+    <div class="px-4 sm:px-6 py-6 flex flex-col gap-6" x-data="{
         uploadModalOpen: false,
         detailModalOpen: false,
         deleteModalOpen: false,

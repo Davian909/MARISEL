@@ -10,7 +10,7 @@
 
 <div class="flex flex-col w-full pb-10">
     <!-- Top Welcome Header & Date Range Filter -->
-    <div class="px-6 pt-6 pb-4 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+    <div class="px-4 sm:px-6 pt-6 pb-4 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div class="flex flex-col gap-1">
             <div class="flex items-center gap-2">
                 <h1 class="text-2xl lg:text-3xl font-headline font-bold text-on-surface">Selamat Datang, Administrator</h1>
@@ -32,7 +32,7 @@
     </div>
 
     <!-- 4 KPI Cards -->
-    <div class="px-6 mb-6">
+    <div class="px-4 sm:px-6 mb-6">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <!-- Total Pengguna -->
             <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-all cursor-pointer group">
@@ -103,7 +103,7 @@
     </div>
 
     <!-- Quick Actions Banner -->
-    <div class="px-6 mb-6">
+    <div class="px-4 sm:px-6 mb-6">
         <div class="bg-primary-container text-on-primary p-5 rounded-xl flex flex-wrap items-center justify-between gap-4 shadow-sm">
             <div class="flex items-center gap-3">
                 <div class="w-12 h-12 rounded-xl bg-surface/10 flex items-center justify-center text-secondary-fixed">
@@ -132,7 +132,7 @@
     </div>
 
     <!-- Grid: Tren Kondisi Lingkungan (8 cols) & Status Analisis (4 cols) -->
-    <div class="px-6 mb-6">
+    <div class="px-4 sm:px-6 mb-6">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
             <!-- Left: Tren Kondisi Lingkungan Chart -->
             <div class="lg:col-span-8 bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm flex flex-col justify-between">
@@ -284,7 +284,7 @@
     </div>
 
     <!-- Ringkasan Modul Terintegrasi MARISEL -->
-    <div class="px-6 mb-6">
+    <div class="px-4 sm:px-6 mb-6">
         <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm">
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-4">
                 <div>
@@ -369,7 +369,7 @@
     </div>
 
     <!-- Pemeriksaan Dataset Terbaru (Table + Search + Filter) -->
-    <div class="px-6 mb-6">
+    <div class="px-4 sm:px-6 mb-6">
         <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm">
             <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 mb-4">
                 <div>
@@ -465,7 +465,7 @@
     </div>
 
     <!-- Grid: Peta Wilayah Studi (8 cols) & Aktivitas Terbaru (4 cols) -->
-    <div class="px-6 mb-6">
+    <div class="px-4 sm:px-6 mb-6">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
             <!-- Left: Peta Wilayah Studi -->
             <div class="lg:col-span-8 bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm flex flex-col justify-between">

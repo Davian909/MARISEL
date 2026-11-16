@@ -10,7 +10,12 @@
     // User portal always points to the unified main dashboard (not a preview)
     $userPortalUrl = route('dashboard');
 @endphp
-<aside class="fixed left-0 top-0 h-full w-64 bg-primary-container z-50 flex flex-col justify-between pt-6 pb-6 select-none shadow-xl border-r border-outline-variant/10">
+<!-- Mobile Backdrop Overlay for Admin Sidebar Drawer -->
+<div id="admin-sidebar-backdrop"
+     onclick="toggleAdminSidebar()"
+     class="fixed inset-0 bg-primary/60 backdrop-blur-sm z-40 hidden lg:hidden transition-opacity"></div>
+
+<aside id="admin-sidebar" class="fixed left-0 top-0 h-full w-64 bg-primary-container z-50 flex flex-col justify-between pt-6 pb-6 select-none shadow-xl border-r border-outline-variant/10 transition-transform duration-300 ease-in-out -translate-x-full lg:translate-x-0">
     <div>
         <!-- Brand Header -->
         <div class="px-5 mb-8 flex items-center justify-between">
@@ -21,9 +26,14 @@
                     <span class="text-[9px] uppercase tracking-widest text-secondary-fixed font-semibold">Admin Console</span>
                 </div>
             </a>
-            <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-secondary-container/20 text-secondary-fixed">
-                V1.0
-            </span>
+            <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-secondary-container/20 text-secondary-fixed">
+                    V1.0
+                </span>
+                <button type="button" onclick="toggleAdminSidebar()" class="lg:hidden text-on-primary-container hover:text-on-primary p-1 -mr-1" aria-label="Tutup navigasi">
+                    <span class="material-symbols-outlined notranslate text-xl" translate="no">close</span>
+                </button>
+            </div>
         </div>
 
         <!-- Navigation Links -->
@@ -97,3 +107,22 @@
         </button>
     </div>
 </aside>
+
+<script>
+    function toggleAdminSidebar() {
+        const sidebar = document.getElementById('admin-sidebar');
+        const backdrop = document.getElementById('admin-sidebar-backdrop');
+        if (sidebar) {
+            const isClosed = sidebar.classList.contains('-translate-x-full');
+            if (isClosed) {
+                sidebar.classList.remove('-translate-x-full');
+                if (backdrop) backdrop.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            } else {
+                sidebar.classList.add('-translate-x-full');
+                if (backdrop) backdrop.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        }
+    }
+</script>

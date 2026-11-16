@@ -8,11 +8,15 @@
     @include('partials.marisel-admin-sidebar')
 
     <!-- Content Area Offset by Sidebar -->
-    <div class="pl-64 flex flex-col min-h-screen">
+    <div class="pl-0 lg:pl-64 flex flex-col min-h-screen">
         <!-- Top Status Bar -->
-        <header class="fixed top-0 left-64 right-0 h-16 bg-[#F5FAFC]/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] border-b border-outline-variant/15 z-40 flex items-center justify-between px-6">
-            <div class="flex items-center gap-4">
-                <div class="flex items-center gap-1.5 text-sm text-on-surface-variant">
+        <header class="fixed top-0 left-0 lg:left-64 right-0 h-16 bg-[#F5FAFC]/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] border-b border-outline-variant/15 z-40 flex items-center justify-between px-4 sm:px-6">
+            <div class="flex items-center gap-3 sm:gap-4">
+                <!-- Mobile Hamburger Toggle -->
+                <button type="button" onclick="toggleAdminSidebar()" class="p-2 text-on-surface-variant hover:text-on-surface lg:hidden -ml-1.5 flex items-center justify-center rounded-lg hover:bg-surface-container" aria-label="Buka navigasi admin">
+                    <span class="material-symbols-outlined notranslate text-2xl" translate="no">menu</span>
+                </button>
+                <div class="flex items-center gap-1.5 text-xs sm:text-sm text-on-surface-variant">
                     <a href="{{ request()->is('_preview*') ? route('preview.admin.dashboard') : route('admin.dashboard') }}" class="hover:text-on-surface transition-colors">Admin</a>
                     <span class="material-symbols-outlined notranslate text-xs" translate="no">chevron_right</span>
                     <span class="text-on-surface font-semibold">{{ $breadcrumb ?? 'Dashboard' }}</span>

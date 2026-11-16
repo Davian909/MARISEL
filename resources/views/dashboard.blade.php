@@ -43,7 +43,7 @@
             </div>
 
             <!-- System Status Card -->
-            <div class="w-full md:w-auto bg-surface/10 backdrop-blur-md p-6 rounded-2xl border border-white/10 flex flex-col gap-4 min-w-[280px]">
+            <div class="w-full md:w-auto bg-surface/10 backdrop-blur-md p-5 sm:p-6 rounded-2xl border border-white/10 flex flex-col gap-4 min-w-0 md:min-w-[280px]">
                 <div class="flex items-center justify-between">
                     <span class="text-xs uppercase tracking-wider text-inverse-primary font-semibold">Status Sistem</span>
                     <span class="flex items-center gap-1.5 text-xs text-tertiary-fixed font-medium">
@@ -51,7 +51,7 @@
                         Aktif / Real-time
                     </span>
                 </div>
-                <div class="grid grid-cols-2 gap-4 pt-2 border-t border-white/10">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 pt-2 border-t border-white/10">
                     <div>
                         <span class="text-xs text-inverse-primary block">Update Terakhir</span>
                         <span class="text-sm text-white font-bold">Hari ini, 08:30 WIB</span>
@@ -68,7 +68,7 @@
     <!-- ═══════════════════════════════════════════════════════════
          4 KPI METRIC CARDS
     ═══════════════════════════════════════════════════════════ -->
-    <div class="max-w-7xl mx-auto px-6 lg:px-12 -mt-8 relative z-20 mb-16 w-full">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 -mt-8 relative z-20 mb-16 w-full">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
 
             <!-- SST Card -->
@@ -158,7 +158,7 @@
          MENGENAL MARISEL — 4 RESEARCH CONTEXT CARDS (STAGE B)
          Placing: Immediately below the 4 KPI summary cards
     ═══════════════════════════════════════════════════════════ -->
-    <section class="max-w-7xl mx-auto px-6 lg:px-12 mb-20 w-full" id="mengenal-marisel">
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 mb-20 w-full" id="mengenal-marisel">
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
             <div>
                 <span class="text-xs uppercase tracking-wider text-secondary font-semibold">Konteks &amp; Landasan Riset</span>
@@ -194,7 +194,7 @@
                 </div>
 
                 {{-- Konten teks di bawah foto --}}
-                <div class="p-6 flex flex-col flex-1">
+                <div class="p-4 sm:p-6 flex flex-col flex-1">
                     <div class="mb-3">
                         <h3 class="text-lg font-headline font-bold text-on-surface leading-snug">
                             Mengenal Ikan Selar Kuning <span class="text-secondary font-normal italic">(Selaroides leptolepis)</span>
@@ -249,7 +249,7 @@
                 </div>
 
                 {{-- Konten teks di bawah foto --}}
-                <div class="p-6 flex flex-col flex-1">
+                <div class="p-4 sm:p-6 flex flex-col flex-1">
                     <div class="mb-3">
                         <h3 class="text-lg font-headline font-bold text-on-surface leading-snug">
                             Wilayah Studi Pulau Sangiang &amp; Selat Sunda
@@ -261,7 +261,7 @@
                         Pulau Sangiang berada di tengah Selat Sunda, Banten, dengan karakteristik hidrografi kompleks, arus pasang surut kuat, serta variabilitas bio-fisik dinamis. Kawasan ini memiliki status konservasi Taman Wisata Alam (TWA) Laut yang menaungi habitat terumbu karang dan daerah pemijahan serta asuhan biota laut dalam batas 5 zona analisis spasial MARISEL.
                     </p>
 
-                    <div class="grid grid-cols-2 gap-2.5 pt-3 border-t border-outline-variant/10 text-xs mb-auto">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-3 border-t border-outline-variant/10 text-xs mb-auto">
                         <div class="p-2.5 rounded-xl bg-surface border border-outline-variant/10">
                             <span class="text-[10px] text-on-surface-variant block uppercase font-semibold">Cakupan Wilayah</span>
                             <span class="text-xs font-bold text-on-surface">Sangiang &amp; Teluk Banten</span>
@@ -282,7 +282,7 @@
             </div>
 
             <!-- Card 3: Keterkaitan Ikan Selar Kuning dengan Hotspell -->
-            <div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/20 hover:shadow-md hover:border-secondary/40 transition-all flex flex-col justify-between group">
+            <div class="bg-surface-container-lowest p-4 sm:p-6 rounded-2xl shadow-sm border border-outline-variant/20 hover:shadow-md hover:border-secondary/40 transition-all flex flex-col justify-between group">
                 <div>
                     <div class="flex items-center justify-between mb-4">
                         <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-error-container/30 text-on-error-container uppercase tracking-wider">
@@ -308,9 +308,9 @@
                     </p>
 
                     <!-- Concept Flow Mechanism Diagram (SVG) -->
-                    <div class="p-3 rounded-xl bg-surface border border-outline-variant/10 mb-2">
+                    <div class="p-3 rounded-xl bg-surface border border-outline-variant/10 mb-2 overflow-x-auto">
                         <span class="text-[10px] text-on-surface-variant block uppercase font-semibold mb-2 text-center">Diagram Alur Hipotesis &amp; Hubungan Konseptual (Kajian Literatur)</span>
-                        <div class="flex items-center justify-between text-[10px] font-medium text-center gap-1">
+                        <div class="flex items-center justify-between text-[10px] font-medium text-center gap-1 min-w-[320px]">
                             <div class="p-1.5 rounded bg-red-50 text-red-700 flex-1 border border-red-200">
                                 <strong>Hotspell SPL</strong><br>Anomali Suhu
                             </div>
@@ -339,7 +339,7 @@
             </div>
 
             <!-- Card 4: Integrasi Empat Menu Utama MARISEL -->
-            <div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/20 hover:shadow-md hover:border-secondary/40 transition-all flex flex-col justify-between group">
+            <div class="bg-surface-container-lowest p-4 sm:p-6 rounded-2xl shadow-sm border border-outline-variant/20 hover:shadow-md hover:border-secondary/40 transition-all flex flex-col justify-between group">
                 <div>
                     <div class="flex items-center justify-between mb-4">
                         <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-tertiary-fixed-dim/30 text-on-tertiary-container uppercase tracking-wider">
@@ -365,7 +365,7 @@
                     </p>
 
                     <!-- 4 Pillars Connected Grid -->
-                    <div class="grid grid-cols-2 gap-2 text-xs">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
                         <a href="{{ route('user.enso-iod') }}" class="p-2 rounded-lg bg-surface border border-outline-variant/15 hover:border-secondary transition-all flex items-center gap-2">
                             <span class="w-2 h-2 rounded-full bg-[#00A6FB]"></span>
                             <span class="text-on-surface font-semibold text-[11px]">1. ENSO &amp; IOD (Iklim Makro)</span>
@@ -397,7 +397,7 @@
     <!-- ═══════════════════════════════════════════════════════════
          SECTION 1: KONDISI LINGKUNGAN PERAIRAN & REKAPITULASI TAHUNAN
     ═══════════════════════════════════════════════════════════ -->
-    <section class="max-w-7xl mx-auto px-6 lg:px-12 mb-20 w-full" id="lingkungan">
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 mb-20 w-full" id="lingkungan">
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
             <div>
                 <span class="text-xs uppercase tracking-wider text-secondary font-semibold">Analisis Oseanografi</span>
@@ -573,7 +573,7 @@
     <!-- ═══════════════════════════════════════════════════════════
          SECTION 2: SMART CATCH FORECAST
     ═══════════════════════════════════════════════════════════ -->
-    <section class="max-w-7xl mx-auto px-6 lg:px-12 mb-20 w-full" id="forecast">
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 mb-20 w-full" id="forecast">
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
             <div>
                 <span class="text-xs uppercase tracking-wider text-secondary font-semibold">Kecerdasan Perikanan</span>
@@ -586,7 +586,7 @@
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
             <!-- Catch Performance Card -->
-            <div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col justify-between">
+            <div class="bg-surface-container-lowest p-5 sm:p-6 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-4">
                         <span class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider">Performa Tangkapan</span>
@@ -608,38 +608,38 @@
             </div>
 
             <!-- CPUE Trend Chart -->
-            <div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/20 lg:col-span-2 flex flex-col justify-between">
+            <div class="bg-surface-container-lowest p-5 sm:p-6 rounded-2xl shadow-sm border border-outline-variant/20 lg:col-span-2 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-4">
                         <h3 class="text-sm font-semibold text-on-surface">Tren CPUE Selar Kuning (7 Hari Terakhir)</h3>
                         <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-secondary-container/20 text-on-secondary-container">Model AI v2.4</span>
                     </div>
-                    <div class="h-40 w-full flex items-end gap-4 pt-4 pb-2 px-2 border-b border-outline-variant/20">
-                        <div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+                    <div class="h-40 w-full flex items-end gap-2 sm:gap-4 pt-4 pb-2 px-2 border-b border-outline-variant/20 overflow-x-auto">
+                        <div class="flex-1 min-w-[28px] flex flex-col items-center gap-2 h-full justify-end group">
                             <div class="w-full bg-secondary/60 rounded-t group-hover:bg-secondary transition-colors" style="height: 50%;"></div>
                             <span class="text-[10px] text-on-surface-variant">Sen</span>
                         </div>
-                        <div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+                        <div class="flex-1 min-w-[28px] flex flex-col items-center gap-2 h-full justify-end group">
                             <div class="w-full bg-secondary/60 rounded-t group-hover:bg-secondary transition-colors" style="height: 65%;"></div>
                             <span class="text-[10px] text-on-surface-variant">Sel</span>
                         </div>
-                        <div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+                        <div class="flex-1 min-w-[28px] flex flex-col items-center gap-2 h-full justify-end group">
                             <div class="w-full bg-secondary/60 rounded-t group-hover:bg-secondary transition-colors" style="height: 80%;"></div>
                             <span class="text-[10px] text-on-surface-variant">Rab</span>
                         </div>
-                        <div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+                        <div class="flex-1 min-w-[28px] flex flex-col items-center gap-2 h-full justify-end group">
                             <div class="w-full bg-secondary rounded-t" style="height: 95%;"></div>
                             <span class="text-[10px] text-on-surface-variant">Kam</span>
                         </div>
-                        <div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+                        <div class="flex-1 min-w-[28px] flex flex-col items-center gap-2 h-full justify-end group">
                             <div class="w-full bg-secondary rounded-t" style="height: 85%;"></div>
                             <span class="text-[10px] text-on-surface-variant">Jum</span>
                         </div>
-                        <div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+                        <div class="flex-1 min-w-[28px] flex flex-col items-center gap-2 h-full justify-end group">
                             <div class="w-full bg-secondary/80 rounded-t" style="height: 70%;"></div>
                             <span class="text-[10px] text-on-surface-variant">Sab</span>
                         </div>
-                        <div class="flex-1 flex flex-col items-center gap-2 h-full justify-end group">
+                        <div class="flex-1 min-w-[28px] flex flex-col items-center gap-2 h-full justify-end group">
                             <div class="w-full bg-secondary/80 rounded-t" style="height: 75%;"></div>
                             <span class="text-[10px] text-on-surface-variant">Min</span>
                         </div>
@@ -656,7 +656,7 @@
         </div>
 
         <!-- Disclaimer Banner -->
-        <div class="bg-primary-container text-on-primary-container p-6 rounded-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-md">
+        <div class="bg-primary-container text-on-primary-container p-5 sm:p-6 rounded-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-md">
             <div class="flex items-start gap-4">
                 <span class="material-symbols-outlined notranslate text-3xl text-secondary-container mt-1 shrink-0" translate="no">info</span>
                 <div>
@@ -677,27 +677,27 @@
     <!-- ═══════════════════════════════════════════════════════════
          SECTION 3: PETA INTEGRATIF KERENTANAN
     ═══════════════════════════════════════════════════════════ -->
-    <section class="max-w-7xl mx-auto px-6 lg:px-12 mb-20 w-full" id="peta">
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 mb-20 w-full" id="peta">
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
             <div>
                 <span class="text-xs uppercase tracking-wider text-secondary font-semibold">Sistem Informasi Geografis Spasial</span>
                 <h2 class="text-2xl sm:text-3xl font-headline font-bold text-on-surface">Peta Integratif Kerentanan Selar Kuning</h2>
             </div>
         </div>
-        <div class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col md:flex-row items-center justify-between gap-6 hover:shadow-md transition-shadow">
+        <div class="bg-surface-container-lowest p-5 sm:p-8 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col md:flex-row items-center justify-between gap-6 hover:shadow-md transition-shadow">
             <div class="flex items-center gap-4">
                 <div class="w-14 h-14 rounded-2xl bg-primary-container text-inverse-primary flex items-center justify-center shrink-0">
                     <span class="material-symbols-outlined notranslate text-3xl" translate="no">map</span>
                 </div>
                 <div>
-                    <h3 class="text-lg font-bold text-on-surface mb-1">Peta Tematik & Zonasi Lima Zona Analisis Spasial MARISEL</h3>
-                    <p class="text-sm text-on-surface-variant leading-relaxed">
+                    <h3 class="text-base sm:text-lg font-bold text-on-surface mb-1">Peta Tematik & Zonasi Lima Zona Analisis Spasial MARISEL</h3>
+                    <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
                         Visualisasi spasial interaktif untuk parameter SST, Hotspell, dan indeks ekologis kerentanan pesisir.
                     </p>
                 </div>
             </div>
             <a href="{{ $petaUrl }}"
-               class="px-6 py-3 rounded-lg bg-primary text-on-primary font-semibold hover:bg-primary-container transition-colors flex items-center gap-2 whitespace-nowrap shadow-sm text-sm">
+               class="px-6 py-3 rounded-lg bg-primary text-on-primary font-semibold hover:bg-primary-container transition-colors flex items-center gap-2 whitespace-nowrap shadow-sm text-sm w-full md:w-auto justify-center">
                 <span class="material-symbols-outlined notranslate" translate="no">explore</span>
                 Jelajahi Peta
             </a>
@@ -709,8 +709,8 @@
 <!-- ═══════════════════════════════════════════════════════════
      FORECAST METHODOLOGY MODAL
 ═══════════════════════════════════════════════════════════ -->
-<div class="fixed inset-0 z-50 bg-primary/60 backdrop-blur-sm hidden items-center justify-center p-6" id="forecast-modal">
-    <div class="bg-surface-container-lowest max-w-lg w-full p-8 rounded-2xl shadow-2xl border border-outline-variant/20 relative">
+<div class="fixed inset-0 z-50 bg-primary/60 backdrop-blur-sm hidden items-center justify-center p-4 sm:p-6" id="forecast-modal">
+    <div class="bg-surface-container-lowest max-w-lg w-full p-5 sm:p-8 rounded-2xl shadow-2xl border border-outline-variant/20 relative max-h-[90vh] overflow-y-auto">
         <button type="button"
                 class="absolute top-6 right-6 text-on-surface-variant hover:text-on-surface cursor-pointer"
                 onclick="toggleForecastModal()">

@@ -9,7 +9,7 @@
         <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
              SECTION A â€” ENVIRONMENTAL EXPLORER HERO
         â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-        <section class="relative bg-primary text-on-primary py-16 px-6 lg:px-12 overflow-hidden bg-gradient-to-br from-primary via-primary-container to-primary min-h-[340px]">
+        <section class="relative bg-primary text-on-primary py-10 sm:py-16 px-4 sm:px-6 lg:px-12 overflow-hidden bg-gradient-to-br from-primary via-primary-container to-primary min-h-[340px]">
             <div class="absolute inset-0 bg-gradient-to-br from-primary via-primary-container/80 to-primary pointer-events-none"></div>
 
             {{-- Standardized Ocean Background Animations --}}
@@ -99,7 +99,7 @@
         <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
              MARISEL ENVIRONMENTAL EXPLORER (SECTIONS B - G)
         â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-        <div id="environmental-explorer" class="max-w-7xl mx-auto px-6 lg:px-12 pt-12 w-full flex flex-col gap-10">
+        <div id="environmental-explorer" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 pt-8 sm:pt-12 w-full flex flex-col gap-10">
 
             <!-- Section Header -->
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-outline-variant/20 pb-4">
@@ -204,7 +204,7 @@
             <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
                  SECTION C â€” ANNUAL PERIOD SELECTION
             â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-            <div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div class="bg-surface-container-lowest p-4 sm:p-6 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
                 <div>
                     <div class="flex items-center gap-2 mb-1">
                         <span class="material-symbols-outlined text-secondary notranslate text-lg" translate="no">calendar_month</span>
@@ -253,7 +253,7 @@
             <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
                  SECTION D â€” MAIN ENVIRONMENTAL MAP EXPLORER
             â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-            <div class="bg-surface-container-lowest p-6 sm:p-8 rounded-3xl shadow-sm border border-outline-variant/20 flex flex-col gap-6">
+            <div class="bg-surface-container-lowest p-4 sm:p-8 rounded-3xl shadow-sm border border-outline-variant/20 flex flex-col gap-6">
                 <!-- Map Header & Dynamic Titles -->
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-outline-variant/15 pb-5">
                     <div>
@@ -445,7 +445,7 @@
         <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
              SECTION: CHART ANALYSIS â€” LINE CHART + BAR CHART (2023â€“2026)
         â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-        <section class="max-w-7xl mx-auto px-6 lg:px-12 w-full mt-12" id="tren-sst-section">
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 w-full mt-12" id="tren-sst-section">
 
             <!-- Section Header -->
             <div class="mb-6">

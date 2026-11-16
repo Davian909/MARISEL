@@ -1,5 +1,5 @@
 <x-layouts.marisel-admin :title="__('Manajemen Dataset')" breadcrumb="Manajemen Dataset">
-    <div class="px-6 py-6 flex flex-col gap-8">
+    <div class="px-4 sm:px-6 py-6 flex flex-col gap-8">
 
         <!-- ═══════════════════════════════════════════════════════════
              1. HEADER & ACTION BUTTON

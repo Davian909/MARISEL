@@ -1,5 +1,5 @@
 <x-layouts.marisel-admin>
-<div class="space-y-6" x-data="{ activeTab: '{{ $activeTab ?? 'overview' }}' }">
+<div class="px-4 sm:px-6 py-6 space-y-6" x-data="{ activeTab: '{{ $activeTab ?? 'overview' }}' }">
 
     {{-- Page Header --}}
     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-2 border-b border-outline-variant/10">

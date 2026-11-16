@@ -15,7 +15,7 @@
     $isPublished = $selectedRun?->isPublished() ?? false;
 @endphp
 
-    <div class="px-6 py-6 flex flex-col gap-6">
+    <div class="px-4 sm:px-6 py-6 flex flex-col gap-6">
         <!-- 1. Page Header -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div>

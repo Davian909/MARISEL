@@ -125,8 +125,13 @@
         </div>
     </div>
 
+    <!-- Mobile Backdrop Overlay for User Navbar Drawer -->
+    <div id="mobile-nav-backdrop"
+         onclick="closeMobileNav()"
+         class="fixed inset-0 top-20 bg-primary/40 backdrop-blur-sm z-40 hidden xl:hidden transition-opacity"></div>
+
     <!-- Mobile Navigation Drawer -->
-    <div id="mobile-nav" class="hidden xl:hidden bg-surface-container-lowest border-t border-outline-variant/20 px-6 py-4 space-y-2">
+    <div id="mobile-nav" class="hidden xl:hidden bg-surface-container-lowest border-t border-outline-variant/20 px-6 py-4 space-y-2 max-h-[calc(100vh-5rem)] overflow-y-auto shadow-2xl relative z-50">
         <a href="{{ $dashUrl }}"
            class="block py-2 text-sm font-semibold {{ $isDashActive ? 'text-secondary' : 'text-on-surface' }}">
             Dashboard
@@ -175,11 +180,35 @@
 
     function toggleMobileNav() {
         const nav = document.getElementById('mobile-nav');
-        if (nav) nav.classList.toggle('hidden');
+        const backdrop = document.getElementById('mobile-nav-backdrop');
+        if (nav) {
+            const isHidden = nav.classList.contains('hidden');
+            if (isHidden) {
+                nav.classList.remove('hidden');
+                if (backdrop) backdrop.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            } else {
+                closeMobileNav();
+            }
+        }
+    }
+
+    function closeMobileNav() {
+        const nav = document.getElementById('mobile-nav');
+        const backdrop = document.getElementById('mobile-nav-backdrop');
+        if (nav) nav.classList.add('hidden');
+        if (backdrop) backdrop.classList.add('hidden');
+        document.body.style.overflow = '';
     }
 
     window.addEventListener('click', function(e) {
         const pd = document.getElementById('profile-dropdown');
         if (pd && !pd.contains(e.target)) pd.classList.add('hidden');
+
+        const nav = document.getElementById('mobile-nav');
+        const hamburgerBtn = e.target.closest('button[onclick="toggleMobileNav()"]');
+        if (nav && !nav.contains(e.target) && !hamburgerBtn && !nav.classList.contains('hidden')) {
+            closeMobileNav();
+        }
     });
 </script>

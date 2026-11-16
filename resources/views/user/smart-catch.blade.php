@@ -66,16 +66,16 @@
         </section>
 
         <!-- SECTION A: Dynamic Forecast Filter Bar -->
-        <div class="max-w-7xl mx-auto w-full px-6 lg:px-12 -mt-8 relative z-20 mb-10">
-            <div class="bg-surface-container-lowest shadow-xl rounded-2xl p-6 flex flex-wrap gap-4 items-center justify-between border border-outline-variant/15">
-                <div class="flex flex-wrap items-center gap-6 flex-1">
+        <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-12 -mt-8 relative z-20 mb-10">
+            <div class="bg-surface-container-lowest shadow-xl rounded-2xl p-4 sm:p-6 flex flex-wrap gap-4 items-center justify-between border border-outline-variant/15">
+                <div class="flex flex-wrap items-center gap-4 sm:gap-6 flex-1 w-full">
                     <!-- Filter Tahun Prakiraan -->
-                    <div class="flex flex-col gap-1 min-w-[180px]">
+                    <div class="flex flex-col gap-1 w-full sm:w-auto min-w-0 sm:min-w-[180px]">
                         <label for="filter-year" class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider flex items-center gap-1">
                             <span class="material-symbols-outlined text-xs notranslate" translate="no">calendar_today</span>
                             Tahun Prakiraan
                         </label>
-                        <select id="filter-year" class="px-3.5 py-2.5 rounded-xl bg-surface border border-outline-variant/30 text-on-surface text-xs font-medium outline-none focus:border-secondary transition-all cursor-pointer">
+                        <select id="filter-year" class="px-3.5 py-2.5 rounded-xl bg-surface border border-outline-variant/30 text-on-surface text-xs font-medium outline-none focus:border-secondary transition-all cursor-pointer w-full">
                             @foreach ($availableYears as $yKey => $yLabel)
                                 <option value="{{ $yKey }}" {{ $selectedYear === $yKey ? 'selected' : '' }}>{{ $yLabel }}</option>
                             @endforeach
@@ -83,12 +83,12 @@
                     </div>
 
                     <!-- Filter Skenario Sensitivitas -->
-                    <div class="flex flex-col gap-1 min-w-[280px] flex-1 max-w-xl">
+                    <div class="flex flex-col gap-1 w-full sm:w-auto min-w-0 sm:min-w-[260px] flex-1 max-w-xl">
                         <label for="filter-scenario" class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider flex items-center gap-1">
                             <span class="material-symbols-outlined text-xs notranslate" translate="no">tune</span>
                             Skenario Sensitivitas Data Nol
                         </label>
-                        <select id="filter-scenario" class="px-3.5 py-2.5 rounded-xl bg-surface border border-outline-variant/30 text-on-surface text-xs font-medium outline-none focus:border-secondary transition-all cursor-pointer">
+                        <select id="filter-scenario" class="px-3.5 py-2.5 rounded-xl bg-surface border border-outline-variant/30 text-on-surface text-xs font-medium outline-none focus:border-secondary transition-all cursor-pointer w-full">
                             @foreach ($availableScenarios as $sKey => $sLabel)
                                 <option value="{{ $sKey }}" {{ $selectedScenario === $sKey ? 'selected' : '' }}>{{ $sLabel }}</option>
                             @endforeach
@@ -96,7 +96,7 @@
                     </div>
 
                     <!-- Model Aktif Terpilih -->
-                    <div class="flex flex-col gap-1 min-w-[200px]">
+                    <div class="flex flex-col gap-1 w-full sm:w-auto min-w-0 sm:min-w-[200px]">
                         <label class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider flex items-center gap-1">
                             <span class="material-symbols-outlined text-xs notranslate" translate="no">psychology</span>
                             Model Formulasi
@@ -109,7 +109,7 @@
                     </div>
                 </div>
 
-                <div class="flex items-center gap-2">
+                <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
                     <span id="filter-scenario-badge" class="px-3.5 py-2 rounded-xl bg-secondary/10 text-secondary text-xs font-semibold flex items-center gap-1.5">
                         <span class="material-symbols-outlined text-sm notranslate" translate="no">check_circle</span>
                         <span id="active-scenario-text">Skenario A Aktif</span>
@@ -211,11 +211,11 @@
         </div>
 
         <!-- SECTION C: Four Interactive Charts (2-Column × 2-Row Grid on Desktop) -->
-        <div class="max-w-7xl mx-auto w-full px-6 lg:px-12 mb-10">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-12 mb-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
 
                 <!-- CHART 1: Perbandingan Prediksi Model (Lintas 4 Model) -->
-                <div class="bg-surface-container-lowest p-7 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
+                <div class="bg-surface-container-lowest p-4 sm:p-7 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
                     <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
@@ -242,7 +242,7 @@
                 </div>
 
                 <!-- CHART 2: Tren Historis dan Prediksi CPUE (2022–2027) -->
-                <div class="bg-surface-container-lowest p-7 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
+                <div class="bg-surface-container-lowest p-4 sm:p-7 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
                     <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
@@ -278,7 +278,7 @@
                 </div>
 
                 <!-- CHART 3: Sensitivitas Prediksi Berdasarkan Skenario -->
-                <div class="bg-surface-container-lowest p-7 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
+                <div class="bg-surface-container-lowest p-4 sm:p-7 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
                     <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
@@ -310,7 +310,7 @@
                 </div>
 
                 <!-- CHART 4: Evaluasi Performa Model (Backtesting Empiris N=11) -->
-                <div class="bg-surface-container-lowest p-7 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
+                <div class="bg-surface-container-lowest p-4 sm:p-7 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
                     <div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                             <div>
@@ -345,11 +345,11 @@
         </div>
 
         <!-- SECTION D: Two Structured Analysis Cards below the Charts -->
-        <div class="max-w-7xl mx-auto w-full px-6 lg:px-12 mb-10">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-12 mb-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
 
                 <!-- CARD 1: Analisis Hasil Prediksi (Numerical Outcome Analysis) -->
-                <div class="bg-surface-container-lowest p-8 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
+                <div class="bg-surface-container-lowest p-5 sm:p-8 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
                             <span class="text-xs font-bold text-secondary uppercase tracking-wider flex items-center gap-1.5">
@@ -402,7 +402,7 @@
                 </div>
 
                 <!-- CARD 2: Interpretasi Hasil Prediksi & Batasan Ilmiah -->
-                <div class="bg-surface-container-lowest p-8 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
+                <div class="bg-surface-container-lowest p-5 sm:p-8 rounded-3xl shadow-sm border border-outline-variant/15 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
                             <span class="text-xs font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider flex items-center gap-1.5">
@@ -460,8 +460,8 @@
         </div>
 
         <!-- SECTION E: Methodology and Scientific Limitation Note -->
-        <div class="max-w-7xl mx-auto w-full px-6 lg:px-12">
-            <div class="p-6 rounded-3xl bg-surface-container-lowest border border-outline-variant/20 shadow-sm flex flex-col md:flex-row items-center justify-between text-xs text-on-surface-variant gap-4">
+        <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-12">
+            <div class="p-4 sm:p-6 rounded-3xl bg-surface-container-lowest border border-outline-variant/20 shadow-sm flex flex-col md:flex-row items-center justify-between text-xs text-on-surface-variant gap-4">
                 <div class="flex items-center gap-3">
                     <div class="w-10 h-10 rounded-2xl bg-secondary-container/20 flex items-center justify-center text-secondary shrink-0">
                         <span class="material-symbols-outlined text-xl notranslate" translate="no">verified_user</span>
