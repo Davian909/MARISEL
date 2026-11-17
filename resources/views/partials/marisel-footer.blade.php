@@ -19,7 +19,7 @@
             <span class="inline-block w-3 h-1.5 rounded-full" style="background:#72DDF7;opacity:0.90;"></span>
             <span class="inline-block w-3 h-1.5 rounded-full" style="background:#DFF6FF;opacity:0.95;"></span>
         </div>
-        <p class="text-xs font-bold tracking-wide" style="color:#0353A4;">MARISEL — Marine &amp; Fisheries Spatial Intelligence System</p>
+        <p class="text-xs font-bold tracking-wide" style="color:#0353A4;">MARISEL — Marine &amp; Intelegence For Sustainable Fisharies and Coastal Resillience</p>
         <p class="text-[11px]" style="color:#526579;">Wilayah Studi Perairan Sekitar Pulau Sangiang &amp; Selat Sunda · © 2026 Hak Cipta Dilindungi</p>
     </div>
 </footer>
